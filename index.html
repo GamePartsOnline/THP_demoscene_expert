@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demoscene Archive - L'Art de l'Optimisation</title>
+    <!-- Bootswatch Theme (Cyborg) - Sombre et technologique -->
+    <link href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/cyborg/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root { --primary-color: #2a9fd6; --neon-accent: #00ff00; }
+        
+        .hero-section {
+            position: relative;
+            height: 90vh;
+            overflow: hidden;
+            background: #000;
+        }
+        .hero-video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            transform: translate(-50%, -50%);
+            opacity: 0.4;
+            filter: hue-rotate(90deg) contrast(1.5);
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            height: 100%;
+        }
+
+        .demo-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 5px;
+            border: 1px solid #333;
+            transition: 0.3s;
+        }
+        .demo-item:hover { border-color: var(--neon-accent); box-shadow: 0 0 15px var(--neon-accent); }
+        
+        .demo-overlay {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: 0.4s;
+            color: var(--neon-accent);
+            text-align: center;
+        }
+        .demo-item:hover .demo-overlay { opacity: 1; }
+
+        .floating-contact {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+            width: 60px;
+            height: 60px;
+            background: #5865F2; /* Discord Color */
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 0 20px rgba(88, 101, 242, 0.5);
+            transition: 0.3s;
+            text-decoration: none;
+        }
+        .floating-contact:hover { transform: scale(1.1); color: white; box-shadow: 0 0 30px rgba(88, 101, 242, 0.8); }
+
+        .stat-card i { font-size: 2.5rem; color: var(--neon-accent); }
+        .team-img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border: 2px solid var(--neon-accent);
+            padding: 5px;
+            filter: grayscale(100%);
+            transition: 0.3s;
+        }
+        .team-img:hover { filter: grayscale(0%); transform: rotate(5deg); }
+        
+        .glitch-text {
+            text-shadow: 2px 0 red, -2px 0 blue;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold glitch-text" href="#">[ DEMOSCENE_ARCHIVE ]</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#prods">Productions</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#parties">Parties</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#manifesto">Manifeste</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#crew">The Crew</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="#cta" class="btn btn-outline-info rounded-0 px-4">JOIN THE SCENE</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Section -->
+    <header class="hero-section">
+        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1920&q=80" class="hero-video" alt="Retro Tech Background">
+        <div class="hero-content container d-flex align-items-center justify-content-center text-center text-white">
+            <div data-aos="zoom-in">
+                <h1 class="display-1 fw-bold mb-3 glitch-text">FREE ART FOR ALL</h1>
+                <p class="lead fs-2 mb-5 font-monospace text-info">No money. Just code, music and pixels.</p>
+                <a href="#prods" class="btn btn-primary btn-lg px-5 py-3 rounded-0 fw-bold shadow-lg">EXPLORE THE ARCHIVE</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 5. Statistiques -->
+    <section class="py-5 bg-dark border-bottom border-secondary">
+        <div class="container py-4">
+            <div class="row g-4 text-center">
+                <div class="col-6 col-md-3" data-aos="fade-up">
+                    <div class="stat-card">
+                        <i class="fas fa-file-code mb-2"></i>
+                        <h2 class="fw-bold mb-0">15,420</h2>
+                        <p class="text-info small">Demos & Intros</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-card">
+                        <i class="fas fa-users-cog mb-2"></i>
+                        <h2 class="fw-bold mb-0">215</h2>
+                        <p class="text-info small">Active Groups</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-card">
+                        <i class="fas fa-trophy mb-2"></i>
+                        <h2 class="fw-bold mb-0">840</h2>
+                        <p class="text-info small">Awards Won</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-card">
+                        <i class="fas fa-history mb-2"></i>
+                        <h2 class="fw-bold mb-0">35+</h2>
+                        <p class="text-info small">Years of Art</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Productions Showcase -->
+    <section id="prods" class="py-5 bg-black">
+        <div class="container py-5">
+            <h2 class="text-center mb-5 fw-bold text-info" data-aos="fade-right">TOP PRODUCTIONS</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4" data-aos="flip-up">
+                    <div class="demo-item shadow">
+                        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=40" class="img-fluid w-100" alt="Demo Prod 1">
+                        <div class="demo-overlay">
+                            <div class="px-3">
+                                <h5 class="fw-bold">REVISION 2026</h5>
+                                <p class="small text-white">64kb Intro / PC</p>
+                                <button class="btn btn-info btn-sm rounded-0">WATCH NOW</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="100">
+                    <div class="demo-item shadow">
+                        <img src="https://images.unsplash.com/photo-1555664424-778a1e5e1b48?auto=format&fit=crop&w=600&q=40" class="img-fluid w-100" alt="Demo Prod 2">
+                        <div class="demo-overlay">
+                            <div class="px-3">
+                                <h5 class="fw-bold">ASSEMBLY '25</h5>
+                                <p class="small text-white">Full Demo / Amiga 500</p>
+                                <button class="btn btn-info btn-sm rounded-0">WATCH NOW</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="200">
+                    <div class="demo-item shadow">
+                        <img src="https://images.unsplash.com/photo-1534972195531-d756b9bfa9f2?auto=format&fit=crop&w=600&q=40" class="img-fluid w-100" alt="Demo Prod 3">
+                        <div class="demo-overlay">
+                            <div class="px-3">
+                                <h5 class="fw-bold">DREAMHACK FX</h5>
+                                <p class="small text-white">Graphics / C64</p>
+                                <button class="btn btn-info btn-sm rounded-0">WATCH NOW</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Manifesto (Replacement of Pricing) -->
+    <section id="manifesto" class="py-5 bg-dark">
+        <div class="container py-5 text-center">
+            <h2 class="fw-bold mb-5 text-info" data-aos="fade-up">NOTRE MANIFESTE</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-4" data-aos="zoom-in">
+                    <div class="card h-100 border-info bg-black p-4 shadow">
+                        <i class="fas fa-share-alt text-info mb-3 fs-2"></i>
+                        <h4 class="fw-bold text-info">PARTAGE</h4>
+                        <p class="text-muted small">Toutes les productions sont libres. Le code source est notre langage commun. Nous apprenons en déconstruisant les chefs-d'œuvre des autres.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card h-100 border-info bg-black p-4 shadow">
+                        <i class="fas fa-hands-helping text-info mb-3 fs-2"></i>
+                        <h4 class="fw-bold text-info">COLLABORATION</h4>
+                        <p class="text-muted small">Aucun scener n'est une île. Nous formons des groupes (crews) pour repousser ensemble les limites du matériel.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="card h-100 border-info bg-black p-4 shadow">
+                        <i class="fas fa-heart text-info mb-3 fs-2"></i>
+                        <h4 class="fw-bold text-info">PASSION</h4>
+                        <p class="text-muted small">L'art pour l'art. Pas de profit, juste la satisfaction de faire tenir une symphonie visuelle dans 4 kilo-octets.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 1. The Crew -->
+    <section id="crew" class="py-5 bg-black">
+        <div class="container py-5 text-center">
+            <h2 class="fw-bold mb-5 text-info" data-aos="fade-down">MEET THE CREW</h2>
+            <div class="row g-5">
+                <div class="col-md-4" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=300&q=80" class="team-img rounded-0 mb-3" alt="Coder">
+                    <h5 class="fw-bold mb-0 text-white">0xCAFE</h5>
+                    <p class="text-info small font-monospace">ASM & Shader God</p>
+                    <p class="text-muted small px-3">Optimizes every cycle. His shaders run on refrigerators.</p>
+                </div>
+                <div class="col-md-4" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=300&q=80" class="team-img rounded-0 mb-3" alt="Musician">
+                    <h5 class="fw-bold mb-0 text-white">SID_MASTER</h5>
+                    <p class="text-info small font-monospace">Tracker Specialist</p>
+                    <p class="text-muted small px-3">Creating 8-channel symphonies in 4kb of memory.</p>
+                </div>
+                <div class="col-md-4" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=300&q=80" class="team-img rounded-0 mb-3" alt="Artist">
+                    <h5 class="fw-bold mb-0 text-white">PIXEL_REBEL</h5>
+                    <p class="text-info small font-monospace">ANSI & Pixel Artist</p>
+                    <p class="text-muted small px-3">Masters the 16-color palette like no one else.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section id="cta" class="py-5 bg-info text-black text-center overflow-hidden">
+        <div class="container py-5" data-aos="zoom-in">
+            <h2 class="display-4 fw-bold mb-4">READY TO OPTIMIZE?</h2>
+            <p class="lead mb-5 fw-bold">Enter your mail to receive the monthly 'Source & Sound' digest.</p>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form class="input-group input-group-lg border border-black overflow-hidden">
+                        <input type="email" class="form-control border-0 px-4 rounded-0 bg-white" placeholder="moussaillon@demoscene.org">
+                        <button class="btn btn-black bg-black text-info px-4 fw-bold rounded-0" type="submit">EXECUTE</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Bouton Flottant Discord -->
+    <a href="https://discord.com" class="floating-contact shadow-lg" target="_blank">
+        <i class="fab fa-discord"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="py-5 bg-black text-white text-center border-top border-secondary">
+        <div class="container">
+            <p class="mb-0 text-info small font-monospace">© 2026 DEMOSCENE_ARCHIVE // MADE_BY_THP_MOUSSAILLON</p>
+            <p class="small text-muted mt-2">No hardware was harmed during the making of this site.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true, easing: 'ease-in-out' });
+    </script>
+</body>
+</html>
