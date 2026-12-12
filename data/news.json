@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T01:17Z",
+ "checked": "2026-12-12T01:31Z",
  "errors": [],
  "items": [
   {
@@ -337,6 +337,86 @@
    "summary": "Three weeks after the new look, here’s what else changed and what’s in it for you. Parties that fit you “For you” on the homepage : logged in, you get three party suggestions, each with a reason....",
    "source": "demoparty.net",
    "kind": "news"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=E5WScml4Xm0",
+   "title": "\"Forever We Shine\" by Radiance",
+   "date": "2026-11-23T13:20Z",
+   "summary": "",
+   "source": "YouTube, Silly Venture",
+   "kind": "video",
+   "video": "E5WScml4Xm0",
+   "channel": "Silly Venture"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=peUuci2G2mA",
+   "title": "Disk Atari Fan 9 by Atari Fan TEAM",
+   "date": "2026-11-22T15:14Z",
+   "summary": "",
+   "source": "YouTube, Silly Venture",
+   "kind": "video",
+   "video": "peUuci2G2mA",
+   "channel": "Silly Venture"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=K47xUjB6N0U",
+   "title": "Obsession Pinball by guSTaw",
+   "date": "2026-11-22T15:13Z",
+   "summary": "",
+   "source": "YouTube, Silly Venture",
+   "kind": "video",
+   "video": "K47xUjB6N0U",
+   "channel": "Silly Venture"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=B487tuGXYUk",
+   "title": "Technological Death by guSTaw",
+   "date": "2026-11-22T15:12Z",
+   "summary": "",
+   "source": "YouTube, Silly Venture",
+   "kind": "video",
+   "video": "B487tuGXYUk",
+   "channel": "Silly Venture"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=z-Fy9Qi6XwQ",
+   "title": "Asteroids by Natalia Mroczkowska",
+   "date": "2026-11-22T15:11Z",
+   "summary": "",
+   "source": "YouTube, Silly Venture",
+   "kind": "video",
+   "video": "z-Fy9Qi6XwQ",
+   "channel": "Silly Venture"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=86r0wQgwsSk",
+   "title": "Enigma by guSTaw",
+   "date": "2026-11-22T15:11Z",
+   "summary": "",
+   "source": "YouTube, Silly Venture",
+   "kind": "video",
+   "video": "86r0wQgwsSk",
+   "channel": "Silly Venture"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=mTS1p65r_wg",
+   "title": "Gilmore'O-Scope! by Design/code: Seban/Slight, main part msx: Adam Gilmore",
+   "date": "2026-11-22T15:11Z",
+   "summary": "",
+   "source": "YouTube, Silly Venture",
+   "kind": "video",
+   "video": "mTS1p65r_wg",
+   "channel": "Silly Venture"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=H68AHC8C7eM",
+   "title": "Wittich Teaser SVWE 2026 by insert/anarchydev & tatqoo/taquart/NG/moonshine",
+   "date": "2026-11-22T15:10Z",
+   "summary": "",
+   "source": "YouTube, Silly Venture",
+   "kind": "video",
+   "video": "H68AHC8C7eM",
+   "channel": "Silly Venture"
   },
   {
    "url": "https://www.demoparty.net/transmission64/transmission64-2026/news/1935-register-and-upload-for-transmission64.html",
@@ -839,92 +919,12 @@
    "channel": "Inércia"
   },
   {
-   "url": "https://www.youtube.com/watch?v=6Qb6QtC6QMs",
-   "title": "Smooth-Maximum, the most useful function",
-   "date": "2026-06-27T16:46Z",
-   "summary": "",
-   "source": "YouTube, Inigo Quilez",
-   "kind": "video",
-   "video": "6Qb6QtC6QMs",
-   "channel": "Inigo Quilez"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=DAMiS2PGTEE",
-   "title": "Coding a procedural brick tower",
-   "date": "2026-06-19T19:01Z",
-   "summary": "",
-   "source": "YouTube, Inigo Quilez",
-   "kind": "video",
-   "video": "DAMiS2PGTEE",
-   "channel": "Inigo Quilez"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=nIZnMRlviE0",
-   "title": "How to reach Shadow Party Timetable on minitel thanks to www.minipavi.fr !!!!",
-   "date": "2026-06-07T23:06Z",
-   "summary": "",
-   "source": "YouTube, Shadow Party",
-   "kind": "video",
-   "video": "nIZnMRlviE0",
-   "channel": "Shadow Party"
-  },
-  {
    "url": "https://gotpapers.scene.org/?p=4301",
    "title": "HBH Letters Collection Vol. 1",
    "date": "2026-05-22T14:41Z",
    "summary": "Finally, we managed to put up the first installment of scans from the collection of Norwegian C64 & Amiga scener HBH (a.k.a. Sorry Morry, a.k.a. ZTH), who had kindly sent it to us back in 2023....",
    "source": "Got Papers?",
    "kind": "news"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=iLda6PaIs_U",
-   "title": "Flashparty 2023 stream completo",
-   "date": "2026-05-16T00:27Z",
-   "summary": "",
-   "source": "YouTube, Flashparty",
-   "kind": "video",
-   "video": "iLda6PaIs_U",
-   "channel": "Flashparty"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=hbcft5tgYGs",
-   "title": "Flashparty 2024 stream completo",
-   "date": "2026-05-14T04:21Z",
-   "summary": "",
-   "source": "YouTube, Flashparty",
-   "kind": "video",
-   "video": "hbcft5tgYGs",
-   "channel": "Flashparty"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=7mqL0vETuzw",
-   "title": "Flashparty 2025 stream completo",
-   "date": "2026-05-13T18:56Z",
-   "summary": "",
-   "source": "YouTube, Flashparty",
-   "kind": "video",
-   "video": "7mqL0vETuzw",
-   "channel": "Flashparty"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FjjUqhdrgcI",
-   "title": "Revision 2026 - Event - 5k Run",
-   "date": "2026-04-14T20:20Z",
-   "summary": "",
-   "source": "YouTube, Revision Demoparty",
-   "kind": "video",
-   "video": "FjjUqhdrgcI",
-   "channel": "Revision Demoparty"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=gS5iS4HBTJg",
-   "title": "Revision 2026 - Extra - Aftermovie",
-   "date": "2026-04-12T21:28Z",
-   "summary": "",
-   "source": "YouTube, Revision Demoparty",
-   "kind": "video",
-   "video": "gS5iS4HBTJg",
-   "channel": "Revision Demoparty"
   },
   {
    "url": "https://gotpapers.scene.org/?p=4242",

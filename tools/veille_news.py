@@ -174,6 +174,7 @@ YT_CHANNELS = {  # chaînes officielles (flux Atom publics de YouTube)
     "Flashparty": "UCCvT83mOytNZRF4ALgSHC6Q",
     "MountainBytes": "UCDBF5DFsM318zQtQNn5XWZA",
     "Xenium": "UCpq9BQ4eDHK9O2kejmo_YWQ",
+    "Silly Venture": "UCbnzkRaH_xBCSj4qEM1WT0w",
 }
 ATOM = "{http://www.w3.org/2005/Atom}"
 YT = "{http://www.youtube.com/xml/schemas/2015}"
