@@ -923,6 +923,32 @@
     "cc": "NO",
     "year": 2026
    }
+  },
+  {
+   "type": "press",
+   "source": "CheshireCat's basket",
+   "title": "Des messages cachés dans la démo « Sphère »",
+   "t_en": "Hidden messages in the \"Sphère\" demo",
+   "date": "2023-11-13",
+   "lang": "fr",
+   "url": "https://thecheshirec.at/2023/11/13/des-messages-caches-dans-la-demo-sphere/",
+   "paid": false,
+   "author": "",
+   "fr": "Analyse technique et rétro-ingénierie de messages cachés dans une démo Amstrad CPC.",
+   "en": "Technical analysis and reverse engineering of hidden messages inside an Amstrad CPC demo."
+  },
+  {
+   "type": "press",
+   "source": "Les Mondes de CyborgJeff",
+   "title": "8000 octets, un mouton et une fleur.",
+   "t_en": "8000 bytes, a sheep and a flower.",
+   "date": "2023-04-11",
+   "lang": "fr",
+   "url": "https://www.lesmondesdecyborgjeff.be/2023/04/11/8000-octets-un-mouton-et-une-fleur/",
+   "paid": false,
+   "author": "CyborgJeff",
+   "fr": "Retour d'un scener francophone sur la création d'une intro de 8 Ko pour Amiga à Revision.",
+   "en": "A French-speaking scener's write-up on creating an 8k Amiga intro for Revision."
   }
  ]
 }

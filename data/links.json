@@ -192,6 +192,30 @@
      "url": "https://wanted.scene.org",
      "fr": "Petites annonces de collaboration entre sceners (codeurs, graphistes, musiciens).",
      "en": "Collaboration classifieds for sceners (coders, graphicians, musicians)."
+    },
+    {
+     "name": "Crinkler",
+     "url": "http://crinkler.net",
+     "fr": "Compresseur et éditeur de liens de référence pour les intros Windows de 1 Ko, 4 Ko et 64 Ko.",
+     "en": "Reference compressor and linker for Windows 1k, 4k and 64k intros."
+    },
+    {
+     "name": "KodeLife",
+     "url": "https://hexler.net/kodelife",
+     "fr": "Éditeur de shaders en temps réel utilisé en live coding et en demoparty.",
+     "en": "Real-time GPU shader editor used in live coding and demoparties."
+    },
+    {
+     "name": "PICO-8",
+     "url": "https://www.lexaloffle.com/pico-8.php",
+     "fr": "Console virtuelle populaire pour les petites démos et la taille contrainte.",
+     "en": "Fantasy console popular for tiny demos and sizecoding."
+    },
+    {
+     "name": "Notch",
+     "url": "https://www.notch.one",
+     "fr": "Outil de création graphique temps réel issu de la démoscène.",
+     "en": "Real-time graphics authoring tool born out of the demoscene."
     }
    ]
   },
@@ -259,6 +283,12 @@
      "url": "https://www.cvgm.net",
      "fr": "Radio de musique de jeux vidéo et de démos.",
      "en": "Video game and demo music radio."
+    },
+    {
+     "name": "OpenMPT",
+     "url": "https://openmpt.org",
+     "fr": "Tracker musical libre pour composer aux formats MOD, XM, IT et S3M.",
+     "en": "Free music tracker for composing MOD, XM, IT and S3M modules."
     }
    ]
   },
@@ -469,6 +499,13 @@
      "fr": "Portail francophone consacré à la démoscène.",
      "en": "French-language portal dedicated to the demoscene.",
      "cc": "FR"
+    },
+    {
+     "name": "L'Alchimie (Triple A)",
+     "url": "https://www.triplea.fr/alchimie/",
+     "cc": "FR",
+     "fr": "Rassemblement et demoparty multi-plateforme en Ardèche (France).",
+     "en": "Multi-platform gathering and demoparty in Ardèche, France."
     }
    ]
   },
@@ -663,6 +700,13 @@
      "fr": "Suède, Amiga et PC.",
      "en": "Sweden, Amiga and PC.",
      "cc": "SE"
+    },
+    {
+     "name": "Gargaj",
+     "url": "https://gargaj.umlaut.hu",
+     "cc": "HU",
+     "fr": "Hongrie, site personnel du scener Gargaj (Conspiracy, Bonzomatic).",
+     "en": "Hungary, personal site of scener Gargaj (Conspiracy, Bonzomatic)."
     }
    ]
   },
@@ -758,6 +802,12 @@
      "fr": "L'article de l'encyclopédie en français.",
      "en": "The French-language encyclopedia article.",
      "name_en": "Wikipedia (French): Scène démo"
+    },
+    {
+     "name": "The Tunnel",
+     "url": "https://datunnel.blogspot.com",
+     "fr": "Blog consacré aux productions et à l'actualité de la démoscène.",
+     "en": "Blog dedicated to demoscene productions and news."
     }
    ]
   }
