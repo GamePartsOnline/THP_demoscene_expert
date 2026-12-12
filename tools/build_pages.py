@@ -50,7 +50,7 @@ PAGES = [
         "title_en": "Demoparty categories: demos, intros, graphics, music | Next Effect",
         "desc": "Explication des catégories de compétition (compos) en demoparty : démo, 64k, 4k, sizecoding, pixel art, ASCII/ANSI, executable graphics, tracker, chiptune, shader showdown et wild.",
         "schema": "CollectionPage",
-        "script": None,
+        "script": "js/fx.js",
     },
     {
         "file": "bibliotheque.html",

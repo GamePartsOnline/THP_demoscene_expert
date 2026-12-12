@@ -68,12 +68,18 @@
 
 <main id="main" class="container py-5">
     <section class="add-source p-4 mb-5" aria-labelledby="why-title">
-        <h2 id="why-title" class="h5 font-monospace text-neon mb-2"><span lang="fr">Pourquoi les catégories varient d'une party à l'autre</span><span lang="en">Why categories vary from party to party</span></h2>
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+            <h2 id="why-title" class="h5 font-monospace text-neon mb-0"><span lang="fr">Pourquoi les catégories varient d'une party à l'autre</span><span lang="en">Why categories vary from party to party</span></h2>
+            <button id="fxToggle" type="button" class="btn btn-sm btn-outline-secondary" aria-pressed="false"><i class="fas fa-pause me-1" aria-hidden="true"></i><span lang="fr">Pause animations</span><span lang="en">Pause animations</span></button>
+        </div>
         <p class="justify mb-0"><span lang="fr">Chaque demoparty choisit son propre programme selon ses machines de prédilection et son public : une rencontre généraliste comme Revision sépare le PC, l'Amiga et l'oldschool ; une party rétro (Silly Venture, Forever, Xenium) met l'accent sur les puces 8 et 16 bits ; Lovebyte se consacre uniquement aux minuscules intros de 32 à 1024 octets. Vérifiez toujours le règlement de la party avant de soumettre.</span><span lang="en">Every demoparty sets its own schedule based on its target machines and community: a large multi-platform event like Revision separates PC, Amiga and oldschool; a retro party (Silly Venture, Forever, Xenium) focuses on 8 and 16-bit chips; Lovebyte is dedicated solely to tiny intros from 32 to 1024 bytes. Always check the party rules before submitting.</span></p>
     </section>
 
     <section class="mb-5" aria-labelledby="cat-code">
-        <h2 id="cat-code" class="h4 font-monospace text-accent mb-3"><span lang="fr">Démos et intros (code en temps réel)</span><span lang="en">Demos and intros (real-time code)</span></h2>
+        <div class="d-flex flex-wrap align-items-center gap-3 mb-3">
+            <canvas class="demo-fx rounded" data-fx="tunnel" width="120" height="68" role="img" aria-label="Effet de tunnel en temps réel" data-label-fr="Effet de tunnel en temps réel" data-label-en="Real-time tunnel effect"></canvas>
+            <h2 id="cat-code" class="h4 font-monospace text-accent mb-0"><span lang="fr">Démos et intros (code en temps réel)</span><span lang="en">Demos and intros (real-time code)</span></h2>
+        </div>
         <div class="row g-4">
             <div class="col-md-6 col-lg-4"><article class="card h-100 story"><div class="card-body d-flex flex-column gap-2 p-4">
                 <h3 class="h6 fw-bold mb-0"><i class="fas fa-film me-2 text-accent" aria-hidden="true"></i><span lang="fr">Demo (sans limite ou multi-Mo)</span><span lang="en">Demo (unrestricted or multi-MB)</span></h3>
@@ -96,7 +102,10 @@
     </section>
 
     <section class="mb-5" aria-labelledby="cat-gfx">
-        <h2 id="cat-gfx" class="h4 font-monospace text-accent mb-3"><span lang="fr">Graphisme</span><span lang="en">Graphics</span></h2>
+        <div class="d-flex flex-wrap align-items-center gap-3 mb-3">
+            <canvas class="demo-fx rounded" data-fx="rotozoom" width="120" height="68" role="img" aria-label="Effet rotozoom en temps réel" data-label-fr="Effet rotozoom en temps réel" data-label-en="Real-time rotozoom effect"></canvas>
+            <h2 id="cat-gfx" class="h4 font-monospace text-accent mb-0"><span lang="fr">Graphisme</span><span lang="en">Graphics</span></h2>
+        </div>
         <div class="row g-4">
             <div class="col-md-6 col-lg-4"><article class="card h-100 story"><div class="card-body d-flex flex-column gap-2 p-4">
                 <h3 class="h6 fw-bold mb-0"><i class="fas fa-palette me-2 text-accent" aria-hidden="true"></i>Pixel Art &amp; Oldschool GFX</h3>
@@ -119,7 +128,10 @@
     </section>
 
     <section class="mb-5" aria-labelledby="cat-music">
-        <h2 id="cat-music" class="h4 font-monospace text-accent mb-3"><span lang="fr">Musique</span><span lang="en">Music</span></h2>
+        <div class="d-flex flex-wrap align-items-center gap-3 mb-3">
+            <canvas class="demo-fx rounded" data-fx="rasterbars" width="120" height="68" role="img" aria-label="Barres de couleurs animées" data-label-fr="Barres de couleurs animées" data-label-en="Animated raster bars"></canvas>
+            <h2 id="cat-music" class="h4 font-monospace text-accent mb-0"><span lang="fr">Musique</span><span lang="en">Music</span></h2>
+        </div>
         <div class="row g-4">
             <div class="col-md-6 col-lg-4"><article class="card h-100 story"><div class="card-body d-flex flex-column gap-2 p-4">
                 <h3 class="h6 fw-bold mb-0"><i class="fas fa-sliders me-2 text-accent" aria-hidden="true"></i>Tracked Music</h3>
@@ -142,7 +154,10 @@
     </section>
 
     <section aria-labelledby="cat-live">
-        <h2 id="cat-live" class="h4 font-monospace text-accent mb-3"><span lang="fr">En direct et formats libres</span><span lang="en">Live and open formats</span></h2>
+        <div class="d-flex flex-wrap align-items-center gap-3 mb-3">
+            <canvas class="demo-fx rounded" data-fx="plasma" width="120" height="68" role="img" aria-label="Effet plasma en temps réel" data-label-fr="Effet plasma en temps réel" data-label-en="Real-time plasma effect"></canvas>
+            <h2 id="cat-live" class="h4 font-monospace text-accent mb-0"><span lang="fr">En direct et formats libres</span><span lang="en">Live and open formats</span></h2>
+        </div>
         <div class="row g-4">
             <div class="col-md-6 col-lg-4"><article class="card h-100 story"><div class="card-body d-flex flex-column gap-2 p-4">
                 <h3 class="h6 fw-bold mb-0"><i class="fas fa-bolt me-2 text-accent" aria-hidden="true"></i>Shader Showdown &amp; Byte Battle</h3>
@@ -176,5 +191,6 @@
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
 <script src="js/site.js?v=2026121217" defer></script>
+<script src="js/fx.js?v=2026121217" defer></script>
 </body>
 </html>
