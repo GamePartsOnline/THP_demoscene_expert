@@ -49,7 +49,7 @@
         var items = data.items.filter(function (i) {
             if (type && i.type !== type) return false;
             if (lang && i.lang !== lang) return false;
-            if (q && (i.title + ' ' + i.source + ' ' + i.fr + ' ' + i.en).toLowerCase().indexOf(q) < 0) return false;
+            if (q && (i.title + ' ' + (i.t_fr || '') + ' ' + (i.t_en || '') + ' ' + i.source + ' ' + i.fr + ' ' + i.en).toLowerCase().indexOf(q) < 0) return false;
             return true;
         }).sort(function (a, b) { return a.date < b.date ? 1 : -1; });
         var pages = Math.max(1, Math.ceil(items.length / PER_PAGE));
@@ -75,6 +75,9 @@
             a.rel = 'noopener';
             h.appendChild(a);
             body.appendChild(h);
+            /* Titre original conservé (référence exacte) ; traduction dans la langue du site si différente */
+            var tr = SITE.lang() === 'fr' ? (i.lang !== 'fr' && i.t_fr) : (i.lang !== 'en' && i.t_en);
+            if (tr) body.appendChild(el('p', 'small fst-italic text-body-secondary mb-0', SITE.t('Traduction : ', 'Translation: ') + tr));
             /* Source toujours citée : éditeur ou média, auteur, et nom du site où se trouve le texte */
             var src = el('p', 'small mb-0');
             src.appendChild(el('span', 'text-body-secondary', SITE.t('Source : ', 'Source: ')));

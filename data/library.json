@@ -12,7 +12,8 @@
    "paid": false,
    "fr": "Des cracktros aux demoparties : comment les démos sont faites, classées et jugées.",
    "en": "From cracktros to demoparties: how demos are made, categorised and judged.",
-   "author": ""
+   "author": "",
+   "t_en": "The history of the demoscene"
   },
   {
    "type": "press",
@@ -24,7 +25,9 @@
    "paid": false,
    "fr": "Annonce de la Breakpoint 2006 à Bingen, environ 1 000 participants attendus.",
    "en": "Preview of Breakpoint 2006 in Bingen, about 1,000 participants expected.",
-   "author": ""
+   "author": "",
+   "t_fr": "Breakpoint 06 : une demoparty pour ceux qui boudent Pâques",
+   "t_en": "Breakpoint 06: a demoparty for Easter grumps"
   },
   {
    "type": "press",
@@ -36,7 +39,9 @@
    "paid": false,
    "fr": "Breakpoint 2007 : environ 1 000 visiteurs de 30 pays, avec un appel aux débutants.",
    "en": "Breakpoint 2007: about 1,000 visitors from 30 countries, newcomers welcome.",
-   "author": ""
+   "author": "",
+   "t_fr": "Le rendez-vous de Pâques de la démoscène",
+   "t_en": "The demoscene's Easter gathering"
   },
   {
    "type": "press",
@@ -48,7 +53,9 @@
    "paid": false,
    "fr": "Fin de la Breakpoint : les bénévoles passent la main, les nouveaux venus se font rares.",
    "en": "Breakpoint ends as volunteer organisers step down and newcomers grow scarce.",
-   "author": ""
+   "author": "",
+   "t_fr": "La démoscène fait ses adieux à la Breakpoint",
+   "t_en": "The demoscene says goodbye to Breakpoint"
   },
   {
    "type": "press",
@@ -60,7 +67,8 @@
    "paid": false,
    "fr": "Présentation de Moleman 2, documentaire de 90 minutes sur des sceners hongrois.",
    "en": "Presents Moleman 2, a 90-minute documentary on mostly Hungarian sceners.",
-   "author": ""
+   "author": "",
+   "t_fr": "Un nouveau documentaire complet sur la démoscène"
   },
   {
    "type": "press",
@@ -72,7 +80,8 @@
    "paid": false,
    "fr": "Présente la démoscène à travers le documentaire Moleman 2.",
    "en": "Introduces the demoscene through the Moleman 2 documentary.",
-   "author": ""
+   "author": "",
+   "t_fr": "Demoscene, The Art of the Algorithms retrace l'histoire d'une sous-culture numérique"
   },
   {
    "type": "press",
@@ -84,7 +93,8 @@
    "paid": false,
    "fr": "Moleman 2 et les liens entre la démoscène et le jeu vidéo.",
    "en": "Moleman 2 and the ties between the demoscene and video games.",
-   "author": ""
+   "author": "",
+   "t_fr": "Comment une sous-culture en influence-t-elle une autre ? Moleman 2 montre la voie"
   },
   {
    "type": "press",
@@ -96,7 +106,8 @@
    "paid": false,
    "fr": "Les démos gagnantes de l'Assembly 2012 à Helsinki.",
    "en": "Winning demos of Assembly Summer 2012 in Helsinki.",
-   "author": ""
+   "author": "",
+   "t_fr": "Les démos de l'Assembly Summer 2012"
   },
   {
    "type": "review",
@@ -108,7 +119,8 @@
    "paid": false,
    "fr": "Critique du documentaire de Szilárd Matusik.",
    "en": "Review of Szilárd Matusik's documentary.",
-   "author": ""
+   "author": "",
+   "t_fr": "Moleman 2 : Demoscene, The Art of the Algorithms"
   },
   {
    "type": "press",
@@ -120,7 +132,8 @@
    "paid": false,
    "fr": "« The Timeless », intro 64k de Mercury présentée à la Revision.",
    "en": "Mercury's 64k intro The Timeless, shown at Revision.",
-   "author": ""
+   "author": "",
+   "t_fr": "Cette incroyable animation est née d'un code qui tiendrait sur une disquette"
   },
   {
    "type": "press",
@@ -132,7 +145,9 @@
    "paid": false,
    "fr": "Reportage danois à la Revision 2018, à Sarrebruck.",
    "en": "Danish report from Revision 2018 in Saarbrücken.",
-   "author": ""
+   "author": "",
+   "t_fr": "Reportage dans une sous-culture oubliée",
+   "t_en": "Report from a forgotten subculture"
   },
   {
    "type": "press",
@@ -144,7 +159,8 @@
    "paid": false,
    "fr": "Pourquoi la démoscène ne s'est jamais vraiment implantée aux États-Unis.",
    "en": "Why the demoscene never really took root in the US.",
-   "author": ""
+   "author": "",
+   "t_fr": "Qui a tué la démoscène américaine ?"
   },
   {
    "type": "press",
@@ -156,7 +172,8 @@
    "paid": false,
    "fr": "La Finlande inscrit la démoscène à son inventaire national du patrimoine vivant.",
    "en": "Finland adds the demoscene to its national inventory of living heritage.",
-   "author": ""
+   "author": "",
+   "t_fr": "La démoscène reconnue patrimoine culturel de la Finlande"
   },
   {
    "type": "press",
@@ -168,7 +185,9 @@
    "paid": false,
    "fr": "Premier pays à reconnaître une forme d'art numérique comme patrimoine immatériel.",
    "en": "First country to recognise a digital art form as intangible heritage.",
-   "author": ""
+   "author": "",
+   "t_fr": "La Finlande déclare la démoscène patrimoine culturel national",
+   "t_en": "Finland declares the demoscene national cultural heritage"
   },
   {
    "type": "press",
@@ -180,7 +199,8 @@
    "paid": false,
    "fr": "Après la Finlande, l'association MO5.COM appelle à une démarche en France.",
    "en": "After Finland, the MO5.COM association calls for a French bid.",
-   "author": ""
+   "author": "",
+   "t_en": "The demoscene as intangible cultural heritage of humanity?"
   },
   {
    "type": "institution",
@@ -192,7 +212,8 @@
    "paid": false,
    "fr": "Première culture numérique inscrite à l'inventaire finlandais.",
    "en": "First digital culture in Finland's living heritage inventory.",
-   "author": ""
+   "author": "",
+   "t_fr": "La démoscène inscrite à l'inventaire national du patrimoine vivant"
   },
   {
    "type": "press",
@@ -204,7 +225,9 @@
    "paid": true,
    "fr": "L'Allemagne inscrit la démoscène à son registre national du patrimoine immatériel.",
    "en": "Germany adds the demoscene to its national intangible heritage register.",
-   "author": ""
+   "author": "",
+   "t_fr": "La démoscène reconnue patrimoine culturel immatériel",
+   "t_en": "Demoscene recognised as intangible cultural heritage"
   },
   {
    "type": "press",
@@ -216,7 +239,9 @@
    "paid": false,
    "fr": "Première forme culturelle numérique du registre allemand.",
    "en": "First digital cultural form in Germany's register.",
-   "author": ""
+   "author": "",
+   "t_fr": "Art numérique : la démoscène devient patrimoine culturel immatériel",
+   "t_en": "Digital art: the demoscene becomes intangible cultural heritage"
   },
   {
    "type": "press",
@@ -228,7 +253,8 @@
    "paid": false,
    "fr": "Flopine (Cookie Collective) explique les catégories de démos et le live coding.",
    "en": "Flopine (Cookie Collective) explains demo categories and live coding.",
-   "author": ""
+   "author": "",
+   "t_en": "Demoscene: behind the scenes of an unusual art, by Florine Fouquart aka Flopine"
   },
   {
    "type": "press",
@@ -240,7 +266,9 @@
    "paid": false,
    "fr": "La Pologne inscrit la démoscène à sa liste nationale (le titre parle à tort de l'UNESCO).",
    "en": "Poland adds the demoscene to its national list (the headline wrongly says UNESCO).",
-   "author": ""
+   "author": "",
+   "t_fr": "La démoscène polonaise inscrite sur la liste du patrimoine culturel immatériel",
+   "t_en": "Polish demoscene added to the intangible cultural heritage list"
   },
   {
    "type": "press",
@@ -252,7 +280,8 @@
    "paid": false,
    "fr": "Les Pays-Bas reconnaissent à leur tour la démoscène.",
    "en": "The Netherlands recognises the demoscene in turn.",
-   "author": ""
+   "author": "",
+   "t_fr": "La démoscène, désormais un élément irremplaçable du patrimoine culturel"
   },
   {
    "type": "press",
@@ -264,7 +293,9 @@
    "paid": false,
    "fr": "La radio-télévision suisse : des crackers à une tradition vivante reconnue.",
    "en": "Swiss public broadcaster: from crackers to a recognised living tradition.",
-   "author": ""
+   "author": "",
+   "t_fr": "La démoscène : de l'underground informatique au patrimoine culturel",
+   "t_en": "The demo scene: from computer underground to cultural heritage"
   },
   {
    "type": "press",
@@ -276,7 +307,8 @@
    "paid": false,
    "fr": "La Suède inscrit la démoscène à son inventaire national (et non à l'UNESCO).",
    "en": "Sweden lists the demoscene nationally (not with UNESCO).",
-   "author": ""
+   "author": "",
+   "t_fr": "La démoscène inscrite au patrimoine culturel immatériel en Suède"
   },
   {
    "type": "press",
@@ -288,7 +320,8 @@
    "paid": false,
    "fr": "L'association porteuse du dossier annonce l'inscription à l'inventaire national.",
    "en": "The association behind the bid announces the national listing.",
-   "author": ""
+   "author": "",
+   "t_en": "The demoscene finally recognised as cultural heritage in France"
   },
   {
    "type": "press",
@@ -300,7 +333,8 @@
    "paid": true,
    "fr": "Première pratique numérique inscrite au patrimoine immatériel français.",
    "en": "First digital practice in France's intangible heritage inventory.",
-   "author": ""
+   "author": "",
+   "t_en": "France now recognises the demoscene as cultural heritage"
   },
   {
    "type": "press",
@@ -312,7 +346,8 @@
    "paid": false,
    "fr": "La démoscène reconnue comme discipline artistique et défi technique.",
    "en": "The demoscene recognised as an art form and a technical challenge.",
-   "author": ""
+   "author": "",
+   "t_en": "France adds the demoscene to its national heritage"
   },
   {
    "type": "audio",
@@ -324,7 +359,8 @@
    "paid": false,
    "fr": "Podcast : une présentation de la démoscène et de sa reconnaissance.",
    "en": "Podcast: an introduction to the demoscene and its recognition.",
-   "author": ""
+   "author": "",
+   "t_en": "Episode 55: Rotozoom on the demoscene"
   },
   {
    "type": "press",
@@ -336,7 +372,8 @@
    "paid": false,
    "fr": "« DEMO », projet de long métrage sur l'époque Atari ST et Amiga.",
    "en": "DEMO, a feature film project set in the Atari ST and Amiga era.",
-   "author": ""
+   "author": "",
+   "t_en": "Alex Pilot launches a film project about 16/32-bit demomakers"
   },
   {
    "type": "institution",
@@ -348,7 +385,8 @@
    "paid": false,
    "fr": "Reportage officiel : origines des années 1980 et pratique actuelle.",
    "en": "Official report: 1980s roots and today's practice.",
-   "author": ""
+   "author": "",
+   "t_en": "The demoscene, a free culture where art meets technology"
   },
   {
    "type": "institution",
@@ -360,7 +398,8 @@
    "paid": false,
    "fr": "Communiqué : la démoscène parmi les 14 éléments inclus en 2025.",
    "en": "Press release: the demoscene among the 14 elements included in 2025.",
-   "author": ""
+   "author": "",
+   "t_en": "National ceremony for inclusion in the national intangible cultural heritage inventory"
   },
   {
    "type": "press",
@@ -372,7 +411,8 @@
    "paid": false,
    "fr": "La démoscène est citée parmi les nouveaux patrimoines immatériels français.",
    "en": "The demoscene is named among France's new intangible heritage items.",
-   "author": ""
+   "author": "",
+   "t_en": "Electronic music added to France's intangible heritage"
   },
   {
    "type": "press",
@@ -384,7 +424,8 @@
    "paid": false,
    "fr": "À la Paris Games Week, trois figures de la scène française reviennent sur l'inscription.",
    "en": "At Paris Games Week, three French scene figures discuss the listing.",
-   "author": ""
+   "author": "",
+   "t_en": "From floppy disk to museum: the demoscene listed as cultural heritage"
   },
   {
    "type": "press",
@@ -396,7 +437,8 @@
    "paid": false,
    "fr": "Compte rendu de la Revision 2026 : gagnants PC, Amiga et oldskool.",
    "en": "Revision 2026 report: PC, Amiga and oldskool winners.",
-   "author": ""
+   "author": "",
+   "t_fr": "Revision 2026 : gagnants, ambiance, et pourquoi la démoscène compte toujours"
   },
   {
    "type": "thesis",
@@ -408,7 +450,8 @@
    "url": "https://journal.fi/tekniikanwaiheita/article/download/82326/41551/119390",
    "paid": false,
    "fr": "Thèse fondatrice : la scène vue comme un ensemble de pratiques liées aux époques, aux lieux et aux machines.",
-   "en": "Founding dissertation: the scene as practices tied to periods, places and machines."
+   "en": "Founding dissertation: the scene as practices tied to periods, places and machines.",
+   "t_fr": "Les temps changent dans la démoscène : une communauté créative et son rapport à la technique"
   },
   {
    "type": "paper",
@@ -420,7 +463,8 @@
    "url": "https://widerscreen.fi/numerot/2014-1-2/crackers-became-us-demosceners/",
    "paid": false,
    "fr": "Le passage des crackers aux démosceneurs fut progressif, pas une rupture nette.",
-   "en": "The shift from crackers to demosceners was gradual, not a clean break."
+   "en": "The shift from crackers to demosceners was gradual, not a clean break.",
+   "t_fr": "Comment ces crackers sont devenus nous, les démoscèneurs"
   },
   {
    "type": "paper",
@@ -432,7 +476,8 @@
    "url": "https://widerscreen.fi/numerot/2014-1-2/amis-euros-software-import-contacts-european-american-cracking-scenes/",
    "paid": false,
    "fr": "Les circuits transatlantiques d'échange de logiciels des groupes C64 dans les années 1980.",
-   "en": "1980s transatlantic software routes between C64 cracking groups."
+   "en": "1980s transatlantic software routes between C64 cracking groups.",
+   "t_fr": "Amis et Euros : importation de logiciels et contacts entre scènes du cracking européenne et américaine"
   },
   {
    "type": "paper",
@@ -444,7 +489,8 @@
    "url": "https://widerscreen.fi/numerot/2014-1-2/animation-demoscene-obfuscation-category-demonstrate-skills-without-adhering-real-time-principle/",
    "paid": false,
    "fr": "Comment l'animation est devenue une catégorie de compétition à part.",
-   "en": "How animation became a competition category of its own."
+   "en": "How animation became a competition category of its own.",
+   "t_fr": "L'animation dans la démoscène : de l'obscurcissement à la catégorie"
   },
   {
    "type": "paper",
@@ -456,19 +502,22 @@
    "url": "https://widerscreen.fi/numerot/2014-1-2/chipmusic-fakebit-discourse-authenticity-chipscene/",
    "paid": false,
    "fr": "Les débats sur l'authenticité dans la scène chipmusic.",
-   "en": "Authenticity debates in the chipmusic scene."
+   "en": "Authenticity debates in the chipmusic scene.",
+   "t_fr": "Chipmusic, fakebit et discours d'authenticité dans la scène chip"
   },
   {
    "type": "paper",
    "source": "WiderScreen",
    "author": "Antti Silvast, Markku Reunanen",
-   "title": "Skenet / Scenes : numéro spécial démo, cracking, warez et chipmusic",
+   "title": "Skenet / Scenes",
    "date": "2014",
-   "lang": "en",
+   "lang": "fi",
    "url": "https://widerscreen.fi/numerot/2014-1-2/",
    "paid": false,
    "fr": "Numéro spécial de six articles de recherche sur les scènes informatiques.",
-   "en": "Special issue of six peer-reviewed articles on computer scenes."
+   "en": "Special issue of six peer-reviewed articles on computer scenes.",
+   "t_fr": "Scènes",
+   "t_en": "Scenes"
   },
   {
    "type": "paper",
@@ -480,7 +529,8 @@
    "url": "https://ijoc.org/index.php/ijoc/article/download/3731/1345",
    "paid": false,
    "fr": "Les crack intros vues comme histoire, création et moyen de communication.",
-   "en": "Crack intros as history, creative work and communication medium."
+   "en": "Crack intros as history, creative work and communication medium.",
+   "t_fr": "Crack intros : piratage, créativité et communication"
   },
   {
    "type": "paper",
@@ -492,7 +542,8 @@
    "url": "https://zeithistorische-forschungen.de/2-2012/4746",
    "paid": false,
    "fr": "La scène du cracking comme sous-culture adolescente, avec ses codes et ses rituels.",
-   "en": "The cracking scene as a teenage subculture with its own codes and rituals."
+   "en": "The cracking scene as a teenage subculture with its own codes and rituals.",
+   "t_fr": "Les « illégaux » : une histoire des sous-cultures numériques en Europe dans les années 1980"
   },
   {
    "type": "paper",
@@ -504,7 +555,8 @@
    "url": "https://digilab.uwr.edu.pl/en/dlibra/publication/111786/computer-dealer-demos-selling-home-computers-with-bouncing-balls-and-animated-logos-wasiak-patryk",
    "paid": true,
    "fr": "Les démos de revendeurs qui servaient à vendre les micro-ordinateurs.",
-   "en": "Dealer demos used to sell home computers."
+   "en": "Dealer demos used to sell home computers.",
+   "t_fr": "Les démos de revendeurs : vendre des ordinateurs avec des balles rebondissantes et des logos animés"
   },
   {
    "type": "paper",
@@ -516,7 +568,8 @@
    "url": "https://widerscreen.fi/numerot/2020-2-3/the-polish-amiga-scene-as-a-brand-community/",
    "paid": false,
    "fr": "Comment les amigaïstes polonais ont fait vivre la machine après Commodore.",
-   "en": "How Polish Amiga users kept the platform alive after Commodore."
+   "en": "How Polish Amiga users kept the platform alive after Commodore.",
+   "t_fr": "La scène Amiga polonaise comme communauté de marque"
   },
   {
    "type": "paper",
@@ -528,7 +581,8 @@
    "url": "https://widerscreen.fi/numerot/2020-2-3/new-scenes-new-markets-the-global-expansion-of-the-cracking-scene-late-1980s-to-early-1990s/",
    "paid": false,
    "fr": "L'expansion mondiale du cracking, de l'Europe de l'Est à l'Amérique latine.",
-   "en": "The cracking scene's global spread, from Eastern Europe to Latin America."
+   "en": "The cracking scene's global spread, from Eastern Europe to Latin America.",
+   "t_fr": "Nouvelles scènes, nouveaux marchés : l'expansion mondiale de la scène du cracking"
   },
   {
    "type": "paper",
@@ -540,7 +594,9 @@
    "url": "https://doks.zeitgeschichte-digital.de/doks/files/2635/albert_subkultur_piraterie_und_neue_maerkte_2018_de.pdf",
    "paid": false,
    "fr": "La circulation internationale des logiciels piratés entre 1986 et 1995.",
-   "en": "International circulation of pirated software, 1986 to 1995."
+   "en": "International circulation of pirated software, 1986 to 1995.",
+   "t_fr": "Sous-culture, piratage et nouveaux marchés",
+   "t_en": "Subculture, piracy and new markets"
   },
   {
    "type": "book",
@@ -552,7 +608,9 @@
    "url": "https://www.transcript-verlag.de/978-3-8376-1749-8/kunst-code-und-maschine/",
    "paid": true,
    "fr": "Premier livre universitaire allemand sur l'esthétique de la démoscène.",
-   "en": "First German scholarly book on demoscene aesthetics."
+   "en": "First German scholarly book on demoscene aesthetics.",
+   "t_fr": "Art, code et machine : l'esthétique de la démoscène informatique",
+   "t_en": "Art, code and machine: the aesthetics of the computer demoscene"
   },
   {
    "type": "book",
@@ -564,7 +622,8 @@
    "url": "https://old.rhizome.org/community/31230",
    "paid": true,
    "fr": "Petit livre illustré, présenté comme le premier ouvrage sur la démoscène.",
-   "en": "Short illustrated book, presented as the first book on the demoscene."
+   "en": "Short illustrated book, presented as the first book on the demoscene.",
+   "t_fr": "La démoscène : l'art du temps réel"
   },
   {
    "type": "book",
@@ -576,7 +635,8 @@
    "url": "https://remix64.com/news/news-item-555.html",
    "paid": true,
    "fr": "Histoire illustrée des scènes C64 et Amiga.",
-   "en": "Illustrated history of the C64 and Amiga scenes."
+   "en": "Illustrated history of the C64 and Amiga scenes.",
+   "t_fr": "Freax : brève histoire de la démoscène, tome 1"
   },
   {
    "type": "thesis",
@@ -588,7 +648,8 @@
    "url": "https://www.deutsche-digitale-bibliothek.de/item/LMJRLMUIVWCIB7ECAC4WNPQJQ3PVRNCM?lang=en",
    "paid": true,
    "fr": "Une méthode pour faire de la démoscène une source des humanités numériques.",
-   "en": "A method to make the demoscene a digital humanities source."
+   "en": "A method to make the demoscene a digital humanities source.",
+   "t_fr": "Concevoir le savoir d'un patrimoine sous-culturel numérique : la démoscène"
   },
   {
    "type": "paper",
@@ -600,7 +661,8 @@
    "url": "https://publish.fid-media.de/server/api/core/bitstreams/8e728062-0062-4060-968e-982f360ed947/content",
    "paid": false,
    "fr": "La démoscène comme culture de la démonstration de savoir-faire.",
-   "en": "The demoscene as a culture of showing skills."
+   "en": "The demoscene as a culture of showing skills.",
+   "t_fr": "Savoir-faire démo dans des environnements technologiques sauvages : la démoscène"
   },
   {
    "type": "thesis",
@@ -612,7 +674,8 @@
    "url": "https://ora.ox.ac.uk/objects/uuid:2c16d1ac-10c8-4493-b624-ebe5be41c9f4",
    "paid": false,
    "fr": "Ethnographie de la création en réseau dans la scène chipmusic.",
-   "en": "Ethnography of networked creativity in the chipmusic scene."
+   "en": "Ethnography of networked creativity in the chipmusic scene.",
+   "t_fr": "Créativité en réseau : regards ethnographiques sur la chipmusic"
   },
   {
    "type": "thesis",
@@ -624,7 +687,8 @@
    "url": "https://lup.lub.lu.se/student-papers/record/1662548",
    "paid": false,
    "fr": "Entretiens avec dix musiciens chip sur leurs outils et leurs contraintes.",
-   "en": "Interviews with ten chip musicians on tools and constraints."
+   "en": "Interviews with ten chip musicians on tools and constraints.",
+   "t_fr": "Utilisateurs avancés et marionnettes rétro : méthodes et motivations de la chipmusic"
   },
   {
    "type": "paper",
@@ -636,7 +700,9 @@
    "url": "https://apcz.umk.pl/LSE/article/view/55083",
    "paid": false,
    "fr": "Bilan de la reconnaissance patrimoniale en Pologne, avec une enquête auprès des sceners.",
-   "en": "Lessons from Poland's heritage recognition, with a survey of sceners."
+   "en": "Lessons from Poland's heritage recognition, with a survey of sceners.",
+   "t_fr": "Défis et possibilités de la protection du patrimoine culturel immatériel : leçons de la démoscène",
+   "t_en": "Challenges and opportunities in safeguarding intangible cultural heritage: lessons from the demoscene"
   },
   {
    "type": "paper",
@@ -648,7 +714,8 @@
    "url": "https://pressto.amu.edu.pl/index.php/i/article/view/38608",
    "paid": false,
    "fr": "Entretien sur la scène polonaise et son inscription au patrimoine en 2021.",
-   "en": "Interview on the Polish scene and its 2021 heritage listing."
+   "en": "Interview on the Polish scene and its 2021 heritage listing.",
+   "t_fr": "La démoscène polonaise, entre passé et avenir"
   },
   {
    "type": "paper",
@@ -660,7 +727,8 @@
    "url": "https://hal.science/hal-00932044v2",
    "paid": false,
    "fr": "Compare la contrainte du support dans la bande dessinée et dans la démo.",
-   "en": "Compares medium constraints in comics and demomaking."
+   "en": "Compares medium constraints in comics and demomaking.",
+   "t_en": "Limits of the medium: from comics to the demomaking scene"
   },
   {
    "type": "paper",
@@ -672,7 +740,8 @@
    "url": "https://hal.science/hal-05619453v1",
    "paid": false,
    "fr": "Présentation d'un projet de thèse sur la transmission et la préservation de la démoscène.",
-   "en": "A doctoral project on passing on and preserving the demoscene."
+   "en": "A doctoral project on passing on and preserving the demoscene.",
+   "t_en": "Digital art and posterity: the demoscene in the age of AI"
   },
   {
    "type": "thesis",
@@ -684,55 +753,61 @@
    "url": "https://theses.fr/s436569",
    "paid": false,
    "fr": "La seule thèse française en cours consacrée à la démoscène.",
-   "en": "The only French doctoral thesis in progress on the demoscene."
+   "en": "The only French doctoral thesis in progress on the demoscene.",
+   "t_en": "The demoscene: past, present and posterity in the age of artificial intelligence"
   },
   {
    "type": "paper",
    "source": "ACM SIGGRAPH History Archive",
    "author": "Vincent Scheib (modérateur)",
-   "title": "The Demo Scene (SIGGRAPH 2002, panel)",
+   "title": "The Demo Scene",
    "date": "2002",
    "lang": "en",
    "url": "https://history.siggraph.org/learning/the-demo-scene-moderated-by-vincent-scheib/",
    "paid": false,
    "fr": "Panel sur les techniques temps réel de la scène et leur apport à l'image de synthèse.",
-   "en": "Panel on the scene's real-time techniques and their value to graphics."
+   "en": "Panel on the scene's real-time techniques and their value to graphics.",
+   "t_fr": "La démoscène (panel SIGGRAPH 2002)"
   },
   {
    "type": "paper",
    "source": "ACM SIGGRAPH History Archive",
    "author": "Tomasz Bednarz",
-   "title": "Demoscene Underground Real-time Art Worldwide (SIGGRAPH 2019)",
+   "title": "Demoscene Underground Real-time Art Worldwide",
    "date": "2019",
    "lang": "en",
    "url": "https://history.siggraph.org/?p=150698",
    "paid": false,
    "fr": "Session de rencontre consacrée à la démoscène à SIGGRAPH 2019.",
-   "en": "Meet-up session on the demoscene at SIGGRAPH 2019."
+   "en": "Meet-up session on the demoscene at SIGGRAPH 2019.",
+   "t_fr": "L'art temps réel underground de la démoscène dans le monde (SIGGRAPH 2019)"
   },
   {
    "type": "report",
    "source": "Ministère de la Culture",
    "author": "",
-   "title": "La démoscène en France, un mouvement de création numérique populaire spontané (fiche d'inventaire)",
+   "title": "La démoscène en France, un mouvement de création numérique populaire spontané",
    "date": "2025",
    "lang": "fr",
    "url": "https://www.culture.gouv.fr/Media/Thematiques/Patrimoine-culturel-immateriel/Files/Fiches-inventaire-du-PCI/la-demoscene-en-france-un-mouvement-de-creation-numerique-populaire-spontane",
    "paid": false,
    "fr": "La fiche officielle d'inscription à l'Inventaire national du patrimoine immatériel.",
-   "en": "The official French intangible heritage inventory record."
+   "en": "The official French intangible heritage inventory record.",
+   "t_en": "The demoscene in France, a spontaneous grassroots digital art movement (inventory record)"
   },
   {
    "type": "report",
    "source": "Museovirasto (Agence finlandaise du patrimoine)",
    "author": "",
-   "title": "Demoscene (inventaire du patrimoine vivant)",
+   "title": "Demoscene",
    "date": "2020",
    "lang": "fi",
    "url": "https://wiki.aineetonkulttuuriperinto.fi/wiki/Demoscene",
    "paid": false,
    "fr": "La fiche finlandaise : compos, Assembly, transmission.",
-   "en": "The Finnish entry: compos, Assembly, transmission."
+   "en": "The Finnish entry: compos, Assembly, transmission.",
+   "t_fr": "Démoscène (fiche de l'inventaire finlandais du patrimoine vivant)",
+   "t_en": "Demoscene (Finnish living heritage inventory)"
   },
   {
    "type": "report",
@@ -744,7 +819,9 @@
    "url": "https://www.unesco.de/kultur-und-natur/immaterielles-kulturerbe/immaterielles-kulturerbe-deutschland/demoszene",
    "paid": false,
    "fr": "La fiche du registre national allemand du patrimoine immatériel.",
-   "en": "The German national intangible heritage register entry."
+   "en": "The German national intangible heritage register entry.",
+   "t_fr": "La démoscène, culture de l'animation numérique en temps réel",
+   "t_en": "The demoscene, a culture of real-time digital animation"
   },
   {
    "type": "report",
@@ -756,19 +833,23 @@
    "url": "https://www.kmk.org/aktuelles-1/artikelansicht/20-neueintraege-ins-bundesweite-verzeichnis-des-immateriellen-kulturerbes-gebaerdensprache-demoszene-und-streuobstanbau-gehoeren-seit-heute-zum-immateriellen-kulturerbe-in-deutschland.html",
    "paid": false,
    "fr": "La décision officielle d'inscrire la démoscène en Allemagne.",
-   "en": "The official decision listing the demoscene in Germany."
+   "en": "The official decision listing the demoscene in Germany.",
+   "t_fr": "20 nouvelles inscriptions au registre fédéral du patrimoine culturel immatériel",
+   "t_en": "20 new entries in the federal register of intangible cultural heritage"
   },
   {
    "type": "report",
    "source": "KIEN (patrimoine immatériel des Pays-Bas)",
    "author": "",
-   "title": "Demo scene (inventaire national)",
+   "title": "Demo scene",
    "date": "2023",
    "lang": "nl",
    "url": "https://immaterieelerfgoed.nl/en/democene",
    "paid": false,
    "fr": "La fiche néerlandaise, avec la première demoparty du pays à Venlo en 1987.",
-   "en": "The Dutch entry, with the country's first demoparty in Venlo in 1987."
+   "en": "The Dutch entry, with the country's first demoparty in Venlo in 1987.",
+   "t_fr": "La démoscène (inventaire du patrimoine immatériel des Pays-Bas)",
+   "t_en": "The demo scene (Dutch intangible heritage inventory)"
   },
   {
    "type": "report",
@@ -780,19 +861,23 @@
    "url": "https://www.levandekulturarv.se/forteckningen/element/demoscenen",
    "paid": false,
    "fr": "La fiche suédoise : une dizaine de parties par an, Triad, Fairlight, trackers.",
-   "en": "The Swedish entry: about ten parties a year, Triad, Fairlight, trackers."
+   "en": "The Swedish entry: about ten parties a year, Triad, Fairlight, trackers.",
+   "t_fr": "La démoscène (fiche de l'inventaire suédois)",
+   "t_en": "The demoscene (Swedish inventory)"
   },
   {
    "type": "report",
    "source": "Office fédéral de la culture (Suisse), via Zenodo",
    "author": "G. Albert, A. Joos, A. Kudra, S. Marinitsch, Y. Wey",
-   "title": "Demoszene, digitale Kreativität (traditions vivantes de Suisse)",
+   "title": "Demoszene, digitale Kreativität",
    "date": "2024",
    "lang": "de",
    "url": "https://zenodo.org/records/14173762",
    "paid": false,
    "fr": "La fiche suisse des traditions vivantes (inscription en 2023).",
-   "en": "The Swiss living traditions entry (listed in 2023)."
+   "en": "The Swiss living traditions entry (listed in 2023).",
+   "t_fr": "La démoscène, créativité numérique (traditions vivantes de Suisse)",
+   "t_en": "Demoscene, digital creativity (Swiss living traditions)"
   },
   {
    "type": "report",
@@ -804,7 +889,8 @@
    "url": "https://www.immateriellkulturarv.no/en/bidrag/the-demoscene-a-digital-community-across-borders-before-the-internet/",
    "paid": false,
    "fr": "L'enregistrement norvégien : The Gathering, Black Valley et une archive de 291 lettres.",
-   "en": "The Norwegian record: The Gathering, Black Valley and an archive of 291 letters."
+   "en": "The Norwegian record: The Gathering, Black Valley and an archive of 291 letters.",
+   "t_fr": "La démoscène, une communauté numérique sans frontières avant Internet"
   }
  ]
 }

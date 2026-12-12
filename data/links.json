@@ -350,7 +350,8 @@
      "name": "3DVF, dossier démoscène",
      "url": "https://3dvf.com/thematique/demoscene/",
      "fr": "Articles en français sur la scène et ses artistes.",
-     "en": "French articles on the scene and its artists."
+     "en": "French articles on the scene and its artists.",
+     "name_en": "3DVF, demoscene section"
     }
    ]
   },
@@ -442,31 +443,36 @@
      "name": "Ministère de la Culture : fiche d'inventaire",
      "url": "https://www.culture.gouv.fr/Media/Thematiques/Patrimoine-culturel-immateriel/Files/Fiches-inventaire-du-PCI/la-demoscene-en-france-un-mouvement-de-creation-numerique-populaire-spontane",
      "fr": "La démoscène en France, inscrite à l'inventaire du patrimoine immatériel (2025). En français.",
-     "en": "The demoscene in France, listed as intangible heritage (2025). In French."
+     "en": "The demoscene in France, listed as intangible heritage (2025). In French.",
+     "name_en": "French Ministry of Culture: inventory record"
     },
     {
      "name": "Ministère de la Culture : reportage",
      "url": "https://www.culture.gouv.fr/thematiques/patrimoine-culturel-immateriel/vivre-le-patrimoine-culturel-immateriel/reportages/la-demoscene-une-culture-libre-a-la-croisee-des-arts-et-de-la-technique",
      "fr": "« La démoscène, une culture libre à la croisée des arts et de la technique ». En français.",
-     "en": "\"The demoscene, a free culture where art meets technology\". In French."
+     "en": "\"The demoscene, a free culture where art meets technology\". In French.",
+     "name_en": "French Ministry of Culture: report"
     },
     {
      "name": "Next : la France reconnaît la démoscène",
      "url": "https://next.ink/180367/la-france-reconnait-desormais-la-demoscene-comme-patrimoine-culturel/",
      "fr": "Article sur l'inscription française au patrimoine. En français.",
-     "en": "Article on the French heritage listing. In French."
+     "en": "Article on the French heritage listing. In French.",
+     "name_en": "Next: France recognises the demoscene"
     },
     {
      "name": "Clubic : l'histoire de la démoscène",
      "url": "https://www.clubic.com/article-13695-1-lhistoire-de-la-demoscene.html",
      "fr": "Dossier historique en plusieurs pages. En français.",
-     "en": "Multi-page history feature. In French."
+     "en": "Multi-page history feature. In French.",
+     "name_en": "Clubic: the history of the demoscene"
     },
     {
      "name": "80.lv : patrimoine finlandais",
      "url": "https://80.lv/articles/demoscene-recognized-as-finland-s-cultural-heritage",
      "fr": "La Finlande inscrit la démoscène à son patrimoine (2020). En anglais.",
-     "en": "Finland lists the demoscene as cultural heritage (2020)."
+     "en": "Finland lists the demoscene as cultural heritage (2020).",
+     "name_en": "80.lv: Finnish heritage"
     },
     {
      "name": "Art of Coding",
@@ -478,25 +484,29 @@
      "name": "Wikipedia : Demoscene",
      "url": "https://en.wikipedia.org/wiki/Demoscene",
      "fr": "Article encyclopédique de référence. En anglais.",
-     "en": "Reference encyclopedia article."
+     "en": "Reference encyclopedia article.",
+     "name_en": "Wikipedia: Demoscene"
     },
     {
      "name": "Moleman 2 (documentaire, 2012)",
      "url": "https://old.rhizome.org/editorial/2012/apr/10/new-full-length-documentary-demoscene",
      "fr": "Présentation du documentaire « Demoscene: The Art of the Algorithms » par Rhizome. En anglais.",
-     "en": "Rhizome's presentation of the documentary \"Demoscene: The Art of the Algorithms\"."
+     "en": "Rhizome's presentation of the documentary \"Demoscene: The Art of the Algorithms\".",
+     "name_en": "Moleman 2 (documentary, 2012)"
     },
     {
      "name": "Vice : The Art of the Algorithms",
      "url": "https://www.vice.com/en/article/idemoscene-the-art-of-the-algorithmsi-looks-at-the-history-of-a-digital-subculture",
      "fr": "Article sur ce même documentaire. En anglais.",
-     "en": "Article on the same documentary."
+     "en": "Article on the same documentary.",
+     "name_en": "Vice: The Art of the Algorithms"
     },
     {
      "name": "Freax, le livre d'histoire de la scène",
      "url": "https://hugi.scene.org/online/hugi24/demoscene%20advertisements%20tomcat%20freax%20-%20the%20demoscene%20history%20book.htm",
      "fr": "Annonce du livre de Tamás Polgár (Tomcat) dans Hugi. En anglais.",
-     "en": "Announcement of Tamás Polgár's (Tomcat) book in Hugi."
+     "en": "Announcement of Tamás Polgár's (Tomcat) book in Hugi.",
+     "name_en": "Freax, the scene history book"
     },
     {
      "name": "Demographics: Behind the Scene",
@@ -514,7 +524,8 @@
      "name": "Wikipédia : Scène démo",
      "url": "https://fr.wikipedia.org/wiki/Sc%C3%A8ne_d%C3%A9mo",
      "fr": "L'article de l'encyclopédie en français.",
-     "en": "The French-language encyclopedia article."
+     "en": "The French-language encyclopedia article.",
+     "name_en": "Wikipedia (French): Scène démo"
     }
    ]
   }

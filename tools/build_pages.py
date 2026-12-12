@@ -80,8 +80,8 @@ HEAD = """<!DOCTYPE html>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha384-PPIZEGYM1v8zp5Py7UjFb79S58UeqCL9pYVnVPURKEqvioPROaVAJKKLzvH2rDnI" crossorigin="anonymous">
-    <link rel="stylesheet" href="css/style.css?v=2026121213">
-    <script src="js/init.js?v=2026121213"></script>
+    <link rel="stylesheet" href="css/style.css?v=2026121215">
+    <script src="js/init.js?v=2026121215"></script>
     <script type="application/ld+json">
     {jsonld}
     </script>
@@ -98,6 +98,13 @@ def sort_key(name):
     """Clé de tri alphabétique sans accents ni casse (« Évoke » rangé avec « E »)."""
     flat = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
     return flat.lstrip("'\". ")
+
+
+def name_html(link):
+    """Nom du site ; s'il contient du français, sa version anglaise est ajoutée (bascule FR/EN)."""
+    if link.get("name_en"):
+        return f'<span lang="fr">{esc(link["name"])}</span><span lang="en">{esc(link["name_en"])}</span>'
+    return esc(link["name"])
 
 
 def render_links():
@@ -122,7 +129,7 @@ def render_links():
             f'<i class="fas {icons.get(cat["id"], "fa-link")}" aria-hidden="true"></i>'
             f'<span class="small fw-bold"><span lang="fr">{esc(cat["fr"])}</span><span lang="en">{esc(cat["en"])}</span></span></div>\n'
             f'                <div class="card-body">'
-            f'<h3 class="h6 fw-bold mb-1"><a class="stretched-link text-reset" href="{esc(link["url"])}" rel="noopener">{esc(link["name"])}</a></h3>'
+            f'<h3 class="h6 fw-bold mb-1"><a class="stretched-link text-reset" href="{esc(link["url"])}" rel="noopener">{name_html(link)}</a></h3>'
             f'<p class="small font-monospace text-accent mb-2">{esc(host)}</p>'
             f'<p class="small text-body-secondary mb-0"><span lang="fr">{esc(link["fr"])}</span>'
             f'<span lang="en">{esc(link["en"])}</span></p></div>\n'
@@ -157,7 +164,7 @@ def main():
             body = body.replace("{{LINKS}}", links).replace("{{CHECKED_FR}}", fr_date).replace("{{CHECKED_EN}}", en_date)
         scripts = foot
         if p["script"]:
-            scripts += f'<script src="{p["script"]}?v=2026121213" defer></script>\n'
+            scripts += f'<script src="{p["script"]}?v=2026121215" defer></script>\n'
         html = (HEAD.format(url=url, og_img=OG_IMG, jsonld=jsonld, **{k: p[k] for k in ("title_fr", "title_en", "desc")})
                 + page_nav + body + scripts + "</body>\n</html>\n")
         (ROOT / p["file"]).write_text(html, encoding="utf-8")
