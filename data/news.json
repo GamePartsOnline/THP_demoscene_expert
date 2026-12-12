@@ -1,7 +1,31 @@
 {
- "checked": "2026-12-12T01:43Z",
+ "checked": "2026-12-12T01:45Z",
  "errors": [],
  "items": [
+  {
+   "url": "https://www.indieretronews.com/2026/12/solar-rescue-new-space-shooter-for.html",
+   "title": "Solar Rescue - A new space shooter for the Amiga dev'd with SEUCK from 1997",
+   "date": "2026-12-11T22:27Z",
+   "summary": "",
+   "source": "IndieRetroNews (UK)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.indieretronews.com/2026/12/quartet-another-arcade-to-amiga-game.html",
+   "title": "Quartet - Another Arcade to Amiga game appears, and it's Sega's 1986 Arcade run and gun via AI/Geezer Games",
+   "date": "2026-12-11T15:06Z",
+   "summary": "",
+   "source": "IndieRetroNews (UK)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.indieretronews.com/2026/12/gravitar-1982-multidirectional-shooter.html",
+   "title": "Gravitar - A 1982 multidirectional shooter gets an Amiga port via AI/JOTD",
+   "date": "2026-12-11T14:16Z",
+   "summary": "",
+   "source": "IndieRetroNews (UK)",
+   "kind": "news"
+  },
   {
    "url": "https://www.pouet.net/prod.php?which=107524",
    "title": "Merry Crackmass (Crass)",
@@ -40,6 +64,38 @@
    "kind": "news"
   },
   {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00069-EN.html",
+   "title": "Execintosh: run Macintosh 68k software natively on AmigaOS",
+   "date": "2026-12-10T22:51Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00067-EN.html",
+   "title": "Emulator: WinUAE 6.1.0, including native macOS and Linux versions",
+   "date": "2026-12-10T22:44Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00066-EN.html",
+   "title": "File manager: MCAmiga 1.0 for all Amiga systems",
+   "date": "2026-12-10T22:35Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00065-EN.html",
+   "title": "Network file system: ng-nfs-handler 1.2.4 for all Amiga systems",
+   "date": "2026-12-10T22:33Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
    "url": "https://www.ppa.pl/aktualnosci/oro-cade-puzzler-3d-z-realistyczna-fizyka.html",
    "title": "Oro Cade - puzzler 3D z realistyczną fizyką | PPA.pl",
    "date": "2026-12-10T19:01Z",
@@ -63,6 +119,14 @@
    "pouet_checked": true
   },
   {
+   "url": "https://www.indieretronews.com/2026/12/opend2k-westwood-studios-classic-dune.html",
+   "title": "OpenD2K - Westwood Studios classic 'Dune 2000' is rebuilt and modernized! ( Requested news feature )",
+   "date": "2026-12-10T15:13Z",
+   "summary": "",
+   "source": "IndieRetroNews (UK)",
+   "kind": "news"
+  },
+  {
    "url": "http://atarionline.pl/v01/index.php?subaction=showfull&id=1796909117&ucat=1&ct=nowinki",
    "title": "GadZombie na AtariOnline.pl",
    "date": "2026-12-10T13:25Z",
@@ -76,6 +140,14 @@
    "date": "2026-12-10T09:24Z",
    "summary": "\"FASTER\" to wyścigi w stylu \"Lotus Turbo Challenge 2\" czy \"Crazy Cars 3\" stworzone w 2024 roku dla Atari STE. Tytuł został napisany od zera przez Jonathana Thomasa i zajął pierwsze miejsce na party...",
    "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.commodoreplus.org/2026/12/la-ley-del-oeste-la-llei-de-loest-40.html",
+   "title": "La ley del oeste / La llei de l'oest ( 40º aniversario )",
+   "date": "2026-12-10T09:21Z",
+   "summary": "Law of the West se publicó en los EEUU a mediados del 1985 por Accolade, con código de Alan Miller, gráficos de Mimi Doggett y música de Ed Bogas. El juego, con temática del Far West, nos traslada a...",
+   "source": "Commodore Plus (ES)",
    "kind": "news"
   },
   {
@@ -327,6 +399,14 @@
    "kind": "news"
   },
   {
+   "url": "https://www.commodoreplus.org/2026/12/dezeni-world.html",
+   "title": "Dezeni World",
+   "date": "2026-12-04T07:07Z",
+   "summary": "Ryo vuelve al ataque y esta vez para regalarnos el cierre de la trilogía con este Dezeni World, que vuelve con el mismo parser que la primera parte, a la antigua usanza, escribiendo las acciones que...",
+   "source": "Commodore Plus (ES)",
+   "kind": "news"
+  },
+  {
    "url": "http://atarionline.pl/v01/index.php?subaction=showfull&id=1796339176&ucat=1&ct=nowinki",
    "title": "Wyniki ATASCII Compo 2026",
    "date": "2026-12-03T23:06Z",
@@ -411,6 +491,14 @@
    "kind": "news"
   },
   {
+   "url": "https://www.commodoreplus.org/2026/11/dezeni-land.html",
+   "title": "Dezeni Land",
+   "date": "2026-11-28T18:45Z",
+   "summary": "Ryo vuelve a la carga y después de la segunda parte La Princesa Tomate y el Mundo de la Ensalada , esta vez nos trae la conversión y traducción de la precuela, cambiando de escenario, esta vez un...",
+   "source": "Commodore Plus (ES)",
+   "kind": "news"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=E5WScml4Xm0",
    "title": "\"Forever We Shine\" by Radiance",
    "date": "2026-11-23T13:20Z",
@@ -419,6 +507,14 @@
    "kind": "video",
    "video": "E5WScml4Xm0",
    "channel": "Silly Venture"
+  },
+  {
+   "url": "https://www.commodoreplus.org/2026/11/la-princesa-tomate-en-el-reino-de-la.html",
+   "title": "La Princesa Tomate en el Reino de la Ensalada",
+   "date": "2026-11-23T07:26Z",
+   "summary": "Ryo ha dado a conocer la conversión para Commodore 64 de La Princesa Tomate en el Reino de la Ensalada (conocido originalmente en Japón como Salad no Kuni no Tomato Hime ), una de las aventuras...",
+   "source": "Commodore Plus (ES)",
+   "kind": "news"
   },
   {
    "url": "https://www.youtube.com/watch?v=peUuci2G2mA",

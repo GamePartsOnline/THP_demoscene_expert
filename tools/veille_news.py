@@ -85,6 +85,9 @@ RSS_NEWS = {
     "Skrolli (FI)": "https://skrolli.fi/feed/",
     "AtariOnline.pl (PL)": "https://atarionline.pl/rss/all.xml",
     "PPA (PL)": "https://www.ppa.pl/aktualnosci/rss/",
+    "Amiga-News.de (DE)": "https://www.amiga-news.de/en/backends/news/rss20.xml",
+    "IndieRetroNews (UK)": "https://www.indieretronews.com/feeds/posts/default?alt=rss",
+    "Commodore Plus (ES)": "https://www.commodoreplus.org/feeds/posts/default?alt=rss",
     "Slengpung": "http://www.slengpung.com/news/slengpung.rss.php",
     "SceneSat": "https://scenesat.com/rss/archive",
 }

@@ -658,6 +658,27 @@
      "cc": "HU",
      "fr": "Hongrie : projections et événements autour de la démoscène.",
      "en": "Hungary: demoscene screenings and events."
+    },
+    {
+     "name": "Amiga-News.de",
+     "url": "https://www.amiga-news.de/en/",
+     "cc": "DE",
+     "fr": "Allemagne : actualités quotidiennes Amiga et démoscène.",
+     "en": "Germany: daily Amiga and demoscene news."
+    },
+    {
+     "name": "IndieRetroNews",
+     "url": "https://www.indieretronews.com",
+     "cc": "GB",
+     "fr": "Royaume-Uni : actualités rétro, Amiga, C64, ZX Spectrum et démos.",
+     "en": "United Kingdom: retro, Amiga, C64, ZX Spectrum and demo news."
+    },
+    {
+     "name": "Commodore Plus",
+     "url": "https://www.commodoreplus.org",
+     "cc": "ES",
+     "fr": "Espagne : actualités de la scène Commodore 8 bits.",
+     "en": "Spain: 8-bit Commodore scene news."
     }
    ]
   },
