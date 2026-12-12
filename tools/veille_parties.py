@@ -18,7 +18,7 @@ import urllib.request
 BASE = "https://www.demoparty.net"
 YEARS = [dt.date.today().year, dt.date.today().year + 1]  # année en cours et suivante
 OUT = pathlib.Path(__file__).resolve().parent.parent / "data" / "parties.json"
-UA = {"User-Agent": "THP-demoscene-journal/1.0 (veille non commerciale)"}
+UA = {"User-Agent": "NextEffect-demoscene-journal/1.0 (veille non commerciale)"}
 
 ROW = re.compile(r'<tr id="([^"]+)" class="event-row[^"]*">(.*?)</tr>', re.S)
 DATE = re.compile(r'class="deco-none event-date" title="([^"]+)"')
@@ -149,17 +149,27 @@ def main():
         if ev and ev_id not in events:
             events[ev_id] = ev
     add_official_sites(events)
+    today = dt.date.today().isoformat()
+    min_archive = f"{dt.date.today().year - 1}-01-01"
+    old_events = []
+    if OUT.exists():
+        old_events = json.loads(OUT.read_text(encoding="utf-8")).get("events", [])
+        # Garde-fou : ne pas vider les parties à venir si la source renvoie une page vide ou anti-robot
+        old_future = sum(1 for e in old_events if e.get("end", "") >= today)
+        new_future = sum(1 for e in events.values() if e.get("end", "") >= today)
+        if old_future >= 4 and new_future < max(1, old_future // 2):
+            raise SystemExit(f"Seulement {new_future} parties à venir (contre {old_future}) : fichier conservé tel quel.")
+        # Conserve les parties passées récentes absentes de la nouvelle lecture (passage d'année)
+        for ev in old_events:
+            if ev["id"] not in events and ev.get("end", "") < today and ev.get("start", "") >= min_archive:
+                ev["archived"] = True
+                events[ev["id"]] = ev
     ensure_flags({e["cc"].lower() for e in events.values() if e["cc"]})
     data = {
         "source": BASE,
         "checked": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
         "events": sorted(events.values(), key=lambda e: (e["start"], e["name"])),
     }
-    # Garde-fou : si la source renvoie une page vide ou anti-robot, on ne vide pas le journal en ligne
-    if OUT.exists():
-        before = len(json.loads(OUT.read_text(encoding="utf-8")).get("events", []))
-        if len(data["events"]) < max(1, before // 2):
-            raise SystemExit(f"Seulement {len(data['events'])} parties (contre {before}) : fichier conservé tel quel.")
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(data['events'])} parties enregistrées dans {OUT}")

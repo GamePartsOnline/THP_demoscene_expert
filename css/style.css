@@ -168,3 +168,12 @@ details.cat > div { padding: .5rem 1rem 1rem; }
 .video-icon.small-icon { width: 40px; height: 40px; font-size: 1rem; }
 .release-video { max-width: 720px; }
 .release-video iframe { border: 0; }
+
+/* Graphiques SVG des statistiques (sans style inline) */
+.stats-svg { max-width: 480px; height: auto; display: block; }
+.stat-label { fill: var(--bs-body-color); font-size: 12px; font-family: inherit; }
+.stat-val { fill: var(--bs-secondary-color); font-size: 12px; font-family: monospace; }
+.stat-bar { fill: var(--accent); }
+.heritage-fr { border: 2px solid var(--accent); }
+#semaine .demo-card a, .filters .form-select, .filters .form-control { min-height: 44px; }
+#heritage-grid .card, #semaine .demo-card { overflow-wrap: anywhere; }

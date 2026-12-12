@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T00:44Z",
+ "checked": "2026-12-12T00:54Z",
  "errors": [],
  "items": [
   {
@@ -144,6 +144,16 @@
    "pouet_checked": true
   },
   {
+   "url": "https://www.youtube.com/watch?v=wodugEcYFHw",
+   "title": "VARRHO + Stereokollektor @ Inércia 2026",
+   "date": "2026-12-08T17:14Z",
+   "summary": "",
+   "source": "YouTube, Inércia",
+   "kind": "video",
+   "video": "wodugEcYFHw",
+   "channel": "Inércia"
+  },
+  {
    "url": "https://www.pouet.net/prod.php?which=107498",
    "title": "pikatchoina (Camaradas)",
    "date": "2026-12-08T14:41Z",
@@ -173,6 +183,36 @@
    "summary": "Hello, we're 3 programmers looking to create our first demo (well, in this case intro) but we have no one with experience in music. (especially the tiny kind!) If...",
    "source": "news.scene.org",
    "kind": "news"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ovweZjxz_tc",
+   "title": "Inércia 2026 (Sunday)",
+   "date": "2026-12-06T12:08Z",
+   "summary": "",
+   "source": "YouTube, Inércia",
+   "kind": "video",
+   "video": "ovweZjxz_tc",
+   "channel": "Inércia"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CrzK0zwL94w",
+   "title": "Inércia 2026 (Saturday)",
+   "date": "2026-12-06T01:57Z",
+   "summary": "",
+   "source": "YouTube, Inércia",
+   "kind": "video",
+   "video": "CrzK0zwL94w",
+   "channel": "Inércia"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=N7vDWkexhVQ",
+   "title": "Inércia 2026 (Friday)",
+   "date": "2026-12-05T00:15Z",
+   "summary": "",
+   "source": "YouTube, Inércia",
+   "kind": "video",
+   "video": "N7vDWkexhVQ",
+   "channel": "Inércia"
   },
   {
    "url": "https://news.scene.org/news/831/lodge-chromavoyage-released-for-iphone-and-ipad",
@@ -223,12 +263,202 @@
    "kind": "news"
   },
   {
+   "url": "https://www.youtube.com/watch?v=emsAT4fpHmA",
+   "title": "Empires - Live @ Revision 2024",
+   "date": "2026-11-30T19:10Z",
+   "summary": "",
+   "source": "YouTube, Conspiracy",
+   "kind": "video",
+   "video": "emsAT4fpHmA",
+   "channel": "Conspiracy"
+  },
+  {
    "url": "https://news.scene.org/news/825/what-s-new-since-the-redesign",
    "title": "What's new since the redesign",
    "date": "2026-11-30T08:16Z",
    "summary": "Three weeks after the new look, here’s what else changed and what’s in it for you. Parties that fit you “For you” on the homepage : logged in, you get three party...",
    "source": "news.scene.org",
    "kind": "news"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=F9-6dBjZwiA",
+   "title": "Evoke 2026 Drone Light Show Competition",
+   "date": "2026-10-09T16:29Z",
+   "summary": "",
+   "source": "YouTube, Evoke",
+   "kind": "video",
+   "video": "F9-6dBjZwiA",
+   "channel": "Evoke"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=w4_NlpMLo44",
+   "title": "Deadline Demoparty Berlin Live Stream",
+   "date": "2026-10-04T12:59Z",
+   "summary": "",
+   "source": "YouTube, Deadline",
+   "kind": "video",
+   "video": "w4_NlpMLo44",
+   "channel": "Deadline"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=eB8c1Vugn-E",
+   "title": "Deadline Demoparty 2026 | Prizegiving",
+   "date": "2026-10-04T12:49Z",
+   "summary": "",
+   "source": "YouTube, Deadline",
+   "kind": "video",
+   "video": "eB8c1Vugn-E",
+   "channel": "Deadline"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=jSqL5t9shIc",
+   "title": "Deadline Demoparty | ZX Spectrum Demoshow",
+   "date": "2026-10-04T12:23Z",
+   "summary": "",
+   "source": "YouTube, Deadline",
+   "kind": "video",
+   "video": "jSqL5t9shIc",
+   "channel": "Deadline"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SpCHZ-1kM-o",
+   "title": "Deadline Demoparty 2026 | Cmdr. Homer",
+   "date": "2026-10-04T09:37Z",
+   "summary": "",
+   "source": "YouTube, Deadline",
+   "kind": "video",
+   "video": "SpCHZ-1kM-o",
+   "channel": "Deadline"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=oPf2_Z56dgA",
+   "title": "Deadline Demoparty 2026 | PC Demo Competition",
+   "date": "2026-10-04T09:30Z",
+   "summary": "",
+   "source": "YouTube, Deadline",
+   "kind": "video",
+   "video": "oPf2_Z56dgA",
+   "channel": "Deadline"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=afo86BcumsA",
+   "title": "Deadline Demoparty 2026 | PC Intro Competition",
+   "date": "2026-10-04T09:22Z",
+   "summary": "",
+   "source": "YouTube, Deadline",
+   "kind": "video",
+   "video": "afo86BcumsA",
+   "channel": "Deadline"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=cV3XJNZN3o4",
+   "title": "Deadline Demopart 2026 | Oldschool Demo Competition",
+   "date": "2026-10-04T09:10Z",
+   "summary": "",
+   "source": "YouTube, Deadline",
+   "kind": "video",
+   "video": "cV3XJNZN3o4",
+   "channel": "Deadline"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=AaMlxp3-sus",
+   "title": "Deadline Demoparty 2026 | Anaglyph 3D Competition",
+   "date": "2026-10-04T08:58Z",
+   "summary": "",
+   "source": "YouTube, Deadline",
+   "kind": "video",
+   "video": "AaMlxp3-sus",
+   "channel": "Deadline"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=4kPgw-MyPhw",
+   "title": "Introdução à Demoscene",
+   "date": "2026-09-29T01:58Z",
+   "summary": "",
+   "source": "YouTube, Inércia",
+   "kind": "video",
+   "video": "4kPgw-MyPhw",
+   "channel": "Inércia"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=xorEk6uT5Zg",
+   "title": "What is the Demoscene?",
+   "date": "2026-09-29T01:55Z",
+   "summary": "",
+   "source": "YouTube, Inércia",
+   "kind": "video",
+   "video": "xorEk6uT5Zg",
+   "channel": "Inércia"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ga2fjHNck7w",
+   "title": "Melkor (evoke26) - Demoscene & UNESCO - Status Update",
+   "date": "2026-09-15T18:00Z",
+   "summary": "",
+   "source": "YouTube, Evoke",
+   "kind": "video",
+   "video": "ga2fjHNck7w",
+   "channel": "Evoke"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=s-nrzqBxvRs",
+   "title": "Hamrath (evoke26) - Ways of C64 Dev by Hamrath",
+   "date": "2026-09-15T18:00Z",
+   "summary": "",
+   "source": "YouTube, Evoke",
+   "kind": "video",
+   "video": "s-nrzqBxvRs",
+   "channel": "Evoke"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=o3DgQikBhwE",
+   "title": "Droid Boy (evoke26) - When Humanoid Robots Will Take Over Our Chores?",
+   "date": "2026-09-15T18:00Z",
+   "summary": "",
+   "source": "YouTube, Evoke",
+   "kind": "video",
+   "video": "o3DgQikBhwE",
+   "channel": "Evoke"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=uQaWGJzJJSU",
+   "title": "badge.team (evoke26) - The Badge Is the Demo - Badge.Team for Evoke 2026",
+   "date": "2026-09-15T17:18Z",
+   "summary": "",
+   "source": "YouTube, Evoke",
+   "kind": "video",
+   "video": "uQaWGJzJJSU",
+   "channel": "Evoke"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zNW3Kxxcs3E",
+   "title": "Evoke 2026 Aftermovie",
+   "date": "2026-08-28T12:46Z",
+   "summary": "",
+   "source": "YouTube, Evoke",
+   "kind": "video",
+   "video": "zNW3Kxxcs3E",
+   "channel": "Evoke"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yj8Gu6kAQbY",
+   "title": "Evoke 2026",
+   "date": "2026-08-23T00:08Z",
+   "summary": "",
+   "source": "YouTube, Evoke",
+   "kind": "video",
+   "video": "yj8Gu6kAQbY",
+   "channel": "Evoke"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=MZCc7i2znxs",
+   "title": "Evoke 2026",
+   "date": "2026-08-22T15:51Z",
+   "summary": "",
+   "source": "YouTube, Evoke",
+   "kind": "video",
+   "video": "MZCc7i2znxs",
+   "channel": "Evoke"
   },
   {
    "url": "https://www.youtube.com/watch?v=TXcM6lLKpJM",
@@ -239,6 +469,26 @@
    "kind": "video",
    "video": "TXcM6lLKpJM",
    "channel": "AssemblyTV"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=BN2nOPabcho",
+   "title": "Camaradas - Impulsos",
+   "date": "2026-07-18T15:20Z",
+   "summary": "",
+   "source": "YouTube, Inércia",
+   "kind": "video",
+   "video": "BN2nOPabcho",
+   "channel": "Inércia"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=coHVXkANXKk",
+   "title": "Impulse 2026 (noite)",
+   "date": "2026-07-11T21:58Z",
+   "summary": "",
+   "source": "YouTube, Inércia",
+   "kind": "video",
+   "video": "coHVXkANXKk",
+   "channel": "Inércia"
   },
   {
    "url": "https://www.youtube.com/watch?v=FjjUqhdrgcI",
@@ -321,84 +571,234 @@
    "channel": "Revision Demoparty"
   },
   {
-   "url": "https://www.youtube.com/watch?v=hY2CjtVdpF0",
-   "title": "Cheyenne Debut 2018",
-   "date": "2019-06-05T18:34Z",
+   "url": "https://www.youtube.com/watch?v=pSyrA4HyW8c",
+   "title": "Lovebyte 2025 - Highend 512 Byte Intro Competition",
+   "date": "2025-02-19T15:23Z",
    "summary": "",
-   "source": "YouTube, Evoke",
+   "source": "YouTube, Lovebyte",
    "kind": "video",
-   "video": "hY2CjtVdpF0",
-   "channel": "Evoke"
+   "video": "pSyrA4HyW8c",
+   "channel": "Lovebyte"
   },
   {
-   "url": "https://www.youtube.com/watch?v=3bJfVDrZ1Qk",
-   "title": "Shades",
-   "date": "2015-09-18T03:09Z",
+   "url": "https://www.youtube.com/watch?v=4HzDef3y6Rw",
+   "title": "Lovebyte 2025 - Highend 1024 Byte Intro Competition",
+   "date": "2025-02-19T11:59Z",
    "summary": "",
-   "source": "YouTube, Evoke",
+   "source": "YouTube, Lovebyte",
    "kind": "video",
-   "video": "3bJfVDrZ1Qk",
-   "channel": "Evoke"
+   "video": "4HzDef3y6Rw",
+   "channel": "Lovebyte"
   },
   {
-   "url": "https://www.youtube.com/watch?v=OnyZCEztm1k",
-   "title": "tipsy Kowloon",
-   "date": "2014-12-24T02:10Z",
+   "url": "https://www.youtube.com/watch?v=8eCufz-YtYE",
+   "title": "Lovebyte 2025 - Oldschool 512 Byte Intro Competition",
+   "date": "2025-02-18T16:45Z",
    "summary": "",
-   "source": "YouTube, Evoke",
+   "source": "YouTube, Lovebyte",
    "kind": "video",
-   "video": "OnyZCEztm1k",
-   "channel": "Evoke"
+   "video": "8eCufz-YtYE",
+   "channel": "Lovebyte"
   },
   {
-   "url": "https://www.youtube.com/watch?v=zvFO4_f_5Io",
-   "title": "Lost In Hong Kong",
-   "date": "2014-10-19T01:01Z",
+   "url": "https://www.youtube.com/watch?v=ezk7snUDUKw",
+   "title": "Lovebyte 2025 - Highend 256 Byte Intro Competition",
+   "date": "2025-02-18T16:41Z",
    "summary": "",
-   "source": "YouTube, Evoke",
+   "source": "YouTube, Lovebyte",
    "kind": "video",
-   "video": "zvFO4_f_5Io",
-   "channel": "Evoke"
+   "video": "ezk7snUDUKw",
+   "channel": "Lovebyte"
   },
   {
-   "url": "https://www.youtube.com/watch?v=Sby8yXWXDf0",
-   "title": "Singapore Malaysia Phuket - March 2013",
-   "date": "2013-12-22T03:06Z",
+   "url": "https://www.youtube.com/watch?v=8zmHBoiXb_U",
+   "title": "Lovebyte 2025 - Highend 128 Byte Intro Competition",
+   "date": "2025-02-18T16:39Z",
    "summary": "",
-   "source": "YouTube, Evoke",
+   "source": "YouTube, Lovebyte",
    "kind": "video",
-   "video": "Sby8yXWXDf0",
-   "channel": "Evoke"
+   "video": "8zmHBoiXb_U",
+   "channel": "Lovebyte"
   },
   {
-   "url": "https://www.youtube.com/watch?v=R0l6i70QWtc",
-   "title": "tokyo::cognition",
-   "date": "2013-02-16T16:38Z",
+   "url": "https://www.youtube.com/watch?v=2uz8Pr0upSk",
+   "title": "Lovebyte 2025 - Oldschool 256 Byte Intro Competition",
+   "date": "2025-02-18T16:38Z",
    "summary": "",
-   "source": "YouTube, Evoke",
+   "source": "YouTube, Lovebyte",
    "kind": "video",
-   "video": "R0l6i70QWtc",
-   "channel": "Evoke"
+   "video": "2uz8Pr0upSk",
+   "channel": "Lovebyte"
   },
   {
-   "url": "https://www.youtube.com/watch?v=30LAGB2SCF8",
-   "title": "tokyo//blaze",
-   "date": "2012-10-07T21:41Z",
+   "url": "https://www.youtube.com/watch?v=WKLNvz5Qkmo",
+   "title": "Lovebyte 2025 - Highend 64 Byte Intro Competition",
+   "date": "2025-02-18T16:34Z",
    "summary": "",
-   "source": "YouTube, Evoke",
+   "source": "YouTube, Lovebyte",
    "kind": "video",
-   "video": "30LAGB2SCF8",
-   "channel": "Evoke"
+   "video": "WKLNvz5Qkmo",
+   "channel": "Lovebyte"
   },
   {
-   "url": "https://www.youtube.com/watch?v=1XtG7Ba6NQk",
-   "title": "Japan: Root & Petal",
-   "date": "2012-07-23T18:04Z",
+   "url": "https://www.youtube.com/watch?v=w798y6jDY9A",
+   "title": "Lovebyte 2025 - Oldschool 128 Byte Intro Competition",
+   "date": "2025-02-18T16:34Z",
    "summary": "",
-   "source": "YouTube, Evoke",
+   "source": "YouTube, Lovebyte",
    "kind": "video",
-   "video": "1XtG7Ba6NQk",
-   "channel": "Evoke"
+   "video": "w798y6jDY9A",
+   "channel": "Lovebyte"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=raOaPyJbdMM",
+   "title": "Pixelate bad dream",
+   "date": "2024-10-04T18:00Z",
+   "summary": "",
+   "source": "YouTube, Cookie Collective",
+   "kind": "video",
+   "video": "raOaPyJbdMM",
+   "channel": "Cookie Collective"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=x3yJHhad7cA",
+   "title": "La Rue",
+   "date": "2024-10-04T18:00Z",
+   "summary": "",
+   "source": "YouTube, Cookie Collective",
+   "kind": "video",
+   "video": "x3yJHhad7cA",
+   "channel": "Cookie Collective"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=twEmNV6sXxc",
+   "title": "La course pour les 1 euros",
+   "date": "2024-10-04T18:00Z",
+   "summary": "",
+   "source": "YouTube, Cookie Collective",
+   "kind": "video",
+   "video": "twEmNV6sXxc",
+   "channel": "Cookie Collective"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=sbVz9t3K7qI",
+   "title": "FireFlowForest",
+   "date": "2024-10-04T18:00Z",
+   "summary": "",
+   "source": "YouTube, Cookie Collective",
+   "kind": "video",
+   "video": "sbVz9t3K7qI",
+   "channel": "Cookie Collective"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=kAQ7fqZomMY",
+   "title": "It’s a fish ! It’s a plane ! It’s a tribute !",
+   "date": "2024-10-04T18:00Z",
+   "summary": "",
+   "source": "YouTube, Cookie Collective",
+   "kind": "video",
+   "video": "kAQ7fqZomMY",
+   "channel": "Cookie Collective"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=iROcNck8NZ8",
+   "title": "Estatica4k",
+   "date": "2024-10-04T18:00Z",
+   "summary": "",
+   "source": "YouTube, Cookie Collective",
+   "kind": "video",
+   "video": "iROcNck8NZ8",
+   "channel": "Cookie Collective"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=_fiMDQzjaPk",
+   "title": "Transistor Sun",
+   "date": "2024-10-04T18:00Z",
+   "summary": "",
+   "source": "YouTube, Cookie Collective",
+   "kind": "video",
+   "video": "_fiMDQzjaPk",
+   "channel": "Cookie Collective"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=_AD6JP7pVbc",
+   "title": "Light tissues",
+   "date": "2024-10-04T18:00Z",
+   "summary": "",
+   "source": "YouTube, Cookie Collective",
+   "kind": "video",
+   "video": "_AD6JP7pVbc",
+   "channel": "Cookie Collective"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=R-4wHUw_OdE",
+   "title": "Empires",
+   "date": "2024-03-31T21:53Z",
+   "summary": "",
+   "source": "YouTube, Conspiracy",
+   "kind": "video",
+   "video": "R-4wHUw_OdE",
+   "channel": "Conspiracy"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=V8_zqGhjVKw",
+   "title": "Regenesis",
+   "date": "2023-09-26T18:53Z",
+   "summary": "",
+   "source": "YouTube, Conspiracy",
+   "kind": "video",
+   "video": "V8_zqGhjVKw",
+   "channel": "Conspiracy"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=O3T1-nadehU",
+   "title": "Clean Slate",
+   "date": "2021-04-03T20:39Z",
+   "summary": "",
+   "source": "YouTube, Conspiracy",
+   "kind": "video",
+   "video": "O3T1-nadehU",
+   "channel": "Conspiracy"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=5Q0Y5zCGUQ4",
+   "title": "When Silence Dims The Stars Above - Breakdown Reel",
+   "date": "2018-05-27T16:15Z",
+   "summary": "",
+   "source": "YouTube, Conspiracy",
+   "kind": "video",
+   "video": "5Q0Y5zCGUQ4",
+   "channel": "Conspiracy"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=hE6SZeAhZdM",
+   "title": "When Silence Dims The Stars Above",
+   "date": "2018-04-01T13:28Z",
+   "summary": "",
+   "source": "YouTube, Conspiracy",
+   "kind": "video",
+   "video": "hE6SZeAhZdM",
+   "channel": "Conspiracy"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=7tkovboDWFg",
+   "title": "Offscreen Colonies: VR Edition - announcement trailer",
+   "date": "2017-12-09T18:15Z",
+   "summary": "",
+   "source": "YouTube, Conspiracy",
+   "kind": "video",
+   "video": "7tkovboDWFg",
+   "channel": "Conspiracy"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=6sPP-_v-KFk",
+   "title": "Vessel",
+   "date": "2017-04-25T08:29Z",
+   "summary": "",
+   "source": "YouTube, Conspiracy",
+   "kind": "video",
+   "video": "6sPP-_v-KFk",
+   "channel": "Conspiracy"
   }
  ]
 }

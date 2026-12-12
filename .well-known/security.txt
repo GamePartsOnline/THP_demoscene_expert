@@ -1,4 +1,4 @@
-Contact: https://github.com/GamePartsOnline/THP_demoscene_expert/issues
+Contact: https://github.com/GamePartsOnline/next-effect/issues
 Expires: 2027-12-12T00:00:00.000Z
 Preferred-Languages: fr, en
-Canonical: https://gamepartsonline.github.io/THP_demoscene_expert/.well-known/security.txt
+Canonical: https://gamepartsonline.github.io/next-effect/.well-known/security.txt

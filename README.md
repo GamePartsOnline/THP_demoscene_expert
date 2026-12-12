@@ -4,7 +4,7 @@
 
 > La démoscène, effet après effet.
 
-Site en ligne : https://gamepartsonline.github.io/THP_demoscene_expert/
+Site en ligne : https://gamepartsonline.github.io/next-effect/
 
 ## Le projet
 
@@ -63,7 +63,7 @@ Les sources des textes sont listées dans la rubrique « Articles et sources » 
 
 > The demoscene, effect after effect.
 
-Live site: https://gamepartsonline.github.io/THP_demoscene_expert/
+Live site: https://gamepartsonline.github.io/next-effect/
 
 ## The project
 

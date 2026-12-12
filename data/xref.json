@@ -1,0 +1,165 @@
+{
+ "by_party": {
+  "assembly-winter-2026": {
+   "site": "https://assembly.org"
+  },
+  "forever-2026": {
+   "site": "https://forever.zeroteam.sk"
+  },
+  "revision-2026": {
+   "site": "https://revision-party.net",
+   "videos": [
+    {
+     "title": "Revision 2026 - Event - 5k Run",
+     "url": "https://www.youtube.com/watch?v=FjjUqhdrgcI"
+    },
+    {
+     "title": "Revision 2026 - Extra - Aftermovie",
+     "url": "https://www.youtube.com/watch?v=gS5iS4HBTJg"
+    },
+    {
+     "title": "Revision 2026 - Event - dopefish (2nd Stage)",
+     "url": "https://www.youtube.com/watch?v=YfBGT7j-GEw"
+    },
+    {
+     "title": "Revision 2026 - Event - Subi (2nd stage)",
+     "url": "https://www.youtube.com/watch?v=ggcgiajD24I"
+    },
+    {
+     "title": "Revision 2026 - Extra - Timelapse",
+     "url": "https://www.youtube.com/watch?v=nDGtSf2H7iQ"
+    }
+   ],
+   "library": [
+    {
+     "title": "Revision 2026 review: winners, atmosphere and why the Demoscene still matters",
+     "url": "https://www.generationamiga.com/2026/04/11/revision-2026-review-winners-atmosphere-and-why-the-demoscene-still-matters/"
+    }
+   ]
+  },
+  "outline-2026": {
+   "site": "https://outlinedemoparty.nl"
+  },
+  "nova-26": {
+   "site": "https://www.novaparty.org"
+  },
+  "impulse-2026": {
+   "videos": [
+    {
+     "title": "Impulse 2026 (noite)",
+     "url": "https://www.youtube.com/watch?v=coHVXkANXKk"
+    }
+   ]
+  },
+  "assembly-summer-2026": {
+   "site": "https://assembly.org",
+   "videos": [
+    {
+     "title": "Assembly Summer 2026 - ARTtech Seminars: Pixel Art – Practical Tricks & Troubleshooting",
+     "url": "https://www.youtube.com/watch?v=TXcM6lLKpJM"
+    }
+   ]
+  },
+  "silly-venture-2026-se": {
+   "site": "https://www.sillyventure.eu"
+  },
+  "evoke-2026": {
+   "site": "https://www.evoke.eu",
+   "videos": [
+    {
+     "title": "Evoke 2026 Drone Light Show Competition",
+     "url": "https://www.youtube.com/watch?v=F9-6dBjZwiA"
+    },
+    {
+     "title": "badge.team (evoke26) - The Badge Is the Demo - Badge.Team for Evoke 2026",
+     "url": "https://www.youtube.com/watch?v=uQaWGJzJJSU"
+    },
+    {
+     "title": "Evoke 2026 Aftermovie",
+     "url": "https://www.youtube.com/watch?v=zNW3Kxxcs3E"
+    },
+    {
+     "title": "Evoke 2026",
+     "url": "https://www.youtube.com/watch?v=yj8Gu6kAQbY"
+    },
+    {
+     "title": "Evoke 2026",
+     "url": "https://www.youtube.com/watch?v=MZCc7i2znxs"
+    }
+   ]
+  },
+  "xenium-2026": {
+   "site": "https://xenium.rocks"
+  },
+  "deadline-2026": {
+   "site": "https://deadline.untergrund.net",
+   "videos": [
+    {
+     "title": "Deadline Demoparty 2026 | Prizegiving",
+     "url": "https://www.youtube.com/watch?v=eB8c1Vugn-E"
+    },
+    {
+     "title": "Deadline Demoparty 2026 | Cmdr. Homer",
+     "url": "https://www.youtube.com/watch?v=SpCHZ-1kM-o"
+    },
+    {
+     "title": "Deadline Demoparty 2026 | PC Demo Competition",
+     "url": "https://www.youtube.com/watch?v=oPf2_Z56dgA"
+    },
+    {
+     "title": "Deadline Demoparty 2026 | PC Intro Competition",
+     "url": "https://www.youtube.com/watch?v=afo86BcumsA"
+    },
+    {
+     "title": "Deadline Demopart 2026 | Oldschool Demo Competition",
+     "url": "https://www.youtube.com/watch?v=cV3XJNZN3o4"
+    }
+   ]
+  },
+  "flashparty-2026": {
+   "site": "https://www.flashparty.rebelion.digital"
+  },
+  "silly-venture-2026-we": {
+   "site": "https://www.sillyventure.eu"
+  },
+  "demosplash-2026": {
+   "site": "https://www.demosplash.org"
+  },
+  "inercia-2026": {
+   "site": "https://inercia.pt",
+   "videos": [
+    {
+     "title": "VARRHO + Stereokollektor @ Inércia 2026",
+     "url": "https://www.youtube.com/watch?v=wodugEcYFHw"
+    },
+    {
+     "title": "Inércia 2026 (Sunday)",
+     "url": "https://www.youtube.com/watch?v=ovweZjxz_tc"
+    },
+    {
+     "title": "Inércia 2026 (Saturday)",
+     "url": "https://www.youtube.com/watch?v=CrzK0zwL94w"
+    },
+    {
+     "title": "Inércia 2026 (Friday)",
+     "url": "https://www.youtube.com/watch?v=N7vDWkexhVQ"
+    }
+   ]
+  },
+  "outline-2027": {
+   "site": "https://outlinedemoparty.nl"
+  },
+  "nova-2027": {
+   "site": "https://www.novaparty.org"
+  },
+  "silly-venture-2027-se": {
+   "site": "https://www.sillyventure.eu"
+  },
+  "evoke-2027": {
+   "site": "https://www.evoke.eu"
+  },
+  "deadline-2027": {
+   "site": "https://deadline.untergrund.net"
+  }
+ }
+}

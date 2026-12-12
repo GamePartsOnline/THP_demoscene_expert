@@ -352,6 +352,12 @@
      "fr": "Articles en français sur la scène et ses artistes.",
      "en": "French articles on the scene and its artists.",
      "name_en": "3DVF, demoscene section"
+    },
+    {
+     "name": "Zerkman / Sector One",
+     "url": "https://zerkman.sector1.fr",
+     "fr": "Codeur français de la scène Atari ST/STE (Sector One).",
+     "en": "French coder from the Atari ST/STE scene (Sector One)."
     }
    ]
   },
@@ -431,6 +437,18 @@
      "url": "http://plastic-demo.org",
      "fr": "Pologne.",
      "en": "Poland."
+    },
+    {
+     "name": "Farbrausch",
+     "url": "https://www.farbrausch.de",
+     "fr": "Allemagne, PC (auteurs de fr-041: debris).",
+     "en": "Germany, PC (authors of fr-041: debris)."
+    },
+    {
+     "name": "Resistance",
+     "url": "https://www.resistance.no",
+     "fr": "Norvège, groupe multiplateforme.",
+     "en": "Norway, multi-platform group."
     }
    ]
   },

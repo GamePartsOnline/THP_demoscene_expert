@@ -14,7 +14,7 @@ import unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PARTS = ROOT / "tools" / "parts"
-SITE = "https://gamepartsonline.github.io/THP_demoscene_expert/"
+SITE = "https://gamepartsonline.github.io/next-effect/"
 OG_IMG = SITE + "img/og-demoscene.png"
 
 PAGES = [
@@ -25,6 +25,7 @@ PAGES = [
         "desc": "Journal de bord des demoparties de l'année en cours et de la suivante, avec les 15 prochains jours en tête : dates, lieux, parties en ligne et reportées, mis à jour chaque jour depuis demoparty.net.",
         "schema": "CollectionPage",
         "script": "js/journal.js",
+        "extra_scripts": ["js/xref.js", "js/stats.js"],
     },
     {
         "file": "actualites.html",
@@ -163,8 +164,10 @@ def main():
             links, fr_date, en_date = render_links()
             body = body.replace("{{LINKS}}", links).replace("{{CHECKED_FR}}", fr_date).replace("{{CHECKED_EN}}", en_date)
         scripts = foot
+        for extra in p.get("extra_scripts", []):
+            scripts += f'<script src="{extra}?v=2026121216" defer></script>\n'
         if p["script"]:
-            scripts += f'<script src="{p["script"]}?v=2026121215" defer></script>\n'
+            scripts += f'<script src="{p["script"]}?v=2026121216" defer></script>\n'
         html = (HEAD.format(url=url, og_img=OG_IMG, jsonld=jsonld, **{k: p[k] for k in ("title_fr", "title_en", "desc")})
                 + page_nav + body + scripts + "</body>\n</html>\n")
         (ROOT / p["file"]).write_text(html, encoding="utf-8")

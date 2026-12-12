@@ -10,11 +10,19 @@
 <main id="main" class="container py-5">
     <p class="justify col-lg-9"><span lang="fr">Articles de presse, reportages, podcasts, thèses et rapports officiels, du plus récent au plus ancien. Chaque référence a été ouverte et vérifiée (titre, média, date) avant d'être ajoutée. Les textes restent chez leurs éditeurs : le lien mène à la source. Les articles réservés aux abonnés sont signalés.</span><span lang="en">Press articles, reports, podcasts, theses and official documents, newest first. Every reference was opened and checked (title, outlet, date) before being added. Texts stay with their publishers: the link leads to the source. Subscriber-only articles are flagged.</span></p>
 
+    <section id="patrimoine" class="my-5" aria-labelledby="patrimoine-title">
+        <h2 id="patrimoine-title" class="h4 font-monospace text-neon mb-1"><span lang="fr">Reconnaissance au patrimoine (2020-2026)</span><span lang="en">Heritage recognition (2020-2026)</span></h2>
+        <p class="small text-body-secondary mb-3"><span lang="fr">Huit pays ont inscrit la démoscène au patrimoine culturel immatériel, dont la France en 2025.</span><span lang="en">Eight countries have recognized the demoscene as intangible cultural heritage, including France in 2025.</span></p>
+        <ol id="heritage-grid" class="list-unstyled row g-3"></ol>
+    </section>
+
     <div class="filters my-4" role="search">
         <label class="visually-hidden" for="fType"><span lang="fr">Type</span><span lang="en">Type</span></label>
         <select id="fType" class="form-select w-auto"></select>
         <label class="visually-hidden" for="fLang"><span lang="fr">Langue</span><span lang="en">Language</span></label>
         <select id="fLang" class="form-select w-auto"></select>
+        <label class="visually-hidden" for="fYear"><span lang="fr">Année</span><span lang="en">Year</span></label>
+        <select id="fYear" class="form-select w-auto"></select>
         <label class="visually-hidden" for="fSearch"><span lang="fr">Rechercher</span><span lang="en">Search</span></label>
         <input id="fSearch" type="search" class="form-control w-auto" placeholder="patrimoine, Revision, MO5..." autocomplete="off">
         <span id="count" class="small text-body-secondary" aria-live="polite"></span>
@@ -27,6 +35,6 @@
     <section class="add-source mt-5 p-4" aria-labelledby="add-title">
         <h2 id="add-title" class="h5 font-monospace text-neon"><span lang="fr">Proposer une source</span><span lang="en">Suggest a source</span></h2>
         <p class="justify mb-3"><span lang="fr">Vous connaissez un article, une thèse, un reportage, un podcast ou le site d'un groupe qui manque ? Proposez-le : chaque proposition est relue et vérifiée avant d'être ajoutée. Le formulaire est hébergé par GitHub (un compte gratuit est nécessaire) ; ce site ne collecte rien.</span><span lang="en">Know an article, thesis, report, podcast or group website that is missing? Suggest it: every suggestion is reviewed and checked before being added. The form is hosted by GitHub (a free account is needed); this site collects nothing.</span></p>
-        <a class="btn btn-accent" href="https://github.com/GamePartsOnline/THP_demoscene_expert/issues/new?template=source.yml" rel="noopener"><i class="fas fa-plus me-2" aria-hidden="true"></i><span lang="fr">Proposer une source</span><span lang="en">Suggest a source</span></a>
+        <a class="btn btn-accent" href="https://github.com/GamePartsOnline/next-effect/issues/new?template=source.yml" rel="noopener"><i class="fas fa-plus me-2" aria-hidden="true"></i><span lang="fr">Proposer une source</span><span lang="en">Suggest a source</span></a>
     </section>
 </main>

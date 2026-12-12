@@ -20,7 +20,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 OUT = pathlib.Path(__file__).resolve().parent.parent / "data" / "news.json"
-UA = {"User-Agent": "THP-demoscene-journal/1.0 (veille non commerciale)"}
+UA = {"User-Agent": "NextEffect-demoscene-journal/1.0 (veille non commerciale)"}
 MAX_ITEMS = 240
 SUMMARY_LEN = 200  # extrait court (droit de courte citation), lien vers l'article complet
 POUET_NS = "{https://www.pouet.net/faq.php#faq12}"
@@ -34,9 +34,13 @@ def fetch(url):
         return r.read().decode("utf-8", "replace")
 
 
+def clean_str(s):
+    return EMOJI.sub("", s or "").replace("\u2014", "-").strip()
+
+
 def text(fragment):
     t = html.unescape(re.sub(r"<[^>]+>", " ", fragment or ""))
-    t = re.sub(r"\s+", " ", EMOJI.sub("", t)).strip()
+    t = re.sub(r"\s+", " ", clean_str(t))
     t = re.sub(r"^\[ [^\]]+ \]\s*", "", t)  # retire « [ Source - News ] »
     return t if len(t) <= SUMMARY_LEN else t[:SUMMARY_LEN].rsplit(" ", 1)[0] + "..."
 
@@ -49,7 +53,7 @@ def iso(rfc822):
 def scene_news():
     feed = json.loads(fetch("https://news.scene.org/feeds/json/"))
     for it in feed.get("items", []):
-        title = EMOJI.sub("", it["title"]).strip()
+        title = clean_str(it["title"])
         summary = text(it.get("contents"))
         if summary.lower().startswith(title.lower()):  # le flux répète souvent le titre en tête
             summary = summary[len(title):].lstrip(" :.-")
@@ -72,13 +76,13 @@ def pouet_prods():
         platform = it.findtext(POUET_NS + "platform") or ""
         yield {
             "url": it.findtext("link"),
-            "title": EMOJI.sub("", title).strip() + (f" ({group})" if group else ""),
+            "title": clean_str(title) + (f" ({clean_str(group)})" if clean_str(group) else ""),
             "date": iso(it.findtext("pubDate")),
             "summary": " / ".join(x for x in (kind, platform) if x),
             "source": "pouet.net",
             "kind": "prod",
-            "name": EMOJI.sub("", title).strip(),
-            "group": EMOJI.sub("", group).strip(),
+            "name": clean_str(title),
+            "group": clean_str(group),
             "type": kind,
             "platform": platform,
         }
@@ -114,10 +118,15 @@ def add_screenshots(items):
         time.sleep(1)
 
 
-YT_CHANNELS = {  # chaînes officielles des parties (flux Atom publics de YouTube)
+YT_CHANNELS = {  # chaînes officielles (flux Atom publics de YouTube)
     "Revision Demoparty": "UCFtrxOb0K67hvOt_lRuX1Uw",
     "AssemblyTV": "UCKd3lgwWVhcKaseieJk_9yQ",
-    "Evoke": "UCwxWmr6Il247T4BDbAyWUAw",
+    "Evoke": "UCAV1ZQX6CAA26C4Io0TxQcg",
+    "Deadline": "UCjgRDBFOPgge2yvw12Ilnfg",
+    "Inércia": "UCSA74hezzr5aX-rgHWWJSyA",
+    "Lovebyte": "UCg_OysOeHi-IcRfolomG5CQ",
+    "Conspiracy": "UCFR3RmV3yrG9FabxVSa5OxQ",
+    "Cookie Collective": "UC20eaOqnUX156pkXtlWg9Kw",
 }
 ATOM = "{http://www.w3.org/2005/Atom}"
 YT = "{http://www.youtube.com/xml/schemas/2015}"
@@ -140,7 +149,7 @@ def youtube_videos():
                 continue
             yield {
                 "url": f"https://www.youtube.com/watch?v={vid}",
-                "title": EMOJI.sub("", e.findtext(ATOM + "title") or "").strip(),
+                "title": clean_str(e.findtext(ATOM + "title")),
                 "date": dt.datetime.fromisoformat(e.findtext(ATOM + "published")).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
                 "summary": "",
                 "source": "YouTube, " + channel,
@@ -154,7 +163,8 @@ def youtube_videos():
 def main():
     old = {}
     if OUT.exists():
-        old = {i["url"]: i for i in json.loads(OUT.read_text(encoding="utf-8"))["items"]}
+        old = {i["url"]: i for i in json.loads(OUT.read_text(encoding="utf-8"))["items"]
+               if not (i.get("channel") == "Evoke" and i.get("date", "") < "2020")}
     errors = []
     for name, source in (("news.scene.org", scene_news), ("pouet.net", pouet_prods), ("YouTube", youtube_videos)):
         try:

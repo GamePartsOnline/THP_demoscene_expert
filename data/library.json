@@ -268,7 +268,11 @@
    "en": "Poland adds the demoscene to its national list (the headline wrongly says UNESCO).",
    "author": "",
    "t_fr": "La démoscène polonaise inscrite sur la liste du patrimoine culturel immatériel",
-   "t_en": "Polish demoscene added to the intangible cultural heritage list"
+   "t_en": "Polish demoscene added to the intangible cultural heritage list",
+   "heritage": {
+    "cc": "PL",
+    "year": 2021
+   }
   },
   {
    "type": "press",
@@ -793,7 +797,11 @@
    "paid": false,
    "fr": "La fiche officielle d'inscription à l'Inventaire national du patrimoine immatériel.",
    "en": "The official French intangible heritage inventory record.",
-   "t_en": "The demoscene in France, a spontaneous grassroots digital art movement (inventory record)"
+   "t_en": "The demoscene in France, a spontaneous grassroots digital art movement (inventory record)",
+   "heritage": {
+    "cc": "FR",
+    "year": 2025
+   }
   },
   {
    "type": "report",
@@ -807,7 +815,11 @@
    "fr": "La fiche finlandaise : compos, Assembly, transmission.",
    "en": "The Finnish entry: compos, Assembly, transmission.",
    "t_fr": "Démoscène (fiche de l'inventaire finlandais du patrimoine vivant)",
-   "t_en": "Demoscene (Finnish living heritage inventory)"
+   "t_en": "Demoscene (Finnish living heritage inventory)",
+   "heritage": {
+    "cc": "FI",
+    "year": 2020
+   }
   },
   {
    "type": "report",
@@ -821,7 +833,11 @@
    "fr": "La fiche du registre national allemand du patrimoine immatériel.",
    "en": "The German national intangible heritage register entry.",
    "t_fr": "La démoscène, culture de l'animation numérique en temps réel",
-   "t_en": "The demoscene, a culture of real-time digital animation"
+   "t_en": "The demoscene, a culture of real-time digital animation",
+   "heritage": {
+    "cc": "DE",
+    "year": 2021
+   }
   },
   {
    "type": "report",
@@ -849,7 +865,11 @@
    "fr": "La fiche néerlandaise, avec la première demoparty du pays à Venlo en 1987.",
    "en": "The Dutch entry, with the country's first demoparty in Venlo in 1987.",
    "t_fr": "La démoscène (inventaire du patrimoine immatériel des Pays-Bas)",
-   "t_en": "The demo scene (Dutch intangible heritage inventory)"
+   "t_en": "The demo scene (Dutch intangible heritage inventory)",
+   "heritage": {
+    "cc": "NL",
+    "year": 2023
+   }
   },
   {
    "type": "report",
@@ -863,7 +883,11 @@
    "fr": "La fiche suédoise : une dizaine de parties par an, Triad, Fairlight, trackers.",
    "en": "The Swedish entry: about ten parties a year, Triad, Fairlight, trackers.",
    "t_fr": "La démoscène (fiche de l'inventaire suédois)",
-   "t_en": "The demoscene (Swedish inventory)"
+   "t_en": "The demoscene (Swedish inventory)",
+   "heritage": {
+    "cc": "SE",
+    "year": 2025
+   }
   },
   {
    "type": "report",
@@ -877,7 +901,11 @@
    "fr": "La fiche suisse des traditions vivantes (inscription en 2023).",
    "en": "The Swiss living traditions entry (listed in 2023).",
    "t_fr": "La démoscène, créativité numérique (traditions vivantes de Suisse)",
-   "t_en": "Demoscene, digital creativity (Swiss living traditions)"
+   "t_en": "Demoscene, digital creativity (Swiss living traditions)",
+   "heritage": {
+    "cc": "CH",
+    "year": 2024
+   }
   },
   {
    "type": "report",
@@ -890,7 +918,11 @@
    "paid": false,
    "fr": "L'enregistrement norvégien : The Gathering, Black Valley et une archive de 291 lettres.",
    "en": "The Norwegian record: The Gathering, Black Valley and an archive of 291 letters.",
-   "t_fr": "La démoscène, une communauté numérique sans frontières avant Internet"
+   "t_fr": "La démoscène, une communauté numérique sans frontières avant Internet",
+   "heritage": {
+    "cc": "NO",
+    "year": 2026
+   }
   }
  ]
 }

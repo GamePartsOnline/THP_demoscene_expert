@@ -68,7 +68,8 @@
 
     /* Lieu : drapeau (décoratif, le pays est écrit à côté) ou globe pour les parties en ligne */
     function placeLine(ev) {
-        var place = ev.online && !ev.cc ? SITE.t('En ligne', 'Online') : [ev.city, countryName(ev.cc)].filter(Boolean).join(', ');
+        var city = ev.city && ev.country && ev.city.toLowerCase() === ev.country.toLowerCase() ? '' : ev.city;
+        var place = ev.online && !ev.cc ? SITE.t('En ligne', 'Online') : [city, countryName(ev.cc)].filter(Boolean).join(', ');
         var p = el('p', 'small mb-0 text-body-secondary d-flex flex-wrap align-items-center gap-1');
         if (ev.cc && /^[A-Z]{2}$/.test(ev.cc)) {
             var flag = el('img', 'flag');
@@ -149,6 +150,7 @@
         items.slice((page - 1) * PER_PAGE, page * PER_PAGE).forEach(function (ev) {
             var past = ev.end < today, now = ev.start <= today && ev.end >= today;
             var li = el('li', 'event-item' + (past ? ' past' : ''));
+            li.id = 'ev-' + ev.id;
             li.appendChild(el('div', 'small font-monospace text-accent', dates(ev)));
             var a = el('a', 'h5 fw-bold d-inline-block mt-1 mb-1', ev.name);
             a.href = safeUrl(ev.url); a.rel = 'noopener';
@@ -159,6 +161,7 @@
             if (ev.status.indexOf('rescheduled') >= 0) p.appendChild(el('span', 'badge text-bg-warning badge-status ms-1', SITE.t('Reportée', 'Rescheduled')));
             li.appendChild(p);
             li.appendChild(sourceLine(ev));
+            if (window.XREF) window.XREF.decorateParty(ev, li);
             list.appendChild(li);
         });
         pager(pages);
@@ -193,11 +196,17 @@
     $('fSearch').addEventListener('input', function () { page = 1; render(); });
 
     fillPeriods();
+    window.addEventListener('nexteffect:xref', function () { if (data) render(); });
     SITE.onLang(function () { fillPeriods(); if (data) { fillCountries(); checked(); renderSoon(); render(); } });
 
     fetch('data/parties.json', { cache: 'no-cache' })
         .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-        .then(function (json) { data = json; fillCountries(); checked(); renderSoon(); render(); })
+        .then(function (json) {
+            data = json;
+            window.__PARTIES_DATA = json;
+            window.dispatchEvent(new CustomEvent('nexteffect:parties', { detail: json }));
+            fillCountries(); checked(); renderSoon(); render();
+        })
         .catch(function () {
             $('soon').textContent = '';
             $('events').textContent = '';
