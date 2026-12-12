@@ -474,6 +474,67 @@
      "cc": "HU",
      "fr": "Budapest, Hongrie.",
      "en": "Budapest, Hungary."
+    },
+    {
+     "name": "Instanssi",
+     "url": "https://instanssi.org",
+     "cc": "FI",
+     "fr": "Jyväskylä, Finlande.",
+     "en": "Jyväskylä, Finland."
+    },
+    {
+     "name": "The Gathering",
+     "url": "https://www.tg.no",
+     "cc": "NO",
+     "fr": "Hamar, Norvège.",
+     "en": "Hamar, Norway."
+    },
+    {
+     "name": "TRSAC",
+     "url": "https://trsac.dk",
+     "cc": "DK",
+     "fr": "Aarhus, Danemark.",
+     "en": "Aarhus, Denmark."
+    },
+    {
+     "name": "Syntax",
+     "url": "https://www.syntaxparty.org",
+     "cc": "AU",
+     "fr": "Melbourne, Australie.",
+     "en": "Melbourne, Australia."
+    },
+    {
+     "name": "Birdie",
+     "url": "https://www.birdie.org",
+     "cc": "SE",
+     "fr": "Uppsala, Suède.",
+     "en": "Uppsala, Sweden."
+    },
+    {
+     "name": "Posadas Party",
+     "url": "https://posadasparty.com",
+     "cc": "ES",
+     "fr": "Posadas, Espagne.",
+     "en": "Posadas, Spain."
+    },
+    {
+     "name": "Euskal Encounter",
+     "url": "https://www.euskalencounter.org",
+     "cc": "ES",
+     "fr": "Barakaldo, Pays basque, Espagne.",
+     "en": "Barakaldo, Basque Country, Spain."
+    },
+    {
+     "name": "Battle of the Bits",
+     "url": "https://battleofthebits.com",
+     "fr": "En ligne : concours réguliers de musique chiptune et d'art rétro.",
+     "en": "Online: regular chiptune music and retro art competitions."
+    },
+    {
+     "name": "Transmission64",
+     "url": "https://transmission64.com",
+     "fr": "En ligne : demoparty dédiée au Commodore 64.",
+     "en": "Online: demoparty dedicated to the Commodore 64."
     }
    ]
   },

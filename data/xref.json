@@ -3,6 +3,9 @@
   "assembly-winter-2026": {
    "site": "https://assembly.org"
   },
+  "instanssi-2026": {
+   "site": "https://instanssi.org"
+  },
   "mountainbytes-2026": {
    "site": "https://mountainbytes.ch",
    "videos": [
@@ -19,6 +22,9 @@
   "forever-2026": {
    "site": "https://forever.zeroteam.sk"
   },
+  "the-gathering-2026": {
+   "site": "https://www.tg.no"
+  },
   "revision-2026": {
    "site": "https://revision-party.net",
    "library": [
@@ -27,6 +33,9 @@
      "url": "https://www.generationamiga.com/2026/04/11/revision-2026-review-winners-atmosphere-and-why-the-demoscene-still-matters/"
     }
    ]
+  },
+  "birdie-36": {
+   "site": "https://www.birdie.org"
   },
   "outline-2026": {
    "site": "https://outlinedemoparty.nl"
@@ -41,6 +50,9 @@
      "url": "https://www.youtube.com/watch?v=coHVXkANXKk"
     }
    ]
+  },
+  "euskal-encounter-34": {
+   "site": "https://www.euskalencounter.org"
   },
   "assembly-summer-2026": {
    "site": "https://assembly.org",
@@ -107,6 +119,9 @@
     }
    ]
   },
+  "trsac-2026": {
+   "site": "https://trsac.dk"
+  },
   "flashparty-2026": {
    "site": "https://www.flashparty.rebelion.digital",
    "videos": [
@@ -123,8 +138,14 @@
   "silly-venture-2026-we": {
    "site": "https://www.sillyventure.eu"
   },
+  "syntax-party-2026": {
+   "site": "https://www.syntaxparty.org"
+  },
   "demosplash-2026": {
    "site": "https://www.demosplash.org"
+  },
+  "transmission64-2026": {
+   "site": "https://transmission64.com"
   },
   "inercia-2026": {
    "site": "https://inercia.pt",

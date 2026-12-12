@@ -88,6 +88,10 @@ RSS_NEWS = {
     "Amiga-News.de (DE)": "https://www.amiga-news.de/en/backends/news/rss20.xml",
     "IndieRetroNews (UK)": "https://www.indieretronews.com/feeds/posts/default?alt=rss",
     "Commodore Plus (ES)": "https://www.commodoreplus.org/feeds/posts/default?alt=rss",
+    "Instanssi (FI)": "https://instanssi.org/blog/rss/",
+    "TRSAC (DK)": "https://trsac.dk/feed/",
+    "Birdie (SE)": "https://www.birdie.org/feed/",
+    "Transmission64": "https://transmission64.com/feed/",
     "Slengpung": "http://www.slengpung.com/news/slengpung.rss.php",
     "SceneSat": "https://scenesat.com/rss/archive",
 }
