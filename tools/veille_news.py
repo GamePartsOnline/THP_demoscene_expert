@@ -73,6 +73,12 @@ RSS_NEWS = {
     "3DVF": "https://3dvf.com/thematique/demoscene/feed/",
     "Ctrl-Alt-Test": "https://www.ctrl-alt-test.fr/feed/",
     "Got Papers?": "https://gotpapers.scene.org/?feed=rss2",
+    "Echtzeit (CH)": "https://www.echtzeitkultur.org/feed/",
+    "Scene.hu (HU)": "https://www.scene.hu/feed/",
+    "Zerkman (FR)": "https://zerkman.sector1.fr/index.php?feed/atom",
+    "Cookie Collective (FR)": "https://cookie.paris/rss.xml",
+    "Slengpung": "http://www.slengpung.com/news/slengpung.rss.php",
+    "SceneSat": "https://scenesat.com/rss/archive",
 }
 
 
@@ -82,17 +88,30 @@ def rss_news():
             root = ET.fromstring(fetch(url))
         except Exception:
             continue
-        for it in root.findall(".//item")[:6]:
-            title = clean_str(it.findtext("title"))
-            link = (it.findtext("link") or "").strip()
-            pub = (it.findtext("pubDate") or "").strip()
+        entries = root.findall(".//item") or root.findall(".//{http://www.w3.org/2005/Atom}entry")
+        for it in entries[:4]:
+            is_atom = it.tag.endswith("entry")
+            if is_atom:
+                title = clean_str(it.findtext("{http://www.w3.org/2005/Atom}title"))
+                lk = it.find("{http://www.w3.org/2005/Atom}link")
+                link = (lk.attrib.get("href") if lk is not None else "") or ""
+                pub = (it.findtext("{http://www.w3.org/2005/Atom}updated") or it.findtext("{http://www.w3.org/2005/Atom}published") or "").strip()
+                raw_desc = it.findtext("{http://www.w3.org/2005/Atom}summary") or it.findtext("{http://www.w3.org/2005/Atom}content") or ""
+            else:
+                title = clean_str(it.findtext("title"))
+                link = (it.findtext("link") or "").strip()
+                pub = (it.findtext("pubDate") or "").strip()
+                raw_desc = it.findtext("description") or ""
             if not (title and link.startswith("http") and pub):
                 continue
             try:
-                d_iso = iso(pub)
+                if is_atom:
+                    d_iso = dt.datetime.fromisoformat(pub.replace("Z", "+00:00")).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+                else:
+                    d_iso = iso(pub)
             except Exception:
                 continue
-            summary = text(it.findtext("description") or "")
+            summary = text(raw_desc)
             yield {
                 "url": link,
                 "title": title,
@@ -101,7 +120,7 @@ def rss_news():
                 "source": source,
                 "kind": "news",
             }
-        time.sleep(0.5)
+        time.sleep(0.4)
 
 
 def pouet_prods():

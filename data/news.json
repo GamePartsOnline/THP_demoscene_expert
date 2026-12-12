@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T01:31Z",
+ "checked": "2026-12-12T01:41Z",
  "errors": [],
  "items": [
   {
@@ -339,6 +339,14 @@
    "kind": "news"
   },
   {
+   "url": "https://scenesat.com/show/4660",
+   "title": "The Chip SID Show SceneSat Edition #24",
+   "date": "2026-11-29T19:00Z",
+   "summary": "It's time for the twentyfourth episode of the SceneSat edition of the Chip SID Show! All tracks recorded from the original 6581 and 8580 SID Chips, directly from the rear end of the Commodore 64 home...",
+   "source": "SceneSat",
+   "kind": "news"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=E5WScml4Xm0",
    "title": "\"Forever We Shine\" by Radiance",
    "date": "2026-11-23T13:20Z",
@@ -583,6 +591,22 @@
    "channel": "psenough"
   },
   {
+   "url": "https://scenesat.com/show/4654",
+   "title": "The Chip SID Show SceneSat Edition #23",
+   "date": "2026-10-25T19:00Z",
+   "summary": "It's time for the twentythird episode of the SceneSat edition of the Chip SID Show! All tracks recorded from the original 6581 and 8580 SID Chips, directly from the rear end of the Commodore 64 home...",
+   "source": "SceneSat",
+   "kind": "news"
+  },
+  {
+   "url": "https://scenesat.com/show/4655",
+   "title": "Soothing Sounds",
+   "date": "2026-10-24T18:00Z",
+   "summary": "Come join Steph as we listen to some comfy old favorites for maximum warm fuzzies.",
+   "source": "SceneSat",
+   "kind": "news"
+  },
+  {
    "url": "https://www.demoparty.net/news/1932-new-server-more-self-reliance.html",
    "title": "New Server, More Self-Reliance & Faster Search",
    "date": "2026-10-20T05:40Z",
@@ -689,6 +713,14 @@
    "channel": "Deadline"
   },
   {
+   "url": "https://www.echtzeitkultur.org/2026/cyberdelia-c64-demo-maker-weekend/",
+   "title": "CYBERDELIA – C64 Demo Maker Weekend",
+   "date": "2026-10-01T06:15Z",
+   "summary": "On November 28-29 2026 , as part of the event series CYBERDELIA , and neatly at the same time as Transmission64 demoparty, we invite you to the space of Odenwilusenz in Beringen! You already have...",
+   "source": "Echtzeit (CH)",
+   "kind": "news"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=4kPgw-MyPhw",
    "title": "Introdução à Demoscene",
    "date": "2026-09-29T01:58Z",
@@ -737,6 +769,14 @@
    "kind": "video",
    "video": "3ewqWhvMwH4",
    "channel": "Xenium"
+  },
+  {
+   "url": "https://scenesat.com/show/4651",
+   "title": "The Chip SID Show SceneSat Edition #22",
+   "date": "2026-09-27T18:05Z",
+   "summary": "It's time for the twentysecond episode of the SceneSat edition of the Chip SID Show! All tracks recorded from the original 6581 and 8580 SID Chips, directly from the rear end of the Commodore 64 home...",
+   "source": "SceneSat",
+   "kind": "news"
   },
   {
    "url": "https://www.youtube.com/watch?v=kCAl4KImoaw",
@@ -789,6 +829,22 @@
    "channel": "Evoke"
   },
   {
+   "url": "https://www.echtzeitkultur.org/2026/report-graffathon-2026-coding-becomes-art/",
+   "title": "Report: Graffathon 2026 – Coding becomes Art",
+   "date": "2026-09-13T15:25Z",
+   "summary": "The 2026 Bern Graffathon took place in a special atmosphere, namely in the premises of an art studio where primarily visual art is produced. «Coding goes Art» was the motto of this edition, which was...",
+   "source": "Echtzeit (CH)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.echtzeitkultur.org/2026/grade-in-paris-an-event-co-organised-by-echtzeit-the-cookie-collective-and-doc-paris/",
+   "title": "GRADE in Paris: An event co-organised by Echtzeit, the Cookie Collective and DOC Paris",
+   "date": "2026-09-05T08:41Z",
+   "summary": "Research meets Art meets Free Knowledge meets Activism meets Institutions Too often our different groups work in silos, follow completely different ways of working and still all have the same goal:...",
+   "source": "Echtzeit (CH)",
+   "kind": "news"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=NfFp2dBm40g",
    "title": "Skipp / Urban Pulse live #Xenium24",
    "date": "2026-09-04T22:43Z",
@@ -837,6 +893,14 @@
    "kind": "video",
    "video": "qzIFpSIrVck",
    "channel": "Inigo Quilez"
+  },
+  {
+   "url": "https://www.echtzeitkultur.org/2026/report-demoshow-at-chaos-jetzt-14-in-bern-august-8th-chaostreff-bern/",
+   "title": "Report: Demoshow at chaos.jetzt #14 in Bern, August 8th, Chaostreff Bern",
+   "date": "2026-09-04T15:27Z",
+   "summary": "chaos.jetzt is the community platform for young hackers between 18 and 25 – so it was rather exciting to be invited to talk a little about the demoscene! But... How would one go about presenting the...",
+   "source": "Echtzeit (CH)",
+   "kind": "news"
   },
   {
    "url": "https://www.youtube.com/watch?v=zNW3Kxxcs3E",
@@ -927,6 +991,14 @@
    "kind": "news"
   },
   {
+   "url": "https://www.scene.hu/2026/05/13/budapest-micro-vol-3-elmenybeszamolo/",
+   "title": "Budapest Micro Vol.3 élménybeszámoló",
+   "date": "2026-05-13T19:58Z",
+   "summary": "Március 28-án egy kellemes tavaszias szombati délutánon az Erzsébet híd pesti hídfőjénél lévő Három Holló kávéházban kezdtek gyülekezni a retro videojátékokat (és zenéjüket), illetve a demoscene...",
+   "source": "Scene.hu (HU)",
+   "kind": "news"
+  },
+  {
    "url": "https://gotpapers.scene.org/?p=4242",
    "title": "Old Papermags from AVH, Part 2",
    "date": "2026-02-21T02:12Z",
@@ -935,11 +1007,99 @@
    "kind": "news"
   },
   {
+   "url": "https://www.scene.hu/2026/01/24/budapest-micro-vol3-2026-03-28-harom-hollo-budapest/",
+   "title": "Budapest Micro Vol3 – 2026.03.28. – Három Holló, Budapest",
+   "date": "2026-01-24T12:27Z",
+   "summary": "Budapest Micro Vol3 – 2026.03.28. Chiptune és Demoscene, koncertek és előadások, demóvetítéssel színesítve, két teremben. Helyszín: Három Holló, Budapest, Piarista köz 1 (bejárat a Szabadsajtó útról)...",
+   "source": "Scene.hu (HU)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.scene.hu/2026/01/14/beszamolo-experience-2025/",
+   "title": "Beszámoló – Experience 2025",
+   "date": "2026-01-14T16:45Z",
+   "summary": "Az Experience 2025 demoscene vetítés és verseny 2025. november 29-én került megrendezésre a Zuglói Cserepesházban, 17:00 és 21:00 óra között. A barátságos, családias hangulatú helyszínen immár 15....",
+   "source": "Scene.hu (HU)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.scene.hu/2025/10/03/arok-nr-26/",
+   "title": "ÁROK Nr. 26.",
+   "date": "2025-10-02T22:18Z",
+   "summary": "Már 2 hónap is eltelt az Árok óta, de mivel nem akartunk interferálni a frissen debütáló T0AD kampányával, ezért ezek a sorok csak ilyen távlatban íródhattak meg. (Még véletlenül sem voltunk...",
+   "source": "Scene.hu (HU)",
+   "kind": "news"
+  },
+  {
+   "url": "https://zerkman.sector1.fr/index.php?post/2025/09/23/ZKBD-v1.4",
+   "title": "ZKBD v1.4",
+   "date": "2025-09-23T19:05Z",
+   "summary": "I am releasing a new version of ZKBD, my driver for PC keyboards on Atari ST. This new release includes a new keymap: Ergo-L . It will mostly benefit French enthusiasts for this modern and ergonomic...",
+   "source": "Zerkman (FR)",
+   "kind": "news"
+  },
+  {
+   "url": "https://cookie.paris/posts/2025-09-18-algorave-montreuil/",
+   "title": "Photos",
+   "date": "2025-09-18T00:00Z",
+   "summary": "",
+   "source": "Cookie Collective (FR)",
+   "kind": "news"
+  },
+  {
+   "url": "https://zerkman.sector1.fr/index.php?post/2025/08/30/Shifter-Inside-v1.1",
+   "title": "Shifter Inside v1.1",
+   "date": "2025-08-30T17:58Z",
+   "summary": "Here is an update to my Shifter Inside project, fixing various issues in the previous version. The changes are: Removed the horizontal extension on STE medium resolution, because it does not work on...",
+   "source": "Zerkman (FR)",
+   "kind": "news"
+  },
+  {
+   "url": "https://zerkman.sector1.fr/index.php?post/2025/08/11/Shifter-Inside-v1.0",
+   "title": "Shifter Inside v1.0",
+   "date": "2025-08-11T20:32Z",
+   "summary": "I am releasing Shifter Inside, a program for the Atari ST/STe which uses classical demoscene-style top and bottom border removal techniques to extend the screen size of the standard graphical...",
+   "source": "Zerkman (FR)",
+   "kind": "news"
+  },
+  {
+   "url": "https://cookie.paris/posts/2025-06-06-algorave-gz/",
+   "title": "Photos",
+   "date": "2025-06-06T00:00Z",
+   "summary": "",
+   "source": "Cookie Collective (FR)",
+   "kind": "news"
+  },
+  {
+   "url": "https://zerkman.sector1.fr/index.php?post/2020/10/09/Building-an-Atari-ST",
+   "title": "Building an Atari ST",
+   "date": "2025-05-26T10:24Z",
+   "summary": "This is the first article of a series I am writing about a home project I started in late 2019 : implementing an Atari ST on a FPGA board. Edit: The following articles on this project are on the...",
+   "source": "Zerkman (FR)",
+   "kind": "news"
+  },
+  {
    "url": "https://www.ctrl-alt-test.fr/2025/15-years-of-shader-minification/",
    "title": "15 Years of Shader Minification",
    "date": "2025-05-09T15:48Z",
    "summary": "How do demosceners create complex computer animations in just a few kilobytes? One of our secret weapons is Shader Minifier, a tool that minifies GLSL code. Over the years, it has evolved to pack...",
    "source": "Ctrl-Alt-Test",
+   "kind": "news"
+  },
+  {
+   "url": "https://cookie.paris/posts/2024-08-15-atl-ctrl-play/",
+   "title": "Photos",
+   "date": "2024-08-15T00:00Z",
+   "summary": "",
+   "source": "Cookie Collective (FR)",
+   "kind": "news"
+  },
+  {
+   "url": "https://cookie.paris/posts/2024-03-10-collisions-hivernales/",
+   "title": "Photos",
+   "date": "2024-03-10T00:00Z",
+   "summary": "",
+   "source": "Cookie Collective (FR)",
    "kind": "news"
   },
   {
@@ -1012,6 +1172,38 @@
    "date": "2021-02-03T01:03Z",
    "summary": "This is the poster that yogib33r and I (Zavie) made at the end of last year for the upcoming event organized by the Tokyo Demo Fest team. Tokyo Demo Fest is a Japanese demoscene party held in Tokyo....",
    "source": "Ctrl-Alt-Test",
+   "kind": "news"
+  },
+  {
+   "url": "http://www.slengpung.com/",
+   "title": "PSA: Housekeeping happened",
+   "date": "2020-12-24T00:00Z",
+   "summary": "Just a quick news item while we're all suffering from IRL-party-withdrawal: We've finally finished a major server move - thanks D.Fox for hosting us for a few years, and thanks to Fnord and Ziphoid...",
+   "source": "Slengpung",
+   "kind": "news"
+  },
+  {
+   "url": "http://www.slengpung.com/index.php?eventid=730",
+   "title": "Our very first pictures from Vortex, ever",
+   "date": "2020-08-26T00:00Z",
+   "summary": "tFt and Teo sent us some very first pictures from the madness that is a Finnish demoparty. Behold, Vortex 2019",
+   "source": "Slengpung",
+   "kind": "news"
+  },
+  {
+   "url": "http://www.slengpung.com/index.php?eventid=729",
+   "title": "Rsync 2020",
+   "date": "2020-08-13T00:00Z",
+   "summary": "Amidst all this madness, it's good to have a bit of normality. tFt added some pictures from rsync 2020",
+   "source": "Slengpung",
+   "kind": "news"
+  },
+  {
+   "url": "http://www.slengpung.com/index.php?eventid=723",
+   "title": "Deadline 2018 + Many 2019 pics",
+   "date": "2020-08-01T00:00Z",
+   "summary": "noep))) provided some nice pictures from Deadline 2018 and Nordlicht 2019, enjoy! My own pictures from Revision 2019 are now on the site as well, starting from page 5, and my Outline 2019 pictures...",
+   "source": "Slengpung",
    "kind": "news"
   },
   {
