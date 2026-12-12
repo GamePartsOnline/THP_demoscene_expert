@@ -2,8 +2,9 @@
    En cas d'échec ou sans JS, les liens statiques de repli restent en place. */
 (function () {
     'use strict';
-    var parties = null, news = null;
+    var parties = null, news = null, gfx = null;
     var today = new Date().toLocaleDateString('sv');
+    var SAFE_SHOT = /^https:\/\/content\.pouet\.net\/files\/screenshots\/\d+\/\d+\.(gif|png|jpe?g)$/;
 
     function el(tag, cls, text) {
         var e = document.createElement(tag);
@@ -90,6 +91,38 @@
                     vid.url, SITE.t('Voir sur YouTube', 'Watch on YouTube'), null, thumb);
             }
         }
+        var gfxBox = document.getElementById('home-gfx');
+        if (gfxBox && gfx && Array.isArray(gfx.items)) {
+            var shots = gfx.items.filter(function (i) { return i.screenshot && SAFE_SHOT.test(i.screenshot); }).slice(0, 3);
+            if (shots.length) {
+                gfxBox.textContent = '';
+                shots.forEach(function (g) {
+                    var col = el('div', 'col-md-4');
+                    var card = el('article', 'card h-100 story');
+                    var fig = el('figure', 'mb-0');
+                    var wrap = el('div', 'ratio ratio-16x9 bg-dark overflow-hidden');
+                    var img = el('img', 'w-100 h-100 object-fit-cover');
+                    img.src = g.screenshot;
+                    img.alt = (g.name || 'GFX') + (g.group ? ' - ' + g.group : '');
+                    img.loading = 'lazy'; img.decoding = 'async'; img.referrerPolicy = 'no-referrer';
+                    wrap.appendChild(img);
+                    fig.appendChild(wrap);
+                    fig.appendChild(el('figcaption', 'small text-body-secondary px-3 pt-2', g.credit || SITE.t('Image : pouet.net', 'Image: pouet.net')));
+                    card.appendChild(fig);
+                    var body = el('div', 'card-body p-3');
+                    var h = el('h3', 'h6 fw-bold mb-1');
+                    var a = el('a', 'stretched-link text-reset text-decoration-none', g.name);
+                    if (safeHttps(g.url)) { a.href = g.url; a.rel = 'noopener'; }
+                    h.appendChild(a);
+                    body.appendChild(h);
+                    var meta = [g.group, g.party ? g.party + (g.year ? ' ' + g.year : '') : ''].filter(Boolean).join(' · ');
+                    if (meta) body.appendChild(el('p', 'small text-body-secondary mb-0', meta));
+                    card.appendChild(body);
+                    col.appendChild(card);
+                    gfxBox.appendChild(col);
+                });
+            }
+        }
     }
 
     function loadJson(url, signal) {
@@ -103,10 +136,11 @@
     if (ctrl) setTimeout(function () { ctrl.abort(); }, 8000);
     var sig = ctrl ? ctrl.signal : undefined;
 
-    Promise.allSettled([loadJson('data/parties.json', sig), loadJson('data/news.json', sig)])
+    Promise.allSettled([loadJson('data/parties.json', sig), loadJson('data/news.json', sig), loadJson('data/gfx.json', sig)])
         .then(function (res) {
             if (res[0].status === 'fulfilled') parties = res[0].value;
             if (res[1].status === 'fulfilled') news = res[1].value;
+            if (res[2].status === 'fulfilled') gfx = res[2].value;
             render();
         });
 
