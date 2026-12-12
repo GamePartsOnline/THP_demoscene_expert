@@ -53,6 +53,14 @@ PAGES = [
         "script": "js/fx.js",
     },
     {
+        "file": "gfx.html",
+        "title_fr": "Graphismes des demoparties : ExeGFX, pixel art, ASCII et ANSI | Next Effect",
+        "title_en": "Demoparty graphics: ExeGFX, pixel art, ASCII and ANSI | Next Effect",
+        "desc": "Galerie des créations graphiques de la démoscène (4k ExeGFX, pixel art, ASCII, ANSI) avec crédits et liens vers pouet.net et 16colo.rs.",
+        "schema": "CollectionPage",
+        "script": "js/gfx.js",
+    },
+    {
         "file": "bibliotheque.html",
         "title_fr": "Bibliothèque de la démoscène : presse, thèses, rapports | Next Effect",
         "title_en": "Demoscene library: press, theses, reports | Next Effect",

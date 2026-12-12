@@ -1,0 +1,147 @@
+"""Veille des graphismes de la demoscene (GFX, ExeGFX, ASCII, ANSI).
+
+Sources publiques :
+- api.pouet.net (front-page latest-released, latest-added, top-of-the-month) ;
+- data/news.json (prods pouet graphiques completees via api.pouet.net/v1/prod/) ;
+- 16colo.rs (flux RSS des artpacks ASCII/ANSI).
+
+Ecrit data/gfx.json (historique conserve jusqu'a MAX_ITEMS).
+Usage : python tools/veille_gfx.py
+"""
+import datetime as dt
+import email.utils
+import html
+import json
+import pathlib
+import re
+import time
+import urllib.request
+import xml.etree.ElementTree as ET
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+OUT = ROOT / "data" / "gfx.json"
+NEWS = ROOT / "data" / "news.json"
+UA = {"User-Agent": "NextEffect-demoscene-journal/1.0 (veille non commerciale)"}
+MAX_ITEMS = 120
+EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u26FF\u2700-\u27BF]")
+SHOT = re.compile(r"^https://content\.pouet\.net/files/screenshots/\d+/\d+\.(gif|png|jpe?g)$")
+GFX_TYPES = {"graphics", "4k-exegfx", "256b-exegfx", "1k-exegfx", "ascii", "ansi", "artpack", "ascii/collection"}
+
+
+def clean_str(s):
+    return EMOJI.sub("", s or "").replace("\u2014", "-").strip()
+
+
+def fetch(url):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=25) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def is_gfx(types):
+    return any((t or "").lower() in GFX_TYPES or "gfx" in (t or "").lower() or "ascii" in (t or "").lower() or "ansi" in (t or "").lower() for t in (types or []))
+
+
+def prod_to_item(p):
+    pid = p.get("id")
+    if not pid:
+        return None
+    types = p.get("types") or []
+    if not is_gfx(types):
+        return None
+    groups = ", ".join(clean_str(g.get("name")) for g in (p.get("groups") or []) if g.get("name"))
+    party = (p.get("party") or {}).get("name") or ""
+    year = str(p.get("party_year") or (p.get("releaseDate") or "")[:4] or "")
+    shot = p.get("screenshot") or ""
+    return {
+        "url": f"https://www.pouet.net/prod.php?which={pid}",
+        "name": clean_str(p.get("name")),
+        "group": groups,
+        "party": clean_str(party),
+        "year": year,
+        "type": ", ".join(clean_str(t) for t in types),
+        "date": (p.get("releaseDate") or p.get("addedDate") or "")[:10],
+        "screenshot": shot if SHOT.match(shot) else "",
+        "source": "pouet.net",
+        "credit": (f"Image : {groups}, via pouet.net" if groups else "Image : pouet.net"),
+    }
+
+
+def pouet_gfx():
+    for ep in ("latest-released", "latest-added", "top-of-the-month"):
+        try:
+            data = json.loads(fetch(f"https://api.pouet.net/v1/front-page/{ep}/"))
+            for p in data.get("prods") or []:
+                item = prod_to_item(p)
+                if item:
+                    yield item
+        except Exception:
+            pass
+        time.sleep(0.5)
+
+    if NEWS.exists():
+        ndata = json.loads(NEWS.read_text(encoding="utf-8"))
+        for it in ndata.get("items", []):
+            if it.get("kind") != "prod" or not is_gfx([it.get("type", "")]):
+                continue
+            m = re.search(r"which=(\d+)", it.get("url", ""))
+            if not m:
+                continue
+            try:
+                p = json.loads(fetch(f"https://api.pouet.net/v1/prod/?id={m.group(1)}")).get("prod", {})
+                item = prod_to_item(p)
+                if item:
+                    yield item
+            except Exception:
+                pass
+            time.sleep(0.5)
+
+
+def sixteen_colors():
+    try:
+        root = ET.fromstring(fetch("https://16colo.rs/rss/releases"))
+    except Exception:
+        return
+    for it in root.findall(".//item")[:20]:
+        title = clean_str(it.findtext("title"))
+        link = (it.findtext("link") or "").strip()
+        pub = (it.findtext("pubDate") or "").strip()
+        if not (title and link.startswith("https://16colo.rs/")):
+            continue
+        date = ""
+        try:
+            date = email.utils.parsedate_to_datetime(pub).astimezone(dt.timezone.utc).strftime("%Y-%m-%d")
+        except Exception:
+            pass
+        yield {
+            "url": link,
+            "name": title,
+            "group": "",
+            "party": "",
+            "year": date[:4],
+            "type": "ASCII / ANSI",
+            "date": date,
+            "screenshot": "",
+            "source": "16colo.rs",
+            "credit": "Source : 16colo.rs",
+        }
+
+
+def main():
+    old = {}
+    if OUT.exists():
+        old = {i["url"]: i for i in json.loads(OUT.read_text(encoding="utf-8")).get("items", [])}
+    for src in (pouet_gfx, sixteen_colors):
+        for item in src():
+            old[item["url"]] = item
+    items = sorted(old.values(), key=lambda i: (i.get("date", ""), i.get("name", "")), reverse=True)[:MAX_ITEMS]
+    OUT.parent.mkdir(exist_ok=True)
+    OUT.write_text(json.dumps({
+        "checked": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+        "items": items,
+    }, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{len(items)} graphismes enregistres dans {OUT}")
+
+
+if __name__ == "__main__":
+    main()
