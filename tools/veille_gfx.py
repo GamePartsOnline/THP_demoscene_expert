@@ -39,7 +39,7 @@ def fetch(url):
 
 
 def is_gfx(types):
-    return any((t or "").lower() in GFX_TYPES or "gfx" in (t or "").lower() or "ascii" in (t or "").lower() or "ansi" in (t or "").lower() for t in (types or []))
+    return any((t or "").lower() in GFX_TYPES or any(k in (t or "").lower() for k in ("gfx", "graphics", "ascii", "ansi")) for t in (types or []))
 
 
 def prod_to_item(p):
