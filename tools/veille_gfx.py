@@ -50,8 +50,10 @@ def prod_to_item(p):
     if not is_gfx(types):
         return None
     groups = ", ".join(clean_str(g.get("name")) for g in (p.get("groups") or []) if g.get("name"))
-    party = (p.get("party") or {}).get("name") or ""
-    year = str(p.get("party_year") or (p.get("releaseDate") or "")[:4] or "")
+    placings = p.get("placings") or []
+    party_obj = p.get("party") or (placings[0].get("party") if placings else {}) or {}
+    party = party_obj.get("name") or ""
+    year = str(p.get("party_year") or (placings[0].get("year") if placings else "") or (p.get("releaseDate") or "")[:4] or "")
     shot = p.get("screenshot") or ""
     return {
         "url": f"https://www.pouet.net/prod.php?which={pid}",
