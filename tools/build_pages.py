@@ -127,13 +127,23 @@ def render_links():
     icons = {"archives": "fa-box-archive", "learn": "fa-graduation-cap", "music": "fa-music",
              "parties": "fa-users", "france": "fa-location-dot", "world": "fa-earth-europe",
              "groups": "fa-people-group", "sources": "fa-book-open"}
-    out = ['    <ol id="dir" class="list-unstyled row g-4">']
+    out = ['    <div id="cat-tiles" class="row g-2 mb-4" role="group" aria-label="Rubriques">']
+    for cat in data["categories"]:
+        cid = cat["id"]
+        out.append(
+            f'        <div class="col-6 col-sm-4 col-lg-3"><button type="button" class="btn w-100 h-100 text-start p-0 border-0 cat-tile cat-{cid}" data-cat="{cid}">'
+            f'<span class="news-band d-flex align-items-center justify-content-between px-3 py-2 rounded">'
+            f'<span class="d-flex align-items-center gap-2 small fw-bold"><i class="fas {icons.get(cid, "fa-link")}" aria-hidden="true"></i>'
+            f'<span lang="fr">{esc(cat["fr"])}</span><span lang="en">{esc(cat["en"])}</span></span>'
+            f'<span class="badge text-bg-dark font-monospace">{len(cat["links"])}</span></span></button></div>'
+        )
+    out.append('    </div>\n    <ol id="dir" class="list-unstyled row g-4">')
     for cat, link in entries:
         first = sort_key(link["name"])[:1].upper()
         letter = first if first.isalpha() else "#"
         host = re.sub(r"^https?://(www\.)?", "", link["url"]).split("/")[0]
         cc = (link.get("cc") or "").lower()
-        flag = (f'<img class="flag ms-auto" src="img/flags/{esc(cc)}.svg" alt="" width="18" height="18" loading="lazy">'
+        flag = (f'<img class="flag ms-auto" src="img/flags/{esc(cc)}.svg" alt="" width="22" height="22" loading="lazy">'
                 if re.fullmatch(r"[a-z]{2}", cc) else "")
         out.append(
             f'        <li class="col-md-6 col-lg-4 dir-item" data-cat="{cat["id"]}" data-letter="{letter}"'

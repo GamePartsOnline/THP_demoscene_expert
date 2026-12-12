@@ -66,6 +66,14 @@
 
     ['fCat', 'fLetter'].forEach(function (id) { $(id).addEventListener('change', function () { page = 1; render(); }); });
     $('fSearch').addEventListener('input', function () { page = 1; render(); });
+    document.querySelectorAll('#cat-tiles .cat-tile').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            var id = btn.getAttribute('data-cat');
+            $('fCat').value = $('fCat').value === id ? '' : id;
+            page = 1;
+            render();
+        });
+    });
     fillCats(); fillLetters(); render();
     SITE.onLang(function () { fillCats(); fillLetters(); render(); });
 })();
