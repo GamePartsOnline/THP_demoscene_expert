@@ -107,6 +107,18 @@
      "url": "https://meteoriks.org",
      "fr": "Récompenses annuelles des meilleures productions de la démoscène (remises à Revision).",
      "en": "Annual awards celebrating the best demoscene productions (presented at Revision)."
+    },
+    {
+     "name": "Aminet",
+     "url": "https://aminet.net",
+     "fr": "La plus grande archive de logiciels et démos Amiga.",
+     "en": "The largest Amiga software and demo archive."
+    },
+    {
+     "name": "AtariScene",
+     "url": "https://atariscne.org",
+     "fr": "Actualités et sorties de la scène Atari.",
+     "en": "News and releases from the Atari scene."
     }
    ]
   },
@@ -174,6 +186,12 @@
      "url": "https://thebookofshaders.com",
      "fr": "Manuel interactif pas à pas sur les fragment shaders GLSL.",
      "en": "Step-by-step interactive guide to GLSL fragment shaders."
+    },
+    {
+     "name": "Wanted! (scene.org)",
+     "url": "https://wanted.scene.org",
+     "fr": "Petites annonces de collaboration entre sceners (codeurs, graphistes, musiciens).",
+     "en": "Collaboration classifieds for sceners (coders, graphicians, musicians)."
     }
    ]
   },
@@ -259,73 +277,85 @@
      "name": "Revision",
      "url": "https://revision-party.net",
      "fr": "Sarrebruck, Allemagne, à Pâques : la plus grande demoparty consacrée uniquement à la démoscène.",
-     "en": "Saarbrücken, Germany, at Easter: the largest pure demoparty."
+     "en": "Saarbrücken, Germany, at Easter: the largest pure demoparty.",
+     "cc": "DE"
     },
     {
      "name": "Assembly",
      "url": "https://assembly.org",
      "fr": "Helsinki, Finlande.",
-     "en": "Helsinki, Finland."
+     "en": "Helsinki, Finland.",
+     "cc": "FI"
     },
     {
      "name": "Evoke",
      "url": "https://www.evoke.eu",
      "fr": "Cologne, Allemagne.",
-     "en": "Cologne, Germany."
+     "en": "Cologne, Germany.",
+     "cc": "DE"
     },
     {
      "name": "Outline",
      "url": "https://outlinedemoparty.nl",
      "fr": "La Haye, Pays-Bas.",
-     "en": "The Hague, the Netherlands."
+     "en": "The Hague, the Netherlands.",
+     "cc": "NL"
     },
     {
      "name": "Deadline",
      "url": "https://deadline.untergrund.net",
      "fr": "Berlin, Allemagne.",
-     "en": "Berlin, Germany."
+     "en": "Berlin, Germany.",
+     "cc": "DE"
     },
     {
      "name": "Xenium",
      "url": "https://xenium.rocks",
      "fr": "Łódź, Pologne.",
-     "en": "Łódź, Poland."
+     "en": "Łódź, Poland.",
+     "cc": "PL"
     },
     {
      "name": "Silly Venture",
      "url": "https://www.sillyventure.eu",
      "fr": "Pologne, la grande partie de la scène Atari.",
-     "en": "Poland, the big party of the Atari scene."
+     "en": "Poland, the big party of the Atari scene.",
+     "cc": "PL"
     },
     {
      "name": "Inércia",
      "url": "https://inercia.pt",
      "fr": "Portugal.",
-     "en": "Portugal."
+     "en": "Portugal.",
+     "cc": "PT"
     },
     {
      "name": "NOVA",
      "url": "https://www.novaparty.org",
      "fr": "Royaume-Uni.",
-     "en": "United Kingdom."
+     "en": "United Kingdom.",
+     "cc": "GB"
     },
     {
      "name": "Demosplash",
      "url": "https://www.demosplash.org",
      "fr": "Pittsburgh, États-Unis.",
-     "en": "Pittsburgh, USA."
+     "en": "Pittsburgh, USA.",
+     "cc": "US"
     },
     {
      "name": "Flashparty",
      "url": "https://www.flashparty.rebelion.digital",
      "fr": "Argentine.",
-     "en": "Argentina."
+     "en": "Argentina.",
+     "cc": "AR"
     },
     {
      "name": "Forever",
      "url": "https://forever.zeroteam.sk",
      "fr": "Slovaquie, scène 8 bits.",
-     "en": "Slovakia, 8-bit scene."
+     "en": "Slovakia, 8-bit scene.",
+     "cc": "SK"
     },
     {
      "name": "Lovebyte",
@@ -337,7 +367,15 @@
      "name": "MountainBytes",
      "url": "https://mountainbytes.ch",
      "fr": "Suisse.",
-     "en": "Switzerland."
+     "en": "Switzerland.",
+     "cc": "CH"
+    },
+    {
+     "name": "Arok Party",
+     "url": "https://arok.intro.hu",
+     "fr": "Hongrie, demoparty rétro.",
+     "en": "Hungary, retro demoparty.",
+     "cc": "HU"
     }
    ]
   },
@@ -350,75 +388,87 @@
      "name": "Shadow Party",
      "url": "https://shadow-party.org",
      "fr": "Demoparty française.",
-     "en": "French demoparty."
+     "en": "French demoparty.",
+     "cc": "FR"
     },
     {
      "name": "Cookie Collective",
      "url": "https://cookie.paris",
      "fr": "Collectif et demoparty à Paris.",
-     "en": "Collective and demoparty in Paris."
+     "en": "Collective and demoparty in Paris.",
+     "cc": "FR"
     },
     {
      "name": "Ctrl-Alt-Test",
      "url": "https://www.ctrl-alt-test.fr",
      "fr": "Groupe français, spécialiste des intros de 64 Ko depuis 2009.",
-     "en": "French group, 64k intro specialists since 2009."
+     "en": "French group, 64k intro specialists since 2009.",
+     "cc": "FR"
     },
     {
      "name": "Flopine",
      "url": "https://flopine.github.io",
      "fr": "Démoscèneuse française, spécialiste du live coding de shaders (Cookie Collective).",
-     "en": "French scener, live shader coding specialist (Cookie Collective)."
+     "en": "French scener, live shader coding specialist (Cookie Collective).",
+     "cc": "FR"
     },
     {
      "name": "Leonard / Oxygene",
      "url": "http://leonard.oxg.free.fr",
      "fr": "Codeur français de la scène Atari.",
-     "en": "French coder from the Atari scene."
+     "en": "French coder from the Atari scene.",
+     "cc": "FR"
     },
     {
      "name": "Targhan",
      "url": "https://www.julien-nevo.com",
      "fr": "Musicien français de la scène Amstrad CPC.",
-     "en": "French musician from the Amstrad CPC scene."
+     "en": "French musician from the Amstrad CPC scene.",
+     "cc": "FR"
     },
     {
      "name": "3DVF, dossier démoscène",
      "url": "https://3dvf.com/thematique/demoscene/",
      "fr": "Articles en français sur la scène et ses artistes.",
      "en": "French articles on the scene and its artists.",
-     "name_en": "3DVF, demoscene section"
+     "name_en": "3DVF, demoscene section",
+     "cc": "FR"
     },
     {
      "name": "Zerkman / Sector One",
      "url": "https://zerkman.sector1.fr",
      "fr": "Codeur français de la scène Atari ST/STE (Sector One).",
-     "en": "French coder from the Atari ST/STE scene (Sector One)."
+     "en": "French coder from the Atari ST/STE scene (Sector One).",
+     "cc": "FR"
     },
     {
      "name": "Association MO5.com",
      "url": "https://mo5.com",
      "fr": "Association française de préservation du patrimoine numérique et de la démoscène.",
      "en": "French association preserving digital heritage and the demoscene.",
-     "name_en": "MO5.com Association"
+     "name_en": "MO5.com Association",
+     "cc": "FR"
     },
     {
      "name": "GemTos",
      "url": "https://gemtos.jimdofree.com",
      "fr": "Convention et demoparty Atari en France.",
-     "en": "French Atari convention and demoparty."
+     "en": "French Atari convention and demoparty.",
+     "cc": "FR"
     },
     {
      "name": "Atari Days Nancy",
      "url": "https://sites.google.com/view/atari-days-nancy/",
      "fr": "Rencontre et coding party Atari à Nancy.",
-     "en": "Atari gathering and coding party in Nancy, France."
+     "en": "Atari gathering and coding party in Nancy, France.",
+     "cc": "FR"
     },
     {
      "name": "Demoscenes.fr",
      "url": "https://demoscenes.fr",
      "fr": "Portail francophone consacré à la démoscène.",
-     "en": "French-language portal dedicated to the demoscene."
+     "en": "French-language portal dedicated to the demoscene.",
+     "cc": "FR"
     }
    ]
   },
@@ -431,49 +481,57 @@
      "name": "Digitale Kultur e.V.",
      "url": "https://www.digitalekultur.org",
      "fr": "Allemagne : association de soutien et de préservation de la démoscène.",
-     "en": "Germany: association supporting and preserving the demoscene."
+     "en": "Germany: association supporting and preserving the demoscene.",
+     "cc": "DE"
     },
     {
      "name": "demoszene.de",
      "url": "https://www.demoszene.de",
      "fr": "Allemagne : portail d'information et d'introduction à la démoscène germanophone.",
-     "en": "Germany: information and introduction portal for the German demoscene."
+     "en": "Germany: information and introduction portal for the German demoscene.",
+     "cc": "DE"
     },
     {
      "name": "Skrolli",
      "url": "https://skrolli.fi",
      "fr": "Finlande : revue informatique et culture démoscène finlandaise.",
-     "en": "Finland: computer magazine covering Finnish demoscene culture."
+     "en": "Finland: computer magazine covering Finnish demoscene culture.",
+     "cc": "FI"
     },
     {
      "name": "AtariOnline.pl",
      "url": "https://atarionline.pl",
      "fr": "Pologne : portail actif de la scène Atari polonaise.",
-     "en": "Poland: active portal for the Polish Atari scene."
+     "en": "Poland: active portal for the Polish Atari scene.",
+     "cc": "PL"
     },
     {
      "name": "Polski Portal Amigowy",
      "url": "https://www.ppa.pl",
      "fr": "Pologne : portail historique de la scène Amiga polonaise.",
-     "en": "Poland: long-running portal for the Polish Amiga scene."
+     "en": "Poland: long-running portal for the Polish Amiga scene.",
+     "cc": "PL"
     },
     {
      "name": "Scene.hu",
      "url": "https://www.scene.hu",
      "fr": "Hongrie : portail et actualités de la démoscène hongroise.",
-     "en": "Hungary: portal and news for the Hungarian demoscene."
+     "en": "Hungary: portal and news for the Hungarian demoscene.",
+     "cc": "HU"
     },
     {
      "name": "Tokyo Demo Fest",
      "url": "https://tokyodemofest.jp",
      "fr": "Japon : demoparty et vitrine de la scène japonaise.",
-     "en": "Japan: demoparty and showcase for the Japanese scene."
+     "en": "Japan: demoparty and showcase for the Japanese scene.",
+     "cc": "JP"
     },
     {
      "name": "Echtzeit – Digitale Kultur",
      "url": "https://www.echtzeitkultur.org",
      "fr": "Suisse : association officielle de la démoscène en Suisse.",
-     "en": "Switzerland: official Swiss demoscene association."
+     "en": "Switzerland: official Swiss demoscene association.",
+     "cc": "CH"
     }
    ]
   },
@@ -486,19 +544,22 @@
      "name": "Conspiracy",
      "url": "https://conspiracy.hu",
      "fr": "Hongrie, PC.",
-     "en": "Hungary, PC."
+     "en": "Hungary, PC.",
+     "cc": "HU"
     },
     {
      "name": "Razor 1911",
      "url": "https://www.razor1911.com",
      "fr": "Norvège, l'un des plus anciens groupes encore actifs.",
-     "en": "Norway, one of the oldest groups still active."
+     "en": "Norway, one of the oldest groups still active.",
+     "cc": "NO"
     },
     {
      "name": "Fairlight",
      "url": "https://www.fairlight.nu",
      "fr": "Suède (renvoie vers sa fiche CSDb).",
-     "en": "Sweden (redirects to its CSDb entry)."
+     "en": "Sweden (redirects to its CSDb entry).",
+     "cc": "SE"
     },
     {
      "name": "Scoopex",
@@ -510,19 +571,22 @@
      "name": "Haujobb",
      "url": "http://www.haujobb.org",
      "fr": "Allemagne.",
-     "en": "Germany."
+     "en": "Germany.",
+     "cc": "DE"
     },
     {
      "name": "CNCD",
      "url": "https://cncd.fi",
      "fr": "Finlande.",
-     "en": "Finland."
+     "en": "Finland.",
+     "cc": "FI"
     },
     {
      "name": "Loonies",
      "url": "https://loonies.dk",
      "fr": "Danemark, intros de petite taille.",
-     "en": "Denmark, small intros."
+     "en": "Denmark, small intros.",
+     "cc": "DK"
     },
     {
      "name": "Logicoma",
@@ -534,61 +598,71 @@
      "name": "Mercury",
      "url": "https://mercury.sexy",
      "fr": "Allemagne, PC.",
-     "en": "Germany, PC."
+     "en": "Germany, PC.",
+     "cc": "DE"
     },
     {
      "name": "Triad",
      "url": "https://www.triad.se",
      "fr": "Suède, Commodore 64.",
-     "en": "Sweden, Commodore 64."
+     "en": "Sweden, Commodore 64.",
+     "cc": "SE"
     },
     {
      "name": "Oxyron",
      "url": "https://demogroup.oxyron.de",
      "fr": "Allemagne, Commodore 64.",
-     "en": "Germany, Commodore 64."
+     "en": "Germany, Commodore 64.",
+     "cc": "DE"
     },
     {
      "name": "Plastic",
      "url": "http://plastic-demo.org",
      "fr": "Pologne.",
-     "en": "Poland."
+     "en": "Poland.",
+     "cc": "PL"
     },
     {
      "name": "Farbrausch",
      "url": "https://www.farbrausch.de",
      "fr": "Allemagne, PC (auteurs de fr-041: debris).",
-     "en": "Germany, PC (authors of fr-041: debris)."
+     "en": "Germany, PC (authors of fr-041: debris).",
+     "cc": "DE"
     },
     {
      "name": "Resistance",
      "url": "https://www.resistance.no",
      "fr": "Norvège, groupe multiplateforme.",
-     "en": "Norway, multi-platform group."
+     "en": "Norway, multi-platform group.",
+     "cc": "NO"
     },
     {
      "name": "psenough",
      "url": "https://psenough.github.io",
      "fr": "Portugal, scener et auteur de guides sur la démoscène (TPOLM, Demoscene Report).",
-     "en": "Portugal, scener and author of demoscene guides (TPOLM, Demoscene Report)."
+     "en": "Portugal, scener and author of demoscene guides (TPOLM, Demoscene Report).",
+     "cc": "PT"
     },
     {
      "name": "Andromeda Software Development (ASD)",
      "url": "https://asd.gr",
      "fr": "Grèce, PC.",
-     "en": "Greece, PC."
+     "en": "Greece, PC.",
+     "cc": "GR"
     },
     {
      "name": "RGBA",
      "url": "https://www.rgba.org",
      "fr": "Espagne, intros de 4 Ko et 64 Ko.",
-     "en": "Spain, 4k and 64k intros."
+     "en": "Spain, 4k and 64k intros.",
+     "cc": "ES"
     },
     {
      "name": "The Black Lotus (TBL)",
      "url": "https://www.tbl.org",
      "fr": "Suède, Amiga et PC.",
-     "en": "Sweden, Amiga and PC."
+     "en": "Sweden, Amiga and PC.",
+     "cc": "SE"
     }
    ]
   },

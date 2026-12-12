@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T01:14Z",
+ "checked": "2026-12-12T01:17Z",
  "errors": [],
  "items": [
   {
@@ -32,6 +32,14 @@
    "pouet_checked": true
   },
   {
+   "url": "https://csdb.dk/scener/?id=1021&rss",
+   "title": "The Phantom left Blazon",
+   "date": "2026-12-10T23:00Z",
+   "summary": "",
+   "source": "CSDb",
+   "kind": "news"
+  },
+  {
    "url": "https://www.pouet.net/prod.php?which=107521",
    "title": "Scanline Skaters (New Generation Crew)",
    "date": "2026-12-10T18:18Z",
@@ -45,6 +53,30 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107521.png",
    "video": "F0xKvBpneG8",
    "pouet_checked": true
+  },
+  {
+   "url": "https://csdb.dk/scener/?id=41735&rss",
+   "title": "Guy Incognito joined Die Uberspitzen as Fullscreen Graphician",
+   "date": "2026-12-09T23:00Z",
+   "summary": "",
+   "source": "CSDb",
+   "kind": "news"
+  },
+  {
+   "url": "https://csdb.dk/scener/?id=41464&rss",
+   "title": ".misha. left BOOM!",
+   "date": "2026-12-09T23:00Z",
+   "summary": "",
+   "source": "CSDb",
+   "kind": "news"
+  },
+  {
+   "url": "https://csdb.dk/scener/?id=38640&rss",
+   "title": "primek left BOOM!",
+   "date": "2026-12-09T23:00Z",
+   "summary": "",
+   "source": "CSDb",
+   "kind": "news"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107515",
@@ -119,6 +151,14 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107500.jpg",
    "video": "PDSLq4-0Jrs",
    "pouet_checked": true
+  },
+  {
+   "url": "https://csdb.dk/scener/?id=39195&rss",
+   "title": "t0m3000 left BOOM!",
+   "date": "2026-12-08T23:00Z",
+   "summary": "",
+   "source": "CSDb",
+   "kind": "news"
   },
   {
    "url": "https://news.scene.org/news/834/vintage-computing-christmas-challenge-2026-started",
@@ -291,6 +331,22 @@
    "kind": "news"
   },
   {
+   "url": "https://www.demoparty.net/news/1937-what-s-new-since-the-redesign.html",
+   "title": "What's new since the redesign",
+   "date": "2026-11-30T07:50Z",
+   "summary": "Three weeks after the new look, here’s what else changed and what’s in it for you. Parties that fit you “For you” on the homepage : logged in, you get three party suggestions, each with a reason....",
+   "source": "demoparty.net",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.demoparty.net/transmission64/transmission64-2026/news/1935-register-and-upload-for-transmission64.html",
+   "title": "Transmission64 2026: Register and Upload for Transmission64 now",
+   "date": "2026-11-21T16:31Z",
+   "summary": "The Transmission64 party system for the upcoming 2026 edition is up and running at https://t64.to/register . Grab your access & vote key by either sending an email to keys@transmission64.com or use...",
+   "source": "demoparty.net",
+   "kind": "news"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=d1BkjrtTyaE",
    "title": "Demoscene Report 18 November 2026",
    "date": "2026-11-18T16:00Z",
@@ -321,6 +377,14 @@
    "channel": "psenough"
   },
   {
+   "url": "https://www.demoparty.net/news/1934-design-refresh.html",
+   "title": "Design refresh",
+   "date": "2026-11-08T16:34Z",
+   "summary": "The design of demoparty.net has served us for many years, and it is due for a refresh. We have started tidying things up: one set of colours, a calmer map, a friendlier edit area, and a proper dark...",
+   "source": "demoparty.net",
+   "kind": "news"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=9tzB6YcGOV0",
    "title": "Demoscene Report 5 November 2026",
    "date": "2026-11-05T12:48Z",
@@ -329,6 +393,56 @@
    "kind": "video",
    "video": "9tzB6YcGOV0",
    "channel": "psenough"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=8GT20Avev80",
+   "title": "Cowee is Having a Ball by Lampenfieber | OHP Compo | MountainBytes 2025",
+   "date": "2026-11-04T06:33Z",
+   "summary": "",
+   "source": "YouTube, MountainBytes",
+   "kind": "video",
+   "video": "8GT20Avev80",
+   "channel": "MountainBytes"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=t0Us-35J-FE",
+   "title": "Nicht  Sondern  by WurstOHuPe | OHP Compo | MountainBytes 2025",
+   "date": "2026-11-04T06:32Z",
+   "summary": "",
+   "source": "YouTube, MountainBytes",
+   "kind": "video",
+   "video": "t0Us-35J-FE",
+   "channel": "MountainBytes"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=674iy7ZVaPQ",
+   "title": "OHP!FTW by OHP.Love.craft() | OHP Compo | MountainBytes 2025",
+   "date": "2026-11-04T06:30Z",
+   "summary": "",
+   "source": "YouTube, MountainBytes",
+   "kind": "video",
+   "video": "674iy7ZVaPQ",
+   "channel": "MountainBytes"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=caudh6AREQY",
+   "title": "OHP-76 by btr / Team210 | OHP Compo | MountainBytes 2026",
+   "date": "2026-11-04T06:26Z",
+   "summary": "",
+   "source": "YouTube, MountainBytes",
+   "kind": "video",
+   "video": "caudh6AREQY",
+   "channel": "MountainBytes"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=WbaO3gyrrYs",
+   "title": "Frisch Gepresst by Lampenfieber | OHP Compo | MountainBytes 2026",
+   "date": "2026-11-04T06:25Z",
+   "summary": "",
+   "source": "YouTube, MountainBytes",
+   "kind": "video",
+   "video": "WbaO3gyrrYs",
+   "channel": "MountainBytes"
   },
   {
    "url": "https://www.youtube.com/watch?v=MtM2UOpTUW4",
@@ -341,6 +455,26 @@
    "channel": "psenough"
   },
   {
+   "url": "https://www.youtube.com/watch?v=yQAOWYzpzzg",
+   "title": "Flashparty 2026 segunda parte del stream",
+   "date": "2026-11-03T05:03Z",
+   "summary": "",
+   "source": "YouTube, Flashparty",
+   "kind": "video",
+   "video": "yQAOWYzpzzg",
+   "channel": "Flashparty"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=8lITmuY9mtI",
+   "title": "Flashparty 2026 inicio",
+   "date": "2026-11-02T23:23Z",
+   "summary": "",
+   "source": "YouTube, Flashparty",
+   "kind": "video",
+   "video": "8lITmuY9mtI",
+   "channel": "Flashparty"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=5v8Qu1pl6I4",
    "title": "Interview with 4pLaY / Resistance (The Retro Vibe channel)",
    "date": "2026-10-30T15:53Z",
@@ -351,6 +485,14 @@
    "channel": "psenough"
   },
   {
+   "url": "https://www.demoparty.net/inercia/inercia-2026/news/1933-theme-for-this-year-tempo.html",
+   "title": "Inércia 2026: Theme for this year \"tempo\"",
+   "date": "2026-10-28T14:37Z",
+   "summary": "The theme at Inércia this year is “tempo”, Portuguese word that can mean both the weather, time itself or compass timming of things. Got an idea? You still have 1 month to finish your entries. See...",
+   "source": "demoparty.net",
+   "kind": "news"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=7a1JGZkna34",
    "title": "Vlog | What's up October 2026",
    "date": "2026-10-27T16:08Z",
@@ -359,6 +501,22 @@
    "kind": "video",
    "video": "7a1JGZkna34",
    "channel": "psenough"
+  },
+  {
+   "url": "https://www.demoparty.net/news/1932-new-server-more-self-reliance.html",
+   "title": "New Server, More Self-Reliance & Faster Search",
+   "date": "2026-10-20T05:40Z",
+   "summary": "After more than 1½ years without updates to demoparty.net, once Evoke 2026 was wrapped up it was about time to finally show a little bit of love to the site. Today, we completed the move to a new...",
+   "source": "demoparty.net",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.demoparty.net/news/1931-heads-up-demoparty-net-is-moving.html",
+   "title": "Heads up: demoparty.net is moving servers",
+   "date": "2026-10-18T18:59Z",
+   "summary": "We are upgrading our infrastructure and will move to a new server in the coming days (probably early next week). Expect a brief downtime while we flip the switch.",
+   "source": "demoparty.net",
+   "kind": "news"
   },
   {
    "url": "https://www.youtube.com/watch?v=F9-6dBjZwiA",
@@ -471,6 +629,46 @@
    "channel": "Inércia"
   },
   {
+   "url": "https://www.youtube.com/watch?v=wgJhzPZjAfA",
+   "title": "PC 4K intro compo #Xenium24",
+   "date": "2026-09-27T20:09Z",
+   "summary": "",
+   "source": "YouTube, Xenium",
+   "kind": "video",
+   "video": "wgJhzPZjAfA",
+   "channel": "Xenium"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=DBkcGoGYPvU",
+   "title": "Oldschool intro compo #Xenium24",
+   "date": "2026-09-27T20:05Z",
+   "summary": "",
+   "source": "YouTube, Xenium",
+   "kind": "video",
+   "video": "DBkcGoGYPvU",
+   "channel": "Xenium"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=3ewqWhvMwH4",
+   "title": "Animation compo #Xenium24",
+   "date": "2026-09-27T20:02Z",
+   "summary": "",
+   "source": "YouTube, Xenium",
+   "kind": "video",
+   "video": "3ewqWhvMwH4",
+   "channel": "Xenium"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=kCAl4KImoaw",
+   "title": "Meteoriks: jak naprawdę wygląda praca jury | Miklesz / Damage #Xenium26",
+   "date": "2026-09-27T18:02Z",
+   "summary": "",
+   "source": "YouTube, Xenium",
+   "kind": "video",
+   "video": "kCAl4KImoaw",
+   "channel": "Xenium"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=ga2fjHNck7w",
    "title": "Melkor (evoke26) - Demoscene & UNESCO - Status Update",
    "date": "2026-09-15T18:00Z",
@@ -509,6 +707,46 @@
    "kind": "video",
    "video": "uQaWGJzJJSU",
    "channel": "Evoke"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=NfFp2dBm40g",
+   "title": "Skipp / Urban Pulse live #Xenium24",
+   "date": "2026-09-04T22:43Z",
+   "summary": "",
+   "source": "YouTube, Xenium",
+   "kind": "video",
+   "video": "NfFp2dBm40g",
+   "channel": "Xenium"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qFycbYMYdNk",
+   "title": "Executable gfx compo #Xenium24",
+   "date": "2026-09-04T22:19Z",
+   "summary": "",
+   "source": "YouTube, Xenium",
+   "kind": "video",
+   "video": "qFycbYMYdNk",
+   "channel": "Xenium"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=nZ8tFQCZIv4",
+   "title": "ASCII / ANSI / PETSCII compo #Xenium24",
+   "date": "2026-09-04T22:17Z",
+   "summary": "",
+   "source": "YouTube, Xenium",
+   "kind": "video",
+   "video": "nZ8tFQCZIv4",
+   "channel": "Xenium"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=2gN7RC1OoTU",
+   "title": "Freestyle gfx compo #Xenium24",
+   "date": "2026-09-04T22:13Z",
+   "summary": "",
+   "source": "YouTube, Xenium",
+   "kind": "video",
+   "video": "2gN7RC1OoTU",
+   "channel": "Xenium"
   },
   {
    "url": "https://www.youtube.com/watch?v=qzIFpSIrVck",
@@ -621,6 +859,54 @@
    "channel": "Inigo Quilez"
   },
   {
+   "url": "https://www.youtube.com/watch?v=nIZnMRlviE0",
+   "title": "How to reach Shadow Party Timetable on minitel thanks to www.minipavi.fr !!!!",
+   "date": "2026-06-07T23:06Z",
+   "summary": "",
+   "source": "YouTube, Shadow Party",
+   "kind": "video",
+   "video": "nIZnMRlviE0",
+   "channel": "Shadow Party"
+  },
+  {
+   "url": "https://gotpapers.scene.org/?p=4301",
+   "title": "HBH Letters Collection Vol. 1",
+   "date": "2026-05-22T14:41Z",
+   "summary": "Finally, we managed to put up the first installment of scans from the collection of Norwegian C64 & Amiga scener HBH (a.k.a. Sorry Morry, a.k.a. ZTH), who had kindly sent it to us back in 2023....",
+   "source": "Got Papers?",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=iLda6PaIs_U",
+   "title": "Flashparty 2023 stream completo",
+   "date": "2026-05-16T00:27Z",
+   "summary": "",
+   "source": "YouTube, Flashparty",
+   "kind": "video",
+   "video": "iLda6PaIs_U",
+   "channel": "Flashparty"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=hbcft5tgYGs",
+   "title": "Flashparty 2024 stream completo",
+   "date": "2026-05-14T04:21Z",
+   "summary": "",
+   "source": "YouTube, Flashparty",
+   "kind": "video",
+   "video": "hbcft5tgYGs",
+   "channel": "Flashparty"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=7mqL0vETuzw",
+   "title": "Flashparty 2025 stream completo",
+   "date": "2026-05-13T18:56Z",
+   "summary": "",
+   "source": "YouTube, Flashparty",
+   "kind": "video",
+   "video": "7mqL0vETuzw",
+   "channel": "Flashparty"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=FjjUqhdrgcI",
    "title": "Revision 2026 - Event - 5k Run",
    "date": "2026-04-14T20:20Z",
@@ -641,194 +927,140 @@
    "channel": "Revision Demoparty"
   },
   {
-   "url": "https://www.youtube.com/watch?v=YfBGT7j-GEw",
-   "title": "Revision 2026 - Event - dopefish (2nd Stage)",
-   "date": "2026-04-11T20:38Z",
-   "summary": "",
-   "source": "YouTube, Revision Demoparty",
-   "kind": "video",
-   "video": "YfBGT7j-GEw",
-   "channel": "Revision Demoparty"
+   "url": "https://gotpapers.scene.org/?p=4242",
+   "title": "Old Papermags from AVH, Part 2",
+   "date": "2026-02-21T02:12Z",
+   "summary": "It turns out that we forgot to put online some of the C64 papermags that AVH/Radwar generously provided to us back in 2019. And what a treasure trove this is! A completely lost issue of CCCP (#3), a...",
+   "source": "Got Papers?",
+   "kind": "news"
   },
   {
-   "url": "https://www.youtube.com/watch?v=ggcgiajD24I",
-   "title": "Revision 2026 - Event - Subi (2nd stage)",
-   "date": "2026-04-11T13:23Z",
-   "summary": "",
-   "source": "YouTube, Revision Demoparty",
-   "kind": "video",
-   "video": "ggcgiajD24I",
-   "channel": "Revision Demoparty"
+   "url": "https://www.ctrl-alt-test.fr/2025/15-years-of-shader-minification/",
+   "title": "15 Years of Shader Minification",
+   "date": "2025-05-09T15:48Z",
+   "summary": "How do demosceners create complex computer animations in just a few kilobytes? One of our secret weapons is Shader Minifier, a tool that minifies GLSL code. Over the years, it has evolved to pack...",
+   "source": "Ctrl-Alt-Test",
+   "kind": "news"
   },
   {
-   "url": "https://www.youtube.com/watch?v=nDGtSf2H7iQ",
-   "title": "Revision 2026 - Extra - Timelapse",
-   "date": "2026-04-08T07:46Z",
-   "summary": "",
-   "source": "YouTube, Revision Demoparty",
-   "kind": "video",
-   "video": "nDGtSf2H7iQ",
-   "channel": "Revision Demoparty"
+   "url": "https://www.ctrl-alt-test.fr/2024/how-we-made-an-animated-movie-in-8kb/",
+   "title": "How we made an animated movie in 8kB",
+   "date": "2024-01-23T21:32Z",
+   "summary": "In November 2022, we set ourselves a challenge: make a real-time animation that looks like a standard short animated movie, with the constraint that it should fit in 8 kilobytes. The goal was to have...",
+   "source": "Ctrl-Alt-Test",
+   "kind": "news"
   },
   {
-   "url": "https://www.youtube.com/watch?v=ubA4uhrRd5c",
-   "title": "Revision 2026 - Event - Prizegiving",
-   "date": "2026-04-07T15:21Z",
-   "summary": "",
-   "source": "YouTube, Revision Demoparty",
-   "kind": "video",
-   "video": "ubA4uhrRd5c",
-   "channel": "Revision Demoparty"
+   "url": "https://www.ctrl-alt-test.fr/2023/procedural-3d-mesh-generation-in-a-64kb-intro/",
+   "title": "Procedural 3D mesh generation in a 64kB intro",
+   "date": "2023-03-21T22:18Z",
+   "summary": "This article is the sequel to our series on the making of H – Immersion (see the demo on YouTube). You can read the first and the second parts here: A dive into the making of Immersion ; Texturing a...",
+   "source": "Ctrl-Alt-Test",
+   "kind": "news"
   },
   {
-   "url": "https://www.youtube.com/watch?v=Lw4W9V57SKs",
-   "title": "Revision 2026 - Compo - PC Demo",
-   "date": "2026-04-06T02:05Z",
-   "summary": "",
-   "source": "YouTube, Revision Demoparty",
-   "kind": "video",
-   "video": "Lw4W9V57SKs",
-   "channel": "Revision Demoparty"
+   "url": "https://gotpapers.scene.org/?p=4127",
+   "title": "Mixed Bag of Parties, Feb. 2023",
+   "date": "2023-02-26T17:47Z",
+   "summary": "Enjoy the Sunday while browsing demoparty-related materials: flyers, wristbands, votekeys, posters etc. from over three decades! The oldest object is from 1992, the latest is just one day old (from...",
+   "source": "Got Papers?",
+   "kind": "news"
   },
   {
-   "url": "https://www.youtube.com/watch?v=KFVxntafsXM",
-   "title": "Revision 2026 - Compo - Amiga Demo",
-   "date": "2026-04-05T22:59Z",
-   "summary": "",
-   "source": "YouTube, Revision Demoparty",
-   "kind": "video",
-   "video": "KFVxntafsXM",
-   "channel": "Revision Demoparty"
+   "url": "https://gotpapers.scene.org/?p=4062",
+   "title": "HBH Collection: Lost Mag from 1988",
+   "date": "2023-02-13T22:25Z",
+   "summary": "Not only are we back, but we also have exciting news: HBH, a Norwegian C64 scener active in the late 1980s and early 1990s, sent us a full box of letters and flyers. The treasure trove is currently...",
+   "source": "Got Papers?",
+   "kind": "news"
   },
   {
-   "url": "https://www.youtube.com/watch?v=mbX2XFCFyhE",
-   "title": "Nordlicht 2024 - DJ Set: SunSpire",
-   "date": "2025-07-29T20:58Z",
-   "summary": "",
-   "source": "YouTube, Nordlicht",
-   "kind": "video",
-   "video": "mbX2XFCFyhE",
-   "channel": "Nordlicht"
+   "url": "https://gotpapers.scene.org/?p=3997",
+   "title": "Buenzli/Demodays special",
+   "date": "2022-12-27T03:12Z",
+   "summary": "We’re back with materials donated by Unlock, main organiser of the Swiss demoparty called Buenzli until 2010 and Demodays between 2011 and 2014. Included are flyers, visitor brochures, and – a most...",
+   "source": "Got Papers?",
+   "kind": "news"
   },
   {
-   "url": "https://www.youtube.com/watch?v=vfuIqpzhSYc",
-   "title": "Nordlicht 2024 - DJ Set: Willow",
-   "date": "2025-07-29T19:18Z",
-   "summary": "",
-   "source": "YouTube, Nordlicht",
-   "kind": "video",
-   "video": "vfuIqpzhSYc",
-   "channel": "Nordlicht"
+   "url": "https://gotpapers.scene.org/?p=3986",
+   "title": "Jugger Collection Vol. 2",
+   "date": "2021-07-24T22:02Z",
+   "summary": "After a long pause, here we go with another update. We did not run out of materials, not at all – only out of time. Anyway, today we bring you the second batch (see first batch here) from the...",
+   "source": "Got Papers?",
+   "kind": "news"
   },
   {
-   "url": "https://www.youtube.com/watch?v=fyEZLDNEYC0",
-   "title": "Nordlicht 2024 - Executable Music Compo",
-   "date": "2025-07-29T00:27Z",
-   "summary": "",
-   "source": "YouTube, Nordlicht",
-   "kind": "video",
-   "video": "fyEZLDNEYC0",
-   "channel": "Nordlicht"
+   "url": "https://3dvf.com/demoscene-les-coulisses-dun-art-atypique-par-florine-fouquart-alias-flopine/",
+   "title": "Demoscene : les coulisses d’un art atypique par Florine Fouquart alias Flopine",
+   "date": "2021-04-26T07:21Z",
+   "summary": "Florine Fouquart, doctorante à l’université Paris 8 (équipe INRéV), a plongé en 2016 dans l’univers de la demoscene, art créatif reposant sur la création d’oeuvres temps réel. Elle a depuis rejoint...",
+   "source": "3DVF",
+   "kind": "news"
   },
   {
-   "url": "https://www.youtube.com/watch?v=X3G8NNufFmk",
-   "title": "Nordlicht 2024 - Prizegiving",
-   "date": "2025-07-29T00:23Z",
-   "summary": "",
-   "source": "YouTube, Nordlicht",
-   "kind": "video",
-   "video": "X3G8NNufFmk",
-   "channel": "Nordlicht"
+   "url": "https://3dvf.com/demoscene-les-meilleurs-artistes-se-sont-affrontes-durant-revision-online-2021/",
+   "title": "Demoscene : les meilleurs artistes se sont affrontés durant Revision Online 2021",
+   "date": "2021-04-12T07:04Z",
+   "summary": "Pandémie oblige, la demoparty Revision se déroulait en ligne cette année. Cet évènement incontournable de la demoscene fut une fois de plus l’occasion pour des artistes et spécialistes du bidouillage...",
+   "source": "3DVF",
+   "kind": "news"
   },
   {
-   "url": "https://www.youtube.com/watch?v=o4Fa58xCfmc",
-   "title": "Nordlicht 2024 - Wild Compo",
-   "date": "2025-07-29T00:22Z",
-   "summary": "",
-   "source": "YouTube, Nordlicht",
-   "kind": "video",
-   "video": "o4Fa58xCfmc",
-   "channel": "Nordlicht"
+   "url": "https://www.ctrl-alt-test.fr/2021/artwork-for-the-tokyo-demo-fest-lightning-talks/",
+   "title": "Artwork for the Tokyo Demo Fest lightning talks",
+   "date": "2021-02-03T01:03Z",
+   "summary": "This is the poster that yogib33r and I (Zavie) made at the end of last year for the upcoming event organized by the Tokyo Demo Fest team. Tokyo Demo Fest is a Japanese demoscene party held in Tokyo....",
+   "source": "Ctrl-Alt-Test",
+   "kind": "news"
   },
   {
-   "url": "https://www.youtube.com/watch?v=bgYnJcyYUoA",
-   "title": "Nordlicht 2024 - Newschool Demo Compo",
-   "date": "2025-07-29T00:21Z",
-   "summary": "",
-   "source": "YouTube, Nordlicht",
-   "kind": "video",
-   "video": "bgYnJcyYUoA",
-   "channel": "Nordlicht"
+   "url": "https://www.ctrl-alt-test.fr/2020/a-new-e-sport-live-coding-competitions/",
+   "title": "A new e-sport: live coding competitions",
+   "date": "2020-04-26T16:00Z",
+   "summary": "Earlier this month, the large demoscene Easter meeting, Revision, took place with all its range of events and competitions, despite a new online format due to the pandemic situation. One of those...",
+   "source": "Ctrl-Alt-Test",
+   "kind": "news"
   },
   {
-   "url": "https://www.youtube.com/watch?v=n9Qqla4R_io",
-   "title": "Nordlicht 2024 - Oldschool Demo Compo",
-   "date": "2025-07-29T00:20Z",
-   "summary": "",
-   "source": "YouTube, Nordlicht",
-   "kind": "video",
-   "video": "n9Qqla4R_io",
-   "channel": "Nordlicht"
+   "url": "https://3dvf.com/demoscene-annulee-revision-ne-savoue-pas-vaincue/",
+   "title": "Demoscene : annulée, Revision ne s’avoue pas vaincue",
+   "date": "2020-03-11T13:55Z",
+   "summary": "Le coronavirus (Covid-19) a eu raison d’un nouvel évènement : l’équipe de la demoparty Revision, évènement majeur de la demoscene, annonce son annulation. Une situation à haut risque En effet, le...",
+   "source": "3DVF",
+   "kind": "news"
   },
   {
-   "url": "https://www.youtube.com/watch?v=pxe946DVNuE",
-   "title": "Nordlicht 2024 - Streaming Music Compo",
-   "date": "2025-07-29T00:19Z",
-   "summary": "",
-   "source": "YouTube, Nordlicht",
-   "kind": "video",
-   "video": "pxe946DVNuE",
-   "channel": "Nordlicht"
+   "url": "https://www.ctrl-alt-test.fr/2019/new-release-i-probe/",
+   "title": "New release: I – Probe",
+   "date": "2019-12-28T23:25Z",
+   "summary": "We released I – Probe in early November, at Alchimie. We wanted to see if we would be able to make something decent within a just two or three weekends. The post New release: I – Probe appeared first...",
+   "source": "Ctrl-Alt-Test",
+   "kind": "news"
   },
   {
-   "url": "https://www.youtube.com/watch?v=pSyrA4HyW8c",
-   "title": "Lovebyte 2025 - Highend 512 Byte Intro Competition",
-   "date": "2025-02-19T15:23Z",
-   "summary": "",
-   "source": "YouTube, Lovebyte",
-   "kind": "video",
-   "video": "pSyrA4HyW8c",
-   "channel": "Lovebyte"
+   "url": "https://3dvf.com/siggraph-2019-la-demoscene-a-lhonneur/",
+   "title": "SIGGRAPH 2019 : la demoscene à l’honneur",
+   "date": "2019-08-13T06:01Z",
+   "summary": "Dans le cadre du programme Birds of a Feather du SIGGRAPH, une session centrée sur la demoscene était proposée. Au menu, des créateurs et codeurs qui partagent leurs expériences respectives, astuces...",
+   "source": "3DVF",
+   "kind": "news"
   },
   {
-   "url": "https://www.youtube.com/watch?v=4HzDef3y6Rw",
-   "title": "Lovebyte 2025 - Highend 1024 Byte Intro Competition",
-   "date": "2025-02-19T11:59Z",
-   "summary": "",
-   "source": "YouTube, Lovebyte",
-   "kind": "video",
-   "video": "4HzDef3y6Rw",
-   "channel": "Lovebyte"
+   "url": "https://3dvf.com/actualite-25964-revision-2019-decouvrez-demos-primees-html/",
+   "title": "Revision 2019 : découvrez les démos primées",
+   "date": "2019-05-20T13:48Z",
+   "summary": "Fin avril se tenait en Allemagne l’édition 2019 de Revision, un des plus gros évènements mondiaux de la demoscene. Au cours de cette demoparty, les spécialistes du genre ont rivalisé de créativité...",
+   "source": "3DVF",
+   "kind": "news"
   },
   {
-   "url": "https://www.youtube.com/watch?v=8eCufz-YtYE",
-   "title": "Lovebyte 2025 - Oldschool 512 Byte Intro Competition",
-   "date": "2025-02-18T16:45Z",
-   "summary": "",
-   "source": "YouTube, Lovebyte",
-   "kind": "video",
-   "video": "8eCufz-YtYE",
-   "channel": "Lovebyte"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=ezk7snUDUKw",
-   "title": "Lovebyte 2025 - Highend 256 Byte Intro Competition",
-   "date": "2025-02-18T16:41Z",
-   "summary": "",
-   "source": "YouTube, Lovebyte",
-   "kind": "video",
-   "video": "ezk7snUDUKw",
-   "channel": "Lovebyte"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=8zmHBoiXb_U",
-   "title": "Lovebyte 2025 - Highend 128 Byte Intro Competition",
-   "date": "2025-02-18T16:39Z",
-   "summary": "",
-   "source": "YouTube, Lovebyte",
-   "kind": "video",
-   "video": "8zmHBoiXb_U",
-   "channel": "Lovebyte"
+   "url": "https://3dvf.com/actualite-23110-revision-2018-decouvrez-derniers-projets-demoscene-html/",
+   "title": "Revision 2018 : découvrez les derniers projets de la demoscene",
+   "date": "2018-04-13T15:16Z",
+   "summary": "Du 30 mars au 2 avril se tenait en Allemagne l’édition 2018 de Revision, évènement international majeur de la demoscène. Des participants de plus de 30 pays avaient fait le déplacement pour créer des...",
+   "source": "3DVF",
+   "kind": "news"
   }
  ]
 }

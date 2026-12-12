@@ -72,7 +72,16 @@
         var tbody = el('tbody');
         rows.forEach(function (r) {
             var tr = el('tr');
-            tr.appendChild(el('td', null, r.label));
+            var td = el('td', 'd-flex align-items-center gap-2');
+            if (/^[A-Z]{2}$/.test(r.code)) {
+                var fl = el('img', 'flag');
+                fl.src = 'img/flags/' + r.code.toLowerCase() + '.svg';
+                fl.alt = ''; fl.width = 18; fl.height = 18; fl.loading = 'lazy';
+                fl.onerror = function () { this.remove(); };
+                td.appendChild(fl);
+            }
+            td.appendChild(el('span', null, r.label));
+            tr.appendChild(td);
             tr.appendChild(el('td', 'text-end font-monospace', String(r.count)));
             tbody.appendChild(tr);
         });

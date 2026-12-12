@@ -67,6 +67,43 @@ def scene_news():
         }
 
 
+RSS_NEWS = {
+    "CSDb": "https://csdb.dk/rss/scenenews.php",
+    "demoparty.net": "https://www.demoparty.net/news.xml",
+    "3DVF": "https://3dvf.com/thematique/demoscene/feed/",
+    "Ctrl-Alt-Test": "https://www.ctrl-alt-test.fr/feed/",
+    "Got Papers?": "https://gotpapers.scene.org/?feed=rss2",
+}
+
+
+def rss_news():
+    for source, url in RSS_NEWS.items():
+        try:
+            root = ET.fromstring(fetch(url))
+        except Exception:
+            continue
+        for it in root.findall(".//item")[:6]:
+            title = clean_str(it.findtext("title"))
+            link = (it.findtext("link") or "").strip()
+            pub = (it.findtext("pubDate") or "").strip()
+            if not (title and link.startswith("http") and pub):
+                continue
+            try:
+                d_iso = iso(pub)
+            except Exception:
+                continue
+            summary = text(it.findtext("description") or "")
+            yield {
+                "url": link,
+                "title": title,
+                "date": d_iso,
+                "summary": summary,
+                "source": source,
+                "kind": "news",
+            }
+        time.sleep(0.5)
+
+
 def pouet_prods():
     root = ET.fromstring(fetch("https://www.pouet.net/export/lastprodsreleased.rss.php"))
     for it in root.iter("item"):
@@ -133,6 +170,10 @@ YT_CHANNELS = {  # chaînes officielles (flux Atom publics de YouTube)
     "TheDemoTube": "UCyoCwKwPiCJGOB2Ya2yiBkA",
     "Inigo Quilez": "UCdmAhiG8HQDlz8uyekw4ENw",
     "Echtzeit / Buenzli": "UCmsfSA9KMknfscMO7qKykhg",
+    "Shadow Party": "UCAMab0DseF-Hvq3kGkAtyfg",
+    "Flashparty": "UCCvT83mOytNZRF4ALgSHC6Q",
+    "MountainBytes": "UCDBF5DFsM318zQtQNn5XWZA",
+    "Xenium": "UCpq9BQ4eDHK9O2kejmo_YWQ",
 }
 ATOM = "{http://www.w3.org/2005/Atom}"
 YT = "{http://www.youtube.com/xml/schemas/2015}"
@@ -172,7 +213,7 @@ def main():
         old = {i["url"]: i for i in json.loads(OUT.read_text(encoding="utf-8"))["items"]
                if not (i.get("channel") == "Evoke" and i.get("date", "") < "2020")}
     errors = []
-    for name, source in (("news.scene.org", scene_news), ("pouet.net", pouet_prods), ("YouTube", youtube_videos)):
+    for name, source in (("news.scene.org", scene_news), ("rss_news", rss_news), ("pouet.net", pouet_prods), ("YouTube", youtube_videos)):
         try:
             for item in source():
                 for key in ("screenshot", "video", "pouet_checked"):

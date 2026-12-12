@@ -4,7 +4,7 @@
   <link href="https://gamepartsonline.github.io/next-effect/"/>
   <link rel="self" href="https://gamepartsonline.github.io/next-effect/feed.xml"/>
   <id>https://gamepartsonline.github.io/next-effect/</id>
-  <updated>2026-12-12T01:14:00Z</updated>
+  <updated>2026-12-12T01:17:00Z</updated>
   <entry>
     <title>Merry Crackmass (Crass) (pouet.net)</title>
     <link href="https://www.pouet.net/prod.php?which=107524"/>
@@ -18,10 +18,34 @@
     <updated>2026-12-11T01:47:00Z</updated>
   </entry>
   <entry>
+    <title>The Phantom left Blazon (CSDb)</title>
+    <link href="https://csdb.dk/scener/?id=1021&amp;rss"/>
+    <id>https://csdb.dk/scener/?id=1021&amp;rss</id>
+    <updated>2026-12-10T23:00:00Z</updated>
+  </entry>
+  <entry>
     <title>Scanline Skaters (New Generation Crew) (pouet.net)</title>
     <link href="https://www.pouet.net/prod.php?which=107521"/>
     <id>https://www.pouet.net/prod.php?which=107521</id>
     <updated>2026-12-10T18:18:00Z</updated>
+  </entry>
+  <entry>
+    <title>Guy Incognito joined Die Uberspitzen as Fullscreen Graphician (CSDb)</title>
+    <link href="https://csdb.dk/scener/?id=41735&amp;rss"/>
+    <id>https://csdb.dk/scener/?id=41735&amp;rss</id>
+    <updated>2026-12-09T23:00:00Z</updated>
+  </entry>
+  <entry>
+    <title>.misha. left BOOM! (CSDb)</title>
+    <link href="https://csdb.dk/scener/?id=41464&amp;rss"/>
+    <id>https://csdb.dk/scener/?id=41464&amp;rss</id>
+    <updated>2026-12-09T23:00:00Z</updated>
+  </entry>
+  <entry>
+    <title>primek left BOOM! (CSDb)</title>
+    <link href="https://csdb.dk/scener/?id=38640&amp;rss"/>
+    <id>https://csdb.dk/scener/?id=38640&amp;rss</id>
+    <updated>2026-12-09T23:00:00Z</updated>
   </entry>
   <entry>
     <title>Intel 8088 Programming: The road to ruin (BUS ERROR Collective) (pouet.net)</title>
@@ -52,6 +76,12 @@
     <link href="https://www.pouet.net/prod.php?which=107500"/>
     <id>https://www.pouet.net/prod.php?which=107500</id>
     <updated>2026-12-08T23:10:00Z</updated>
+  </entry>
+  <entry>
+    <title>t0m3000 left BOOM! (CSDb)</title>
+    <link href="https://csdb.dk/scener/?id=39195&amp;rss"/>
+    <id>https://csdb.dk/scener/?id=39195&amp;rss</id>
+    <updated>2026-12-08T23:00:00Z</updated>
   </entry>
   <entry>
     <title>Vintage Computing Christmas Challenge 2026 started (news.scene.org)</title>
@@ -154,35 +184,5 @@
     <link href="https://www.youtube.com/watch?v=5earxReGJPA"/>
     <id>https://www.youtube.com/watch?v=5earxReGJPA</id>
     <updated>2026-11-30T11:04:00Z</updated>
-  </entry>
-  <entry>
-    <title>What&#x27;s new since the redesign (news.scene.org)</title>
-    <link href="https://news.scene.org/news/825/what-s-new-since-the-redesign"/>
-    <id>https://news.scene.org/news/825/what-s-new-since-the-redesign</id>
-    <updated>2026-11-30T08:16:00Z</updated>
-  </entry>
-  <entry>
-    <title>Demoscene Report 18 November 2026 (YouTube, psenough)</title>
-    <link href="https://www.youtube.com/watch?v=d1BkjrtTyaE"/>
-    <id>https://www.youtube.com/watch?v=d1BkjrtTyaE</id>
-    <updated>2026-11-18T16:00:00Z</updated>
-  </entry>
-  <entry>
-    <title>Enough Records Radio Show #132 (YouTube, psenough)</title>
-    <link href="https://www.youtube.com/watch?v=wWuHAp6C19A"/>
-    <id>https://www.youtube.com/watch?v=wWuHAp6C19A</id>
-    <updated>2026-11-16T16:16:00Z</updated>
-  </entry>
-  <entry>
-    <title>Demoscene Report 12 November 2026 (YouTube, psenough)</title>
-    <link href="https://www.youtube.com/watch?v=gslwidZlNSM"/>
-    <id>https://www.youtube.com/watch?v=gslwidZlNSM</id>
-    <updated>2026-11-12T16:32:00Z</updated>
-  </entry>
-  <entry>
-    <title>Demoscene Report 5 November 2026 (YouTube, psenough)</title>
-    <link href="https://www.youtube.com/watch?v=9tzB6YcGOV0"/>
-    <id>https://www.youtube.com/watch?v=9tzB6YcGOV0</id>
-    <updated>2026-11-05T12:48:00Z</updated>
   </entry>
 </feed>

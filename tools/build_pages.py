@@ -124,13 +124,16 @@ def render_links():
         first = sort_key(link["name"])[:1].upper()
         letter = first if first.isalpha() else "#"
         host = re.sub(r"^https?://(www\.)?", "", link["url"]).split("/")[0]
+        cc = (link.get("cc") or "").lower()
+        flag = (f'<img class="flag ms-auto" src="img/flags/{esc(cc)}.svg" alt="" width="18" height="18" loading="lazy">'
+                if re.fullmatch(r"[a-z]{2}", cc) else "")
         out.append(
             f'        <li class="col-md-6 col-lg-4 dir-item" data-cat="{cat["id"]}" data-letter="{letter}"'
             f' data-cat-fr="{esc(cat["fr"])}" data-cat-en="{esc(cat["en"])}">\n'
             f'            <article class="card h-100 dir-card cat-{cat["id"]}">\n'
             f'                <div class="news-band d-flex align-items-center gap-2 px-3">'
             f'<i class="fas {icons.get(cat["id"], "fa-link")}" aria-hidden="true"></i>'
-            f'<span class="small fw-bold"><span lang="fr">{esc(cat["fr"])}</span><span lang="en">{esc(cat["en"])}</span></span></div>\n'
+            f'<span class="small fw-bold"><span lang="fr">{esc(cat["fr"])}</span><span lang="en">{esc(cat["en"])}</span></span>{flag}</div>\n'
             f'                <div class="card-body">'
             f'<h3 class="h6 fw-bold mb-1"><a class="stretched-link text-reset" href="{esc(link["url"])}" rel="noopener">{name_html(link)}</a></h3>'
             f'<p class="small font-monospace text-accent mb-2">{esc(host)}</p>'

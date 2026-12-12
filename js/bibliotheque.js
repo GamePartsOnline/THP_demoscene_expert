@@ -107,6 +107,13 @@
             var card = el('article', 'card h-100 story');
             var body = el('div', 'card-body d-flex flex-column gap-2 p-4');
             var kicker = el('p', 'story-kicker small font-monospace mb-0 d-flex flex-wrap align-items-center gap-2');
+            if (i.heritage && i.heritage.cc && /^[A-Z]{2}$/.test(i.heritage.cc)) {
+                var kf = el('img', 'flag');
+                kf.src = 'img/flags/' + i.heritage.cc.toLowerCase() + '.svg';
+                kf.alt = ''; kf.width = 18; kf.height = 18; kf.loading = 'lazy';
+                kf.onerror = function () { this.remove(); };
+                kicker.appendChild(kf);
+            }
             var ic = el('i', 'fas ' + (TYPES[i.type] ? TYPES[i.type][2] : 'fa-file'));
             ic.setAttribute('aria-hidden', 'true');
             kicker.appendChild(ic);

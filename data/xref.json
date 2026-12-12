@@ -3,6 +3,19 @@
   "assembly-winter-2026": {
    "site": "https://assembly.org"
   },
+  "mountainbytes-2026": {
+   "site": "https://mountainbytes.ch",
+   "videos": [
+    {
+     "title": "OHP-76 by btr / Team210 | OHP Compo | MountainBytes 2026",
+     "url": "https://www.youtube.com/watch?v=caudh6AREQY"
+    },
+    {
+     "title": "Frisch Gepresst by Lampenfieber | OHP Compo | MountainBytes 2026",
+     "url": "https://www.youtube.com/watch?v=WbaO3gyrrYs"
+    }
+   ]
+  },
   "forever-2026": {
    "site": "https://forever.zeroteam.sk"
   },
@@ -16,18 +29,6 @@
     {
      "title": "Revision 2026 - Extra - Aftermovie",
      "url": "https://www.youtube.com/watch?v=gS5iS4HBTJg"
-    },
-    {
-     "title": "Revision 2026 - Event - dopefish (2nd Stage)",
-     "url": "https://www.youtube.com/watch?v=YfBGT7j-GEw"
-    },
-    {
-     "title": "Revision 2026 - Event - Subi (2nd stage)",
-     "url": "https://www.youtube.com/watch?v=ggcgiajD24I"
-    },
-    {
-     "title": "Revision 2026 - Extra - Timelapse",
-     "url": "https://www.youtube.com/watch?v=nDGtSf2H7iQ"
     }
    ],
    "library": [
@@ -117,7 +118,17 @@
    ]
   },
   "flashparty-2026": {
-   "site": "https://www.flashparty.rebelion.digital"
+   "site": "https://www.flashparty.rebelion.digital",
+   "videos": [
+    {
+     "title": "Flashparty 2026 segunda parte del stream",
+     "url": "https://www.youtube.com/watch?v=yQAOWYzpzzg"
+    },
+    {
+     "title": "Flashparty 2026 inicio",
+     "url": "https://www.youtube.com/watch?v=8lITmuY9mtI"
+    }
+   ]
   },
   "silly-venture-2026-we": {
    "site": "https://www.sillyventure.eu"
