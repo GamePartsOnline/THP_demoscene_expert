@@ -45,6 +45,14 @@ PAGES = [
         "extra_scripts": ["js/recherche.js"],
     },
     {
+        "file": "categories.html",
+        "title_fr": "Catégories des demoparties : démos, intros, graphisme, musique | Next Effect",
+        "title_en": "Demoparty categories: demos, intros, graphics, music | Next Effect",
+        "desc": "Explication des catégories de compétition (compos) en demoparty : démo, 64k, 4k, sizecoding, pixel art, ASCII/ANSI, executable graphics, tracker, chiptune, shader showdown et wild.",
+        "schema": "CollectionPage",
+        "script": None,
+    },
+    {
         "file": "bibliotheque.html",
         "title_fr": "Bibliothèque de la démoscène : presse, thèses, rapports | Next Effect",
         "title_en": "Demoscene library: press, theses, reports | Next Effect",
