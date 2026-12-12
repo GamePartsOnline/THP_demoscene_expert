@@ -405,6 +405,55 @@
    ]
   },
   {
+   "id": "world",
+   "fr": "Scènes par pays",
+   "en": "National scenes",
+   "links": [
+    {
+     "name": "Digitale Kultur e.V.",
+     "url": "https://www.digitalekultur.org",
+     "fr": "Allemagne : association de soutien et de préservation de la démoscène.",
+     "en": "Germany: association supporting and preserving the demoscene."
+    },
+    {
+     "name": "demoszene.de",
+     "url": "https://www.demoszene.de",
+     "fr": "Allemagne : portail d'information et d'introduction à la démoscène germanophone.",
+     "en": "Germany: information and introduction portal for the German demoscene."
+    },
+    {
+     "name": "Skrolli",
+     "url": "https://skrolli.fi",
+     "fr": "Finlande : revue informatique et culture démoscène finlandaise.",
+     "en": "Finland: computer magazine covering Finnish demoscene culture."
+    },
+    {
+     "name": "AtariOnline.pl",
+     "url": "https://atarionline.pl",
+     "fr": "Pologne : portail actif de la scène Atari polonaise.",
+     "en": "Poland: active portal for the Polish Atari scene."
+    },
+    {
+     "name": "Polski Portal Amigowy",
+     "url": "https://www.ppa.pl",
+     "fr": "Pologne : portail historique de la scène Amiga polonaise.",
+     "en": "Poland: long-running portal for the Polish Amiga scene."
+    },
+    {
+     "name": "Scene.hu",
+     "url": "https://www.scene.hu",
+     "fr": "Hongrie : portail et actualités de la démoscène hongroise.",
+     "en": "Hungary: portal and news for the Hungarian demoscene."
+    },
+    {
+     "name": "Tokyo Demo Fest",
+     "url": "https://tokyodemofest.jp",
+     "fr": "Japon : demoparty et vitrine de la scène japonaise.",
+     "en": "Japan: demoparty and showcase for the Japanese scene."
+    }
+   ]
+  },
+  {
    "id": "groups",
    "fr": "Sites de groupes",
    "en": "Group websites",

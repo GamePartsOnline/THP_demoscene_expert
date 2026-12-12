@@ -117,8 +117,8 @@ def render_links():
     entries = [(cat, link) for cat in data["categories"] for link in cat["links"]]
     entries.sort(key=lambda e: sort_key(e[1]["name"]))
     icons = {"archives": "fa-box-archive", "learn": "fa-graduation-cap", "music": "fa-music",
-             "parties": "fa-users", "france": "fa-location-dot", "groups": "fa-people-group",
-             "sources": "fa-book-open"}
+             "parties": "fa-users", "france": "fa-location-dot", "world": "fa-earth-europe",
+             "groups": "fa-people-group", "sources": "fa-book-open"}
     out = ['    <ol id="dir" class="list-unstyled row g-4">']
     for cat, link in entries:
         first = sort_key(link["name"])[:1].upper()
