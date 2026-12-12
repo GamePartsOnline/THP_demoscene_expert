@@ -127,6 +127,7 @@ YT_CHANNELS = {  # chaînes officielles (flux Atom publics de YouTube)
     "Lovebyte": "UCg_OysOeHi-IcRfolomG5CQ",
     "Conspiracy": "UCFR3RmV3yrG9FabxVSa5OxQ",
     "Cookie Collective": "UC20eaOqnUX156pkXtlWg9Kw",
+    "psenough": "UCmyZTaqmKKYD1CS_ApJL9rg",
 }
 ATOM = "{http://www.w3.org/2005/Atom}"
 YT = "{http://www.youtube.com/xml/schemas/2015}"

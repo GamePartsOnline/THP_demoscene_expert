@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T00:54Z",
+ "checked": "2026-12-12T00:59Z",
  "errors": [],
  "items": [
   {
@@ -273,12 +273,92 @@
    "channel": "Conspiracy"
   },
   {
+   "url": "https://www.youtube.com/watch?v=5earxReGJPA",
+   "title": "Demoscene Report 30 November 2026",
+   "date": "2026-11-30T11:04Z",
+   "summary": "",
+   "source": "YouTube, psenough",
+   "kind": "video",
+   "video": "5earxReGJPA",
+   "channel": "psenough"
+  },
+  {
    "url": "https://news.scene.org/news/825/what-s-new-since-the-redesign",
    "title": "What's new since the redesign",
    "date": "2026-11-30T08:16Z",
    "summary": "Three weeks after the new look, here’s what else changed and what’s in it for you. Parties that fit you “For you” on the homepage : logged in, you get three party...",
    "source": "news.scene.org",
    "kind": "news"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=d1BkjrtTyaE",
+   "title": "Demoscene Report 18 November 2026",
+   "date": "2026-11-18T16:00Z",
+   "summary": "",
+   "source": "YouTube, psenough",
+   "kind": "video",
+   "video": "d1BkjrtTyaE",
+   "channel": "psenough"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wWuHAp6C19A",
+   "title": "Enough Records Radio Show #132",
+   "date": "2026-11-16T16:16Z",
+   "summary": "",
+   "source": "YouTube, psenough",
+   "kind": "video",
+   "video": "wWuHAp6C19A",
+   "channel": "psenough"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=gslwidZlNSM",
+   "title": "Demoscene Report 12 November 2026",
+   "date": "2026-11-12T16:32Z",
+   "summary": "",
+   "source": "YouTube, psenough",
+   "kind": "video",
+   "video": "gslwidZlNSM",
+   "channel": "psenough"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=9tzB6YcGOV0",
+   "title": "Demoscene Report 5 November 2026",
+   "date": "2026-11-05T12:48Z",
+   "summary": "",
+   "source": "YouTube, psenough",
+   "kind": "video",
+   "video": "9tzB6YcGOV0",
+   "channel": "psenough"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=MtM2UOpTUW4",
+   "title": "How to: Replace LCD screen from Artlii Energon2 projector",
+   "date": "2026-11-03T16:40Z",
+   "summary": "",
+   "source": "YouTube, psenough",
+   "kind": "video",
+   "video": "MtM2UOpTUW4",
+   "channel": "psenough"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=5v8Qu1pl6I4",
+   "title": "Interview with 4pLaY / Resistance (The Retro Vibe channel)",
+   "date": "2026-10-30T15:53Z",
+   "summary": "",
+   "source": "YouTube, psenough",
+   "kind": "video",
+   "video": "5v8Qu1pl6I4",
+   "channel": "psenough"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=7a1JGZkna34",
+   "title": "Vlog | What's up October 2026",
+   "date": "2026-10-27T16:08Z",
+   "summary": "",
+   "source": "YouTube, psenough",
+   "kind": "video",
+   "video": "7a1JGZkna34",
+   "channel": "psenough"
   },
   {
    "url": "https://www.youtube.com/watch?v=F9-6dBjZwiA",
@@ -748,56 +828,6 @@
    "source": "YouTube, Conspiracy",
    "kind": "video",
    "video": "V8_zqGhjVKw",
-   "channel": "Conspiracy"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=O3T1-nadehU",
-   "title": "Clean Slate",
-   "date": "2021-04-03T20:39Z",
-   "summary": "",
-   "source": "YouTube, Conspiracy",
-   "kind": "video",
-   "video": "O3T1-nadehU",
-   "channel": "Conspiracy"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=5Q0Y5zCGUQ4",
-   "title": "When Silence Dims The Stars Above - Breakdown Reel",
-   "date": "2018-05-27T16:15Z",
-   "summary": "",
-   "source": "YouTube, Conspiracy",
-   "kind": "video",
-   "video": "5Q0Y5zCGUQ4",
-   "channel": "Conspiracy"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=hE6SZeAhZdM",
-   "title": "When Silence Dims The Stars Above",
-   "date": "2018-04-01T13:28Z",
-   "summary": "",
-   "source": "YouTube, Conspiracy",
-   "kind": "video",
-   "video": "hE6SZeAhZdM",
-   "channel": "Conspiracy"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=7tkovboDWFg",
-   "title": "Offscreen Colonies: VR Edition - announcement trailer",
-   "date": "2017-12-09T18:15Z",
-   "summary": "",
-   "source": "YouTube, Conspiracy",
-   "kind": "video",
-   "video": "7tkovboDWFg",
-   "channel": "Conspiracy"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=6sPP-_v-KFk",
-   "title": "Vessel",
-   "date": "2017-04-25T08:29Z",
-   "summary": "",
-   "source": "YouTube, Conspiracy",
-   "kind": "video",
-   "video": "6sPP-_v-KFk",
    "channel": "Conspiracy"
   }
  ]
