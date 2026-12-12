@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T01:41Z",
+ "checked": "2026-12-12T01:43Z",
  "errors": [],
  "items": [
   {
@@ -40,6 +40,14 @@
    "kind": "news"
   },
   {
+   "url": "https://www.ppa.pl/aktualnosci/oro-cade-puzzler-3d-z-realistyczna-fizyka.html",
+   "title": "Oro Cade - puzzler 3D z realistyczną fizyką | PPA.pl",
+   "date": "2026-12-10T19:01Z",
+   "summary": "Zespół Crylic Games przygotował grę \"Oro Cade\" - trójwymiarową grę logiczno-zręcznościową z realistyczną fizyką. Tytuł oraz oprawa stworzone zostały przy asyście sztucznej inteligencji. Zadaniem...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
    "url": "https://www.pouet.net/prod.php?which=107521",
    "title": "Scanline Skaters (New Generation Crew)",
    "date": "2026-12-10T18:18Z",
@@ -53,6 +61,38 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107521.png",
    "video": "F0xKvBpneG8",
    "pouet_checked": true
+  },
+  {
+   "url": "http://atarionline.pl/v01/index.php?subaction=showfull&id=1796909117&ucat=1&ct=nowinki",
+   "title": "GadZombie na AtariOnline.pl",
+   "date": "2026-12-10T13:25Z",
+   "summary": "W dobie podniecenia ludzi ejajem ludzie często zapominają o innych ludziach i ich twórczości. My nie zapominamy i nie porzucamy. Na AtariOnline.pl pojawił się kolejny kolega Atarowiec, który zamknął...",
+   "source": "AtariOnline.pl (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/faster-0-99-1.html",
+   "title": "FASTER 0.99.1 | PPA.pl",
+   "date": "2026-12-10T09:24Z",
+   "summary": "\"FASTER\" to wyścigi w stylu \"Lotus Turbo Challenge 2\" czy \"Crazy Cars 3\" stworzone w 2024 roku dla Atari STE. Tytuł został napisany od zera przez Jonathana Thomasa i zajął pierwsze miejsce na party...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/aktualizacja-amifire.html",
+   "title": "Aktualizacja AmiFire | PPA.pl",
+   "date": "2026-12-10T05:35Z",
+   "summary": "AmiFire, lekka i szybka przeglądarka internetowa stylizowana na FireFox, doczekała się istotnej aktualizacji. Został w niej mocno ulepszony silnik CSS oraz JavaScript, a także na stronie startowej...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/sunset-raiders.html",
+   "title": "Sunset Raiders | PPA.pl",
+   "date": "2026-12-10T05:10Z",
+   "summary": "CodyJarrett przy wykorzystaniu sztucznej inteligencji przygotował port gry \"Sunset Riders\" - klasycznej zręcznościowej strzelanki (\"run and gun\") wydanej w 1991 roku przez firmę Konami. Tytuł...",
+   "source": "PPA (PL)",
+   "kind": "news"
   },
   {
    "url": "https://csdb.dk/scener/?id=41735&rss",
@@ -245,6 +285,14 @@
    "channel": "Inércia"
   },
   {
+   "url": "http://atarionline.pl/v01/index.php?subaction=showfull&id=1796459422&ucat=1&ct=nowinki",
+   "title": "Taki atarowski MS-DOS i Windows",
+   "date": "2026-12-05T08:30Z",
+   "summary": "Dnia 25 listopada 2026 roku naszym gościem na zoom AtariOnline.pl był Krzysztof Pytko (znany na Forum Atarum jako iSieK), twórca nowego systemu dyskowego dla małego Atari 8 bit DOS , przypominającego...",
+   "source": "AtariOnline.pl (PL)",
+   "kind": "news"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=N7vDWkexhVQ",
    "title": "Inércia 2026 (Friday)",
    "date": "2026-12-05T00:15Z",
@@ -253,6 +301,14 @@
    "kind": "video",
    "video": "N7vDWkexhVQ",
    "channel": "Inércia"
+  },
+  {
+   "url": "http://atarionline.pl/v01/index.php?subaction=showfull&id=1796418691&ucat=5&ct=wywiady",
+   "title": "Jon Williams",
+   "date": "2026-12-04T21:11Z",
+   "summary": "Wywiad pierwotnie był umieszczony na nieistniejącej już stronie Classic Games Maniac w dniu 22 stycznia 2019 roku. Ile butów ma Jack, dlaczego nosi słuchawki i zbiera nuty? Skąd pomysł na gry Jet...",
+   "source": "AtariOnline.pl (PL)",
+   "kind": "news"
   },
   {
    "url": "https://news.scene.org/news/831/lodge-chromavoyage-released-for-iphone-and-ipad",
@@ -268,6 +324,14 @@
    "date": "2026-12-04T11:14Z",
    "summary": "4 Dec – 6 Dec 2026 Event website: https://inercia.party Listen or watch on SceneSat · Full schedule",
    "source": "news.scene.org",
+   "kind": "news"
+  },
+  {
+   "url": "http://atarionline.pl/v01/index.php?subaction=showfull&id=1796339176&ucat=1&ct=nowinki",
+   "title": "Wyniki ATASCII Compo 2026",
+   "date": "2026-12-03T23:06Z",
+   "summary": "W tegorocznej edycji ATASCII Compo, organizowanej od 6 lat przez Logikera z Austrii, wystawiono siedem grafik w kategorii klasycznej (bez podkolorowania) i jedną w kategorii multicolor...",
+   "source": "AtariOnline.pl (PL)",
    "kind": "news"
   },
   {
@@ -1023,6 +1087,14 @@
    "kind": "news"
   },
   {
+   "url": "https://skrolli.fi/2025/12/meshtasticista-viela-vahan/",
+   "title": "Meshtasticista vielä vähän",
+   "date": "2025-12-10T17:27Z",
+   "summary": "Uusimmassa skrollissa (2025.4) oli juttu Meshtastic-radioverkosta. Jutun kirjoittamisen ja lehden ilmestymisen välillä on tilanne muuttunut sen verran, että tässä pieni päivitys jutussa mainittuihin...",
+   "source": "Skrolli (FI)",
+   "kind": "news"
+  },
+  {
    "url": "https://www.scene.hu/2025/10/03/arok-nr-26/",
    "title": "ÁROK Nr. 26.",
    "date": "2025-10-02T22:18Z",
@@ -1140,6 +1212,30 @@
    "date": "2022-12-27T03:12Z",
    "summary": "We’re back with materials donated by Unlock, main organiser of the Swiss demoparty called Buenzli until 2010 and Demodays between 2011 and 2014. Included are flyers, visitor brochures, and – a most...",
    "source": "Got Papers?",
+   "kind": "news"
+  },
+  {
+   "url": "https://skrolli.fi/2022/10/skrolli-party-2023-mika-juttu/",
+   "title": "Skrolli Party 2023 – Mikä juttu?",
+   "date": "2022-10-26T14:30Z",
+   "summary": "Skrolli on järjestänyt vuosina 2017–2019 kolme Skrolli Party -demojuhlaa. Jos haluat tietää mistä on kyse tai olet peräti halukas tekemään tai kokemaan neljättä, aloita tästä. The post Skrolli Party...",
+   "source": "Skrolli (FI)",
+   "kind": "news"
+  },
+  {
+   "url": "https://skrolli.fi/2022/10/etsintakuulutus-illuminatus/",
+   "title": "Etsintäkuulutus: Illuminatus",
+   "date": "2022-10-26T08:30Z",
+   "summary": "Julkaisimme kansainvälisen etsintäkuulutuksen Illuminatus-avaruuspelistä! The post Etsintäkuulutus: Illuminatus appeared first on Skrolli - Tasavallan tietokonelehti .",
+   "source": "Skrolli (FI)",
+   "kind": "news"
+  },
+  {
+   "url": "https://skrolli.fi/2022/10/vehmerin-nuorisotilan-retropeli-iltamat/",
+   "title": "Vehmerin nuorisotilan retropeli-iltamat",
+   "date": "2022-10-25T06:00Z",
+   "summary": "Vehmerin uudella nuorisotilalla järjestettiin hiljattain nuorille retropeli-iltamat. The post Vehmerin nuorisotilan retropeli-iltamat appeared first on Skrolli - Tasavallan tietokonelehti .",
+   "source": "Skrolli (FI)",
    "kind": "news"
   },
   {

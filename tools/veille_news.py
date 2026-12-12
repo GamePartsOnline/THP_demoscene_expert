@@ -31,7 +31,12 @@ EMOJI = re.compile("[\U0001F000-\U0001FAFF☀-➿️‍]")
 def fetch(url):
     req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read().decode("utf-8", "replace")
+        raw = r.read()
+        cs = r.headers.get_content_charset()
+        if not cs:
+            m = re.search(br'encoding=["\']([^"\']+)["\']', raw[:200], re.I)
+            cs = m.group(1).decode("ascii", "ignore") if m else "utf-8"
+        return raw.decode(cs or "utf-8", "replace")
 
 
 def clean_str(s):
@@ -77,6 +82,9 @@ RSS_NEWS = {
     "Scene.hu (HU)": "https://www.scene.hu/feed/",
     "Zerkman (FR)": "https://zerkman.sector1.fr/index.php?feed/atom",
     "Cookie Collective (FR)": "https://cookie.paris/rss.xml",
+    "Skrolli (FI)": "https://skrolli.fi/feed/",
+    "AtariOnline.pl (PL)": "https://atarionline.pl/rss/all.xml",
+    "PPA (PL)": "https://www.ppa.pl/aktualnosci/rss/",
     "Slengpung": "http://www.slengpung.com/news/slengpung.rss.php",
     "SceneSat": "https://scenesat.com/rss/archive",
 }
