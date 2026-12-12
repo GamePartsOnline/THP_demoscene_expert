@@ -1,0 +1,48 @@
+<header class="hero-section small">
+    <div class="hero-content container d-flex align-items-center justify-content-center text-center">
+        <div class="py-5">
+            <h1 class="display-5 fw-bold glitch-text"><span lang="fr">JOURNAL DES PARTIES</span><span lang="en">PARTY LOG</span></h1>
+            <p class="lead font-monospace mb-0"><span lang="fr">Les demoparties à venir et le calendrier complet</span><span lang="en">Upcoming demoparties and the full calendar</span></p>
+        </div>
+    </div>
+</header>
+
+<main id="main" class="container py-5">
+    <p class="justify col-lg-9"><span lang="fr">Une demoparty est une rencontre, souvent sur un week-end, où les sceners présentent leurs productions en compétition, sur grand écran, devant un public qui vote. Ce journal est mis à jour chaque jour à partir du calendrier communautaire <a href="https://www.demoparty.net" rel="noopener">demoparty.net</a>. Vérifiez toujours les dates sur le site officiel de chaque partie avant de vous déplacer.</span><span lang="en">A demoparty is a gathering, often over a weekend, where sceners show their productions in competitions, on a big screen, to an audience that votes. This log is updated every day from the community calendar <a href="https://www.demoparty.net" rel="noopener">demoparty.net</a>. Always check the dates on each party's official website before you travel.</span></p>
+    <p class="small text-body-secondary"><span lang="fr">Dernière vérification :</span><span lang="en">Last checked:</span> <span id="checked">...</span></p>
+
+    <section class="mt-5" aria-labelledby="soon-title">
+        <h2 id="soon-title" class="h4 font-monospace text-neon mb-1"><span lang="fr">Dans les 15 prochains jours</span><span lang="en">In the next 15 days</span></h2>
+        <p class="small text-body-secondary mb-4"><span lang="fr">Les parties en cours et celles qui commencent bientôt. Chaque carte indique d'où vient l'information.</span><span lang="en">Parties happening now or starting soon. Each card says where the information comes from.</span></p>
+        <p class="mb-4"><a class="btn btn-outline-secondary" href="https://www.demoparty.net/demoparties.ical" rel="noopener"><i class="fas fa-calendar-plus me-2" aria-hidden="true"></i><span lang="fr">S'abonner au calendrier (iCal de demoparty.net)</span><span lang="en">Subscribe to the calendar (demoparty.net iCal)</span></a></p>
+        <ol id="soon" class="list-unstyled row g-4"><li class="col-12 text-body-secondary"><span lang="fr">Chargement...</span><span lang="en">Loading...</span></li></ol>
+    </section>
+
+    <section class="mt-5 pt-3" aria-labelledby="journal-title">
+    <h2 id="journal-title" class="h4 font-monospace text-neon mb-1"><span lang="fr">Le calendrier complet</span><span lang="en">The full calendar</span></h2>
+    <p class="small text-body-secondary mb-0"><span lang="fr">Toutes les parties de l'année en cours et de la suivante, à filtrer par période, pays ou nom.</span><span lang="en">Every party this year and next, filter by period, country or name.</span></p>
+    <div class="filters my-4" role="search">
+        <label class="visually-hidden" for="fPeriod"><span lang="fr">Période</span><span lang="en">Period</span></label>
+        <select id="fPeriod" class="form-select w-auto"></select>
+        <label class="visually-hidden" for="fCountry"><span lang="fr">Pays</span><span lang="en">Country</span></label>
+        <select id="fCountry" class="form-select w-auto"></select>
+        <label class="visually-hidden" for="fSearch"><span lang="fr">Rechercher une partie</span><span lang="en">Search a party</span></label>
+        <input id="fSearch" type="search" class="form-control w-auto" placeholder="Revision, Shadow, Berlin..." autocomplete="off">
+        <span id="count" class="small text-body-secondary" aria-live="polite"></span>
+    </div>
+
+    <ol id="events" class="list-unstyled"><li class="text-body-secondary"><span lang="fr">Chargement du journal...</span><span lang="en">Loading the log...</span></li></ol>
+    <nav class="pager mt-4" id="pager" aria-label="Pagination"></nav>
+    </section>
+
+    <section class="mt-5 small text-body-secondary" aria-labelledby="src-title">
+        <h2 id="src-title" class="h6 font-monospace"><span lang="fr">D'où viennent ces informations</span><span lang="en">Where this information comes from</span></h2>
+        <ul class="mb-0">
+            <li><span lang="fr">Nom, dates, lieu, pays et statut : pages annuelles du calendrier communautaire</span><span lang="en">Name, dates, place, country and status: yearly pages of the community calendar</span> <a href="https://www.demoparty.net" rel="noopener">demoparty.net</a>.</li>
+            <li><span lang="fr">Lien « Site officiel » : flux iCal public de demoparty.net</span><span lang="en">"Official website" link: public iCal feed of demoparty.net</span> (<a href="https://www.demoparty.net/demoparties.ical" rel="noopener">demoparties.ical</a>).</li>
+            <li><span lang="fr">Drapeaux : projet libre</span><span lang="en">Flags: open project</span> <a href="https://github.com/HatScripts/circle-flags" rel="noopener">circle-flags</a> (<span lang="fr">licence MIT</span><span lang="en">MIT licence</span>).</li>
+            <li><span lang="fr">Noms de pays et dates : traduits par votre navigateur.</span><span lang="en">Country names and dates: translated by your browser.</span></li>
+        </ul>
+    </section>
+</main>
+

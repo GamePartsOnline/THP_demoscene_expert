@@ -1,0 +1,185 @@
+"""Veille des actualités de la démoscène.
+
+Sources publiques :
+- news.scene.org (flux JSON) : annonces de parties, concours, outils ;
+- pouet.net (flux RSS + API publique) : dernières productions sorties et leur capture ;
+- YouTube (flux Atom des chaînes officielles Revision, Assembly, Evoke) : vidéos des parties.
+
+Écrit data/news.json. Les anciennes entrées sont conservées (journal),
+dans la limite de MAX_ITEMS, les plus récentes en premier.
+Usage : python tools/veille_news.py
+"""
+import datetime as dt
+import email.utils
+import html
+import json
+import pathlib
+import re
+import time
+import urllib.request
+import xml.etree.ElementTree as ET
+
+OUT = pathlib.Path(__file__).resolve().parent.parent / "data" / "news.json"
+UA = {"User-Agent": "THP-demoscene-journal/1.0 (veille non commerciale)"}
+MAX_ITEMS = 240
+SUMMARY_LEN = 200  # extrait court (droit de courte citation), lien vers l'article complet
+POUET_NS = "{https://www.pouet.net/faq.php#faq12}"
+# Emoji et pictogrammes retirés des résumés (règle du site : aucun emoji)
+EMOJI = re.compile("[\U0001F000-\U0001FAFF☀-➿️‍]")
+
+
+def fetch(url):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def text(fragment):
+    t = html.unescape(re.sub(r"<[^>]+>", " ", fragment or ""))
+    t = re.sub(r"\s+", " ", EMOJI.sub("", t)).strip()
+    t = re.sub(r"^\[ [^\]]+ \]\s*", "", t)  # retire « [ Source - News ] »
+    return t if len(t) <= SUMMARY_LEN else t[:SUMMARY_LEN].rsplit(" ", 1)[0] + "..."
+
+
+def iso(rfc822):
+    d = email.utils.parsedate_to_datetime(rfc822)
+    return d.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+
+
+def scene_news():
+    feed = json.loads(fetch("https://news.scene.org/feeds/json/"))
+    for it in feed.get("items", []):
+        title = EMOJI.sub("", it["title"]).strip()
+        summary = text(it.get("contents"))
+        if summary.lower().startswith(title.lower()):  # le flux répète souvent le titre en tête
+            summary = summary[len(title):].lstrip(" :.-")
+        yield {
+            "url": it["url"],
+            "title": title,
+            "date": iso(it["pubDate"]),
+            "summary": summary,
+            "source": "news.scene.org",
+            "kind": "news",
+        }
+
+
+def pouet_prods():
+    root = ET.fromstring(fetch("https://www.pouet.net/export/lastprodsreleased.rss.php"))
+    for it in root.iter("item"):
+        title = it.findtext(POUET_NS + "title") or it.findtext("title")
+        group = it.findtext(POUET_NS + "group") or ""
+        kind = it.findtext(POUET_NS + "type") or ""
+        platform = it.findtext(POUET_NS + "platform") or ""
+        yield {
+            "url": it.findtext("link"),
+            "title": EMOJI.sub("", title).strip() + (f" ({group})" if group else ""),
+            "date": iso(it.findtext("pubDate")),
+            "summary": " / ".join(x for x in (kind, platform) if x),
+            "source": "pouet.net",
+            "kind": "prod",
+            "name": EMOJI.sub("", title).strip(),
+            "group": EMOJI.sub("", group).strip(),
+            "type": kind,
+            "platform": platform,
+        }
+
+
+SHOT = re.compile(r"^https://content\.pouet\.net/files/screenshots/\d+/\d+\.(gif|png|jpe?g)$")
+
+
+YT_ID = re.compile(r"(?:youtube\.com/watch\?v=|youtu\.be/)([A-Za-z0-9_-]{11})")
+
+
+def add_screenshots(items):
+    """Capture d'écran et vidéo YouTube éventuelle, fournies par l'API publique de pouet.net.
+    Une seule requête par production : les valeurs sont gardées d'un passage à l'autre."""
+    for it in items:
+        if it.get("kind") != "prod" or "pouet_checked" in it:
+            continue
+        m = re.search(r"which=(\d+)", it["url"])
+        if not m:
+            continue
+        try:
+            prod = json.loads(fetch(f"https://api.pouet.net/v1/prod/?id={m.group(1)}")).get("prod", {})
+            shot = prod.get("screenshot") or ""
+            it["screenshot"] = shot if SHOT.match(shot) else ""
+            for link in prod.get("downloadLinks") or []:
+                y = YT_ID.search(link.get("link", ""))
+                if y:
+                    it["video"] = y.group(1)
+                    break
+            it["pouet_checked"] = True
+        except Exception:
+            pass  # pas de capture : la ligne s'affiche sans image
+        time.sleep(1)
+
+
+YT_CHANNELS = {  # chaînes officielles des parties (flux Atom publics de YouTube)
+    "Revision Demoparty": "UCFtrxOb0K67hvOt_lRuX1Uw",
+    "AssemblyTV": "UCKd3lgwWVhcKaseieJk_9yQ",
+    "Evoke": "UCwxWmr6Il247T4BDbAyWUAw",
+}
+ATOM = "{http://www.w3.org/2005/Atom}"
+YT = "{http://www.youtube.com/xml/schemas/2015}"
+
+
+# AssemblyTV publie surtout sur le jeu vidéo : on n'y garde que les vidéos de démoscène
+SCENE_WORDS = re.compile(r"demo|compo|intro|4k|8k|64k|256b|oldskool|shader|tracker|pixel|graphics|music|seminar|scene|amiga|c64|commodore|atari|zx|realtime|real-time|1k", re.I)
+FILTERED = {"AssemblyTV"}
+
+
+def youtube_videos():
+    for channel, cid in YT_CHANNELS.items():
+        root = ET.fromstring(fetch(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}"))
+        entries = root.findall(ATOM + "entry")
+        if channel in FILTERED:
+            entries = [e for e in entries if SCENE_WORDS.search(e.findtext(ATOM + "title") or "")]
+        for e in entries[:8]:
+            vid = e.findtext(YT + "videoId") or ""
+            if not re.fullmatch(r"[A-Za-z0-9_-]{11}", vid):
+                continue
+            yield {
+                "url": f"https://www.youtube.com/watch?v={vid}",
+                "title": EMOJI.sub("", e.findtext(ATOM + "title") or "").strip(),
+                "date": dt.datetime.fromisoformat(e.findtext(ATOM + "published")).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+                "summary": "",
+                "source": "YouTube, " + channel,
+                "kind": "video",
+                "video": vid,
+                "channel": channel,
+            }
+        time.sleep(1)
+
+
+def main():
+    old = {}
+    if OUT.exists():
+        old = {i["url"]: i for i in json.loads(OUT.read_text(encoding="utf-8"))["items"]}
+    errors = []
+    for name, source in (("news.scene.org", scene_news), ("pouet.net", pouet_prods), ("YouTube", youtube_videos)):
+        try:
+            for item in source():
+                for key in ("screenshot", "video", "pouet_checked"):
+                    if key in old.get(item["url"], {}) and item["kind"] == "prod":
+                        item[key] = old[item["url"]][key]
+                old[item["url"]] = item
+        except Exception as e:  # une source en panne ne bloque pas l'autre
+            errors.append(f"{name}: {type(e).__name__}")
+    # Limite par type : les sorties, plus nombreuses, ne chassent pas les annonces
+    ordered = sorted(old.values(), key=lambda i: i["date"], reverse=True)
+    items = ([i for i in ordered if i["kind"] == "news"][:MAX_ITEMS // 2]
+             + [i for i in ordered if i["kind"] == "prod"][:MAX_ITEMS // 2]
+             + [i for i in ordered if i["kind"] == "video"][:60])
+    items.sort(key=lambda i: i["date"], reverse=True)
+    add_screenshots(items)
+    OUT.parent.mkdir(exist_ok=True)
+    OUT.write_text(json.dumps({
+        "checked": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+        "errors": errors,
+        "items": items,
+    }, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{len(items)} actualités enregistrées dans {OUT}" + (f" ; erreurs : {errors}" if errors else ""))
+
+
+if __name__ == "__main__":
+    main()

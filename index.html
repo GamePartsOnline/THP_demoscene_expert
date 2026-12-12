@@ -1,317 +1,223 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-bs-theme="dark" data-title-fr="Next Effect : la démoscène, effet après effet" data-title-en="Next Effect: the demoscene, effect after effect">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Demoscene Archive - L'Art de l'Optimisation</title>
-    <!-- Bootswatch Theme (Cyborg) - Sombre et technologique -->
-    <link href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/cyborg/bootstrap.min.css" rel="stylesheet">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <!-- AOS Animation Library -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <style>
-        :root { --primary-color: #2a9fd6; --neon-accent: #00ff00; }
-        
-        .hero-section {
-            position: relative;
-            height: 90vh;
-            overflow: hidden;
-            background: #000;
-        }
-        .hero-video {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            min-width: 100%;
-            min-height: 100%;
-            width: auto;
-            height: auto;
-            transform: translate(-50%, -50%);
-            opacity: 0.4;
-            filter: hue-rotate(90deg) contrast(1.5);
-        }
-        .hero-content {
-            position: relative;
-            z-index: 1;
-            height: 100%;
-        }
-
-        .demo-item {
-            position: relative;
-            overflow: hidden;
-            border-radius: 5px;
-            border: 1px solid #333;
-            transition: 0.3s;
-        }
-        .demo-item:hover { border-color: var(--neon-accent); box-shadow: 0 0 15px var(--neon-accent); }
-        
-        .demo-overlay {
-            position: absolute;
-            top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(0, 0, 0, 0.85);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            opacity: 0;
-            transition: 0.4s;
-            color: var(--neon-accent);
-            text-align: center;
-        }
-        .demo-item:hover .demo-overlay { opacity: 1; }
-
-        .floating-contact {
-            position: fixed;
-            bottom: 30px;
-            right: 30px;
-            z-index: 1000;
-            width: 60px;
-            height: 60px;
-            background: #5865F2; /* Discord Color */
-            color: white;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 30px;
-            box-shadow: 0 0 20px rgba(88, 101, 242, 0.5);
-            transition: 0.3s;
-            text-decoration: none;
-        }
-        .floating-contact:hover { transform: scale(1.1); color: white; box-shadow: 0 0 30px rgba(88, 101, 242, 0.8); }
-
-        .stat-card i { font-size: 2.5rem; color: var(--neon-accent); }
-        .team-img {
-            width: 120px;
-            height: 120px;
-            object-fit: cover;
-            border: 2px solid var(--neon-accent);
-            padding: 5px;
-            filter: grayscale(100%);
-            transition: 0.3s;
-        }
-        .team-img:hover { filter: grayscale(0%); transform: rotate(5deg); }
-        
-        .glitch-text {
-            text-shadow: 2px 0 red, -2px 0 blue;
-            letter-spacing: 2px;
-        }
-    </style>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/; style-src 'self' https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/ https://cdnjs.cloudflare.com; font-src https://cdnjs.cloudflare.com; img-src 'self' data: https://content.pouet.net https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Next Effect : la démoscène, effet après effet</title>
+    <meta name="description" content="La démoscène expliquée : communauté d'artistes numériques née dans les années 1980, démos calculées en temps réel, demoparties, patrimoine culturel immatériel en Finlande et en France.">
+    <link rel="canonical" href="https://gamepartsonline.github.io/THP_demoscene_expert/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Next Effect">
+    <meta property="og:title" content="Next Effect : la démoscène, effet après effet">
+    <meta property="og:description" content="Ce qu'est la démoscène, ses productions de référence, le journal des demoparties et un annuaire des sites.">
+    <meta property="og:url" content="https://gamepartsonline.github.io/THP_demoscene_expert/">
+    <meta property="og:image" content="https://gamepartsonline.github.io/THP_demoscene_expert/img/og-demoscene.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Effet plasma, titre Next Effect et accroche The demoscene, effect after effect">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Next Effect : la démoscène, effet après effet">
+    <meta name="twitter:description" content="Ce qu'est la démoscène, ses productions de référence, le journal des demoparties et un annuaire des sites.">
+    <meta name="twitter:image" content="https://gamepartsonline.github.io/THP_demoscene_expert/img/og-demoscene.png">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha384-PPIZEGYM1v8zp5Py7UjFb79S58UeqCL9pYVnVPURKEqvioPROaVAJKKLzvH2rDnI" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css?v=2026121213">
+    <script src="js/init.js?v=2026121213"></script>
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@graph": [
+      {"@type": "WebSite", "name": "Next Effect", "url": "https://gamepartsonline.github.io/THP_demoscene_expert/", "inLanguage": ["fr", "en"], "author": {"@type": "Person", "name": "Callisto Arts", "url": "https://www.callistoarts.com"}, "publisher": {"@type": "Person", "name": "Callisto Arts", "url": "https://www.callistoarts.com"},
+       "description": "Site d'exercice (The Hacking Project) qui explique la démoscène, avec un journal des demoparties, des actualités et un annuaire des sites."},
+      {"@type": "Article", "headline": "Qu'est-ce que la démoscène ?", "inLanguage": "fr", "about": {"@type": "Thing", "name": "Démoscène", "sameAs": "https://en.wikipedia.org/wiki/Demoscene"},
+       "url": "https://gamepartsonline.github.io/THP_demoscene_expert/#manifesto", "author": {"@type": "Person", "name": "Callisto Arts", "url": "https://www.callistoarts.com"}, "datePublished": "2026-12-12",
+       "citation": ["https://www.culture.gouv.fr/thematiques/patrimoine-culturel-immateriel/vivre-le-patrimoine-culturel-immateriel/reportages/la-demoscene-une-culture-libre-a-la-croisee-des-arts-et-de-la-technique", "https://80.lv/articles/demoscene-recognized-as-finland-s-cultural-heritage"]}
+    ]}
+    </script>
 </head>
 <body>
+<a class="skip-link" href="#main"><span lang="fr">Aller au contenu</span><span lang="en">Skip to content</span></a>
 
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-primary sticky-top">
-        <div class="container">
-            <a class="navbar-brand fw-bold glitch-text" href="#">[ DEMOSCENE_ARCHIVE ]</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarMain">
-                <ul class="navbar-nav ms-auto align-items-center">
-                    <li class="nav-item"><a class="nav-link" href="#prods">Productions</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#parties">Parties</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#manifesto">Manifeste</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#crew">The Crew</a></li>
-                    <li class="nav-item ms-lg-3">
-                        <a href="#cta" class="btn btn-outline-info rounded-0 px-4">JOIN THE SCENE</a>
-                    </li>
-                </ul>
+<nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+        <a class="navbar-brand brand" href="index.html">[ NEXT_EFFECT ]</a>
+        <div class="d-flex order-lg-last gap-1">
+            <button id="themeSwitch" class="btn btn-outline-secondary icon-btn" type="button" aria-label="Thème"><i class="fas fa-sun" aria-hidden="true"></i></button>
+            <button id="langSwitch" class="btn btn-outline-secondary icon-btn" type="button">EN</button>
+            <button class="navbar-toggler icon-btn" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Ouvrir le menu" data-label-fr="Ouvrir le menu" data-label-en="Open menu"><span class="navbar-toggler-icon"></span></button>
+        </div>
+        <div class="collapse navbar-collapse" id="navbarMain">
+            <ul class="navbar-nav ms-auto me-lg-3">
+                <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html"><span lang="fr">Accueil</span><span lang="en">Home</span></a></li>
+                <li class="nav-item"><a class="nav-link" href="journal.html"><span lang="fr">Journal des parties</span><span lang="en">Party log</span></a></li>
+                <li class="nav-item"><a class="nav-link" href="actualites.html"><span lang="fr">Actualités</span><span lang="en">News</span></a></li>
+                <li class="nav-item"><a class="nav-link" href="annuaire.html"><span lang="fr">Annuaire des sites</span><span lang="en">Site directory</span></a></li>
+                <li class="nav-item"><a class="nav-link" href="bibliotheque.html"><span lang="fr">Bibliothèque</span><span lang="en">Library</span></a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header class="hero-section">
+    <canvas class="hero-bg" data-fx="stars" data-fit="1" aria-hidden="true"></canvas>
+    <button id="fxPause" class="btn btn-outline-light icon-btn motion-btn" type="button" aria-pressed="false" aria-label="Mettre en pause les animations" data-label-fr="Mettre en pause les animations" data-label-en="Pause the animations"><i class="fas fa-pause" aria-hidden="true"></i></button>
+    <div class="hero-content container d-flex align-items-center justify-content-center text-center">
+        <div class="py-5">
+            <h1 class="display-2 fw-bold mb-3 glitch-text">NEXT EFFECT</h1>
+            <p class="lead fs-3 mb-2 font-monospace"><span lang="fr">La démoscène, effet après effet</span><span lang="en">The demoscene, effect after effect</span></p>
+            <p class="mb-5 font-monospace"><span lang="fr">Pas de profit. Du code, de la musique et des pixels.</span><span lang="en">Not for profit. Just code, music and pixels.</span></p>
+            <div class="d-flex flex-wrap gap-3 justify-content-center">
+                <a href="#manifesto" class="btn btn-accent btn-lg px-4 rounded-0"><span lang="fr">Découvrir la démoscène</span><span lang="en">Discover the demoscene</span></a>
+                <a href="journal.html" class="btn btn-outline-light btn-lg px-4 rounded-0"><span lang="fr">Journal des parties</span><span lang="en">Party log</span></a>
             </div>
         </div>
-    </nav>
+    </div>
+</header>
 
-    <!-- 2. Hero Section -->
-    <header class="hero-section">
-        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=1000" class="hero-video" alt="Retro Tech Background">
-        <div class="hero-content container d-flex align-items-center justify-content-center text-center text-white">
-            <div data-aos="zoom-in">
-                <h1 class="display-1 fw-bold mb-3 glitch-text">FREE ART FOR ALL</h1>
-                <p class="lead fs-2 mb-5 font-monospace text-info">No money. Just code, music and pixels.</p>
-                <a href="#prods" class="btn btn-primary btn-lg px-5 py-3 rounded-0 fw-bold shadow-lg">EXPLORE THE ARCHIVE</a>
+<main id="main">
+    <section id="manifesto" class="py-5 bg-section">
+        <div class="container py-4 text-center">
+            <h2 class="fw-bold mb-4 text-accent"><span lang="fr">NOTRE MANIFESTE</span><span lang="en">OUR MANIFESTO</span></h2>
+            <h3 class="h5 fw-bold mb-3"><span lang="fr">Qu'est-ce que la démoscène ?</span><span lang="en">What is the demoscene?</span></h3>
+            <p class="mx-auto mb-5 justify col-lg-8" lang="fr">La démoscène est une communauté internationale d'artistes numériques, née dans les années 1980. Ses membres, les démoscèneurs (ou sceners), créent des démos : des programmes qui produisent en temps réel des images, des animations et de la musique. Tout commence avec les « cracktros », ces courtes animations que les pirates glissaient au lancement des jeux sur Apple II et Commodore 64, puis sur Amiga et Atari ST, pour signer leur travail. Les sceners en ont fait un art à part entière, qui s'est peu à peu détaché du piratage.</p>
+            <p class="mx-auto mb-5 justify col-lg-8" lang="en">The demoscene is an international community of digital artists that emerged in the mid-1980s. Its members, the sceners, create demos: programs that generate images, animation and music in real time. It all began with "cracktros", short intros that crackers added to games on the Apple II and Commodore 64, later on the Amiga and Atari ST, to sign their work. Sceners turned them into an art form of its own, which gradually broke away from piracy.</p>
+            <div class="row g-4 justify-content-center text-start">
+                <div class="col-md-6 col-lg-3"><div class="card h-100 border-accent p-4">
+                    <i class="fas fa-microchip text-accent mb-3 fs-2" aria-hidden="true"></i>
+                    <h4 class="h5 fw-bold text-accent"><span lang="fr">TEMPS RÉEL</span><span lang="en">REAL TIME</span></h4>
+                    <p class="small mb-0" lang="fr">Une démo n'est pas une vidéo. C'est un programme qui calcule chaque image et chaque note pendant qu'il tourne, sur un vieil Amiga comme sur une carte graphique récente.</p>
+                    <p class="small mb-0" lang="en">A demo is not a video. It is a program that computes every frame and every note while it runs, on an old Amiga as well as on a modern graphics card.</p>
+                </div></div>
+                <div class="col-md-6 col-lg-3"><div class="card h-100 border-accent p-4">
+                    <i class="fas fa-compress-arrows-alt text-accent mb-3 fs-2" aria-hidden="true"></i>
+                    <h4 class="h5 fw-bold text-accent"><span lang="fr">CONTRAINTE</span><span lang="en">CONSTRAINT</span></h4>
+                    <p class="small mb-0" lang="fr">Le défi : tirer le maximum d'une machine limitée. Certaines catégories imposent une taille de fichier, 64 Ko, 4 Ko, voire 256 octets pour une animation entière, et parfois moins.</p>
+                    <p class="small mb-0" lang="en">The challenge: get the most out of limited hardware. Some categories cap the file size at 64 KB, 4 KB, or even 256 bytes for a whole animation, sometimes less.</p>
+                </div></div>
+                <div class="col-md-6 col-lg-3"><div class="card h-100 border-accent p-4">
+                    <i class="fas fa-users text-accent mb-3 fs-2" aria-hidden="true"></i>
+                    <h4 class="h5 fw-bold text-accent"><span lang="fr">DEMOPARTIES</span><span lang="en">DEMOPARTIES</span></h4>
+                    <p class="small mb-0" lang="fr">Les sceners se retrouvent lors de rencontres comme Revision en Allemagne ou Assembly en Finlande. Les productions y sont projetées en compétition (les compos) et le public vote.</p>
+                    <p class="small mb-0" lang="en">Sceners meet at events such as Revision in Germany or Assembly in Finland. Productions are shown on the big screen in competitions (compos) and the audience votes.</p>
+                </div></div>
+                <div class="col-md-6 col-lg-3"><div class="card h-100 border-accent p-4">
+                    <i class="fas fa-share-alt text-accent mb-3 fs-2" aria-hidden="true"></i>
+                    <h4 class="h5 fw-bold text-accent"><span lang="fr">PARTAGE</span><span lang="en">SHARING</span></h4>
+                    <p class="small mb-0" lang="fr">Les démos sont gratuites, répertoriées sur pouet.net et archivées sur scene.org. Codeurs, graphistes et musiciens s'y réunissent en groupes, sous pseudonyme, par passion et sans but lucratif.</p>
+                    <p class="small mb-0" lang="en">Demos are free, listed on pouet.net and archived on scene.org. Coders, graphic artists and musicians team up in groups, under handles, out of passion and not for profit.</p>
+                </div></div>
             </div>
         </div>
-    </header>
+    </section>
 
-    <!-- 5. Statistiques -->
-    <section class="py-5 bg-dark border-bottom border-secondary">
-        <div class="container py-4">
+    <section class="py-5" aria-labelledby="milestones-title">
+        <div class="container py-3">
+            <h2 id="milestones-title" class="fw-bold mb-4 text-accent text-center"><span lang="fr">REPÈRES</span><span lang="en">MILESTONES</span></h2>
             <div class="row g-4 text-center">
-                <div class="col-6 col-md-3" data-aos="fade-up">
-                    <div class="stat-card">
-                        <i class="fas fa-file-code mb-2"></i>
-                        <h2 class="fw-bold mb-0">15,420</h2>
-                        <p class="text-info small">Demos & Intros</p>
-                    </div>
-                </div>
-                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
-                    <div class="stat-card">
-                        <i class="fas fa-users-cog mb-2"></i>
-                        <h2 class="fw-bold mb-0">215</h2>
-                        <p class="text-info small">Active Groups</p>
-                    </div>
-                </div>
-                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
-                    <div class="stat-card">
-                        <i class="fas fa-trophy mb-2"></i>
-                        <h2 class="fw-bold mb-0">840</h2>
-                        <p class="text-info small">Awards Won</p>
-                    </div>
-                </div>
-                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
-                    <div class="stat-card">
-                        <i class="fas fa-history mb-2"></i>
-                        <h2 class="fw-bold mb-0">35+</h2>
-                        <p class="text-info small">Years of Art</p>
-                    </div>
-                </div>
+                <div class="col-6 col-md-3 milestone"><i class="fas fa-floppy-disk mb-2" aria-hidden="true"></i>
+                    <p class="h3 fw-bold mb-0">1982</p><p class="small text-body-secondary"><span lang="fr">Début des années 1980 : premières cracktros sur Apple II et Commodore 64</span><span lang="en">Early 1980s: first cracktros on the Apple II and Commodore 64</span></p></div>
+                <div class="col-6 col-md-3 milestone"><i class="fas fa-weight-hanging mb-2" aria-hidden="true"></i>
+                    <p class="h3 fw-bold mb-0">256 <span lang="fr">octets</span><span lang="en">bytes</span></p><p class="small text-body-secondary"><span lang="fr">L'une des plus petites catégories de compétition</span><span lang="en">One of the smallest competition categories</span></p></div>
+                <div class="col-6 col-md-3 milestone"><i class="fas fa-landmark mb-2" aria-hidden="true"></i>
+                    <p class="h3 fw-bold mb-0">2020</p><p class="small text-body-secondary"><span lang="fr">Patrimoine culturel immatériel en Finlande</span><span lang="en">Intangible cultural heritage in Finland</span></p></div>
+                <div class="col-6 col-md-3 milestone"><i class="fas fa-landmark-flag mb-2" aria-hidden="true"></i>
+                    <p class="h3 fw-bold mb-0">2025</p><p class="small text-body-secondary"><span lang="fr">Inventaire national du patrimoine immatériel en France</span><span lang="en">French national inventory of intangible heritage</span></p></div>
             </div>
         </div>
     </section>
 
-    <!-- 4. Productions Showcase -->
-    <section id="prods" class="py-5 bg-black">
-        <div class="container py-5">
-            <h2 class="text-center mb-5 fw-bold text-info" data-aos="fade-right">TOP PRODUCTIONS</h2>
+    <section id="prods" class="py-5 bg-section" aria-labelledby="prods-title">
+        <div class="container py-3">
+            <h2 id="prods-title" class="fw-bold mb-2 text-accent text-center"><span lang="fr">PRODUCTIONS DE RÉFÉRENCE</span><span lang="en">LANDMARK PRODUCTIONS</span></h2>
+            <p class="text-center text-body-secondary small mb-4"><span lang="fr">Toutes ont gagné leur compétition. Les animations ci-dessous sont des effets d'illustration calculés en direct par votre navigateur, pas des captures des démos.</span><span lang="en">Each one won its competition. The animations below are illustrative effects computed live by your browser, not footage of the demos.</span></p>
             <div class="row g-4">
-                <div class="col-md-6 col-lg-4" data-aos="flip-up">
-                    <div class="demo-item shadow">
-                        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1000" class="img-fluid w-100" alt="Demo Prod 1">
-                        <div class="demo-overlay">
-                            <div class="px-3">
-                                <h5 class="fw-bold">REVISION 2026</h5>
-                                <p class="small text-white">64kb Intro / PC</p>
-                                <button class="btn btn-info btn-sm rounded-0">WATCH NOW</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="100">
-                    <div class="demo-item shadow">
-                        <img src="https://images.unsplash.com/photo-1555664424-778a1e5e1b48?q=80&w=1000" class="img-fluid w-100" alt="Demo Prod 2">
-                        <div class="demo-overlay">
-                            <div class="px-3">
-                                <h5 class="fw-bold">ASSEMBLY '25</h5>
-                                <p class="small text-white">Full Demo / Amiga 500</p>
-                                <button class="btn btn-info btn-sm rounded-0">WATCH NOW</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="flip-up" data-aos-delay="200">
-                    <div class="demo-item shadow">
-                        <img src="https://images.unsplash.com/photo-1534972195531-d756b9bfa9f2?q=80&w=1000" class="img-fluid w-100" alt="Demo Prod 3">
-                        <div class="demo-overlay">
-                            <div class="px-3">
-                                <h5 class="fw-bold">DREAMHACK FX</h5>
-                                <p class="small text-white">Graphics / C64</p>
-                                <button class="btn btn-info btn-sm rounded-0">WATCH NOW</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+                <article class="col-sm-6 col-lg-3"><div class="demo-card h-100">
+                    <canvas class="demo-fx" data-fx="tunnel" width="160" height="120" role="img" aria-label="Effet de tunnel calculé en temps réel" data-label-fr="Effet de tunnel calculé en temps réel" data-label-en="Tunnel effect computed in real time"></canvas>
+                    <div class="p-3"><h3 class="h5 fw-bold mb-1">Second Reality</h3>
+                        <p class="small mb-2">Future Crew · PC (MS-DOS) · Assembly 1993</p>
+                        <a href="https://www.pouet.net/prod.php?which=63" rel="noopener" class="small"><span lang="fr">Fiche sur pouet.net</span><span lang="en">Entry on pouet.net</span></a></div>
+                </div></article>
+                <article class="col-sm-6 col-lg-3"><div class="demo-card h-100">
+                    <canvas class="demo-fx" data-fx="rasterbars" width="160" height="120" role="img" aria-label="Barres de couleurs et texte défilant" data-label-fr="Barres de couleurs et texte défilant" data-label-en="Raster bars and sine scroller"></canvas>
+                    <div class="p-3"><h3 class="h5 fw-bold mb-1">State of the Art</h3>
+                        <p class="small mb-2">Spaceballs · Amiga · The Party 1992</p>
+                        <a href="https://www.pouet.net/prod.php?which=99" rel="noopener" class="small"><span lang="fr">Fiche sur pouet.net</span><span lang="en">Entry on pouet.net</span></a></div>
+                </div></article>
+                <article class="col-sm-6 col-lg-3"><div class="demo-card h-100">
+                    <canvas class="demo-fx" data-fx="rotozoom" width="160" height="120" role="img" aria-label="Damier en rotation et zoom" data-label-fr="Damier en rotation et zoom" data-label-en="Rotating and zooming checkerboard"></canvas>
+                    <div class="p-3"><h3 class="h5 fw-bold mb-1">Edge of Disgrace</h3>
+                        <p class="small mb-2">Booze Design · Commodore 64 · X 2008</p>
+                        <a href="https://www.pouet.net/prod.php?which=51983" rel="noopener" class="small"><span lang="fr">Fiche sur pouet.net</span><span lang="en">Entry on pouet.net</span></a></div>
+                </div></article>
+                <article class="col-sm-6 col-lg-3"><div class="demo-card h-100">
+                    <canvas class="demo-fx" data-fx="plasma" width="160" height="120" role="img" aria-label="Effet plasma" data-label-fr="Effet plasma" data-label-en="Plasma effect"></canvas>
+                    <div class="p-3"><h3 class="h5 fw-bold mb-1">Elevated</h3>
+                        <p class="small mb-2">Rgba &amp; TBC · Windows, 4 Ko · Breakpoint 2009</p>
+                        <a href="https://www.pouet.net/prod.php?which=52938" rel="noopener" class="small"><span lang="fr">Fiche sur pouet.net</span><span lang="en">Entry on pouet.net</span></a></div>
+                </div></article>
             </div>
         </div>
     </section>
 
-    <!-- 3. Manifesto (Replacement of Pricing) -->
-    <section id="manifesto" class="py-5 bg-dark">
-        <div class="container py-5 text-center">
-            <h2 class="fw-bold mb-4 text-info" data-aos="fade-up">NOTRE MANIFESTE</h2>
-            <h3 class="h5 fw-bold text-white mb-3" data-aos="fade-up">Qu'est-ce que la démoscène ?</h3>
-            <p class="text-light mx-auto mb-5" style="max-width: 760px; text-align: justify; hyphens: auto;" data-aos="fade-up">La démoscène est une communauté internationale d'artistes numériques, née au milieu des années 1980. Ses membres, les sceners, créent des démos : des programmes qui produisent en temps réel des images, des animations et de la musique. Tout commence avec les « cracktros », ces courtes animations que les pirates glissaient au lancement des jeux sur Commodore 64 puis sur Amiga pour signer leur travail. Les sceners en ont fait un art à part entière, qui s'est peu à peu détaché du piratage.</p>
-            <div class="row g-4 justify-content-center">
-                <div class="col-md-6 col-lg-3" data-aos="zoom-in">
-                    <div class="card h-100 border-info bg-black p-4 shadow">
-                        <i class="fas fa-microchip text-info mb-3 fs-2"></i>
-                        <h4 class="fw-bold text-info">TEMPS RÉEL</h4>
-                        <p class="text-muted small">Une démo n'est pas une vidéo. C'est un programme qui calcule chaque image et chaque note pendant qu'il tourne, sur un vieil Amiga comme sur une carte graphique récente.</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
-                    <div class="card h-100 border-info bg-black p-4 shadow">
-                        <i class="fas fa-compress-arrows-alt text-info mb-3 fs-2"></i>
-                        <h4 class="fw-bold text-info">CONTRAINTE</h4>
-                        <p class="text-muted small">Le défi : tirer le maximum d'une machine limitée. Certaines catégories imposent une taille de fichier, 64 Ko, 4 Ko, voire 256 octets pour une animation entière.</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
-                    <div class="card h-100 border-info bg-black p-4 shadow">
-                        <i class="fas fa-users text-info mb-3 fs-2"></i>
-                        <h4 class="fw-bold text-info">DEMOPARTIES</h4>
-                        <p class="text-muted small">Les sceners se retrouvent lors de rencontres comme Revision en Allemagne ou Assembly en Finlande. Les productions y sont projetées en compétition (les compos) et le public vote.</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
-                    <div class="card h-100 border-info bg-black p-4 shadow">
-                        <i class="fas fa-share-alt text-info mb-3 fs-2"></i>
-                        <h4 class="fw-bold text-info">PARTAGE</h4>
-                        <p class="text-muted small">Les démos sont gratuites et archivées sur pouet.net ou scene.org. Codeurs, graphistes et musiciens s'y réunissent en groupes, sous pseudonyme, par passion et sans but lucratif.</p>
-                    </div>
-                </div>
-            </div>
-            <p class="text-info small font-monospace mt-5 mb-0" data-aos="fade-up">Patrimoine vivant : la Finlande a inscrit la démoscène à son inventaire national du patrimoine culturel immatériel en 2020, la France en 2025.</p>
-        </div>
-    </section>
-
-    <!-- 1. The Crew -->
-    <section id="crew" class="py-5 bg-black">
-        <div class="container py-5 text-center">
-            <h2 class="fw-bold mb-5 text-info" data-aos="fade-down">MEET THE CREW</h2>
+    <section id="crafts" class="py-5" aria-labelledby="crafts-title">
+        <div class="container py-3 text-center">
+            <h2 id="crafts-title" class="fw-bold mb-4 text-accent"><span lang="fr">LES DISCIPLINES</span><span lang="en">THE CRAFTS</span></h2>
             <div class="row g-5">
-                <div class="col-md-4" data-aos="fade-right">
-                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1000" class="team-img rounded-0 mb-3" alt="Coder">
-                    <h5 class="fw-bold mb-0 text-white">0xCAFE</h5>
-                    <p class="text-info small font-monospace">ASM & Shader God</p>
-                    <p class="text-muted small px-3">Optimizes every cycle. His shaders run on refrigerators.</p>
+                <div class="col-md-4">
+                    <canvas class="pixel-avatar mb-3" data-sprite="coder" width="12" height="12" role="img" aria-label="Pixel art : écran de terminal" data-label-fr="Pixel art : écran de terminal" data-label-en="Pixel art: terminal screen"></canvas>
+                    <h3 class="h5 fw-bold"><span lang="fr">Code</span><span lang="en">Code</span></h3>
+                    <p class="small text-body-secondary px-3"><span lang="fr">Assembleur, C ou shaders : le codeur gagne des cycles processeur là où personne n'en voit.</span><span lang="en">Assembly, C or shaders: the coder saves CPU cycles where nobody else sees any.</span></p>
                 </div>
-                <div class="col-md-4" data-aos="fade-up">
-                    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1000" class="team-img rounded-0 mb-3" alt="Musician">
-                    <h5 class="fw-bold mb-0 text-white">SID_MASTER</h5>
-                    <p class="text-info small font-monospace">Tracker Specialist</p>
-                    <p class="text-muted small px-3">Creating 8-channel symphonies in 4kb of memory.</p>
+                <div class="col-md-4">
+                    <canvas class="pixel-avatar mb-3" data-sprite="music" width="12" height="12" role="img" aria-label="Pixel art : double croche" data-label-fr="Pixel art : double croche" data-label-en="Pixel art: musical note"></canvas>
+                    <h3 class="h5 fw-bold"><span lang="fr">Musique</span><span lang="en">Music</span></h3>
+                    <p class="small text-body-secondary px-3"><span lang="fr">Composée avec des trackers, des logiciels où la musique s'écrit en colonnes de notes, parfois sur les 3 voix de la puce SID du Commodore 64.</span><span lang="en">Written in trackers, programs where music is entered as columns of notes, sometimes on the 3 voices of the Commodore 64 SID chip.</span></p>
                 </div>
-                <div class="col-md-4" data-aos="fade-left">
-                    <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=1000" class="team-img rounded-0 mb-3" alt="Artist">
-                    <h5 class="fw-bold mb-0 text-white">PIXEL_REBEL</h5>
-                    <p class="text-info small font-monospace">ANSI & Pixel Artist</p>
-                    <p class="text-muted small px-3">Masters the 16-color palette like no one else.</p>
+                <div class="col-md-4">
+                    <canvas class="pixel-avatar mb-3" data-sprite="artist" width="12" height="12" role="img" aria-label="Pixel art : palette de peintre" data-label-fr="Pixel art : palette de peintre" data-label-en="Pixel art: painter's palette"></canvas>
+                    <h3 class="h5 fw-bold"><span lang="fr">Graphisme</span><span lang="en">Graphics</span></h3>
+                    <p class="small text-body-secondary px-3"><span lang="fr">Pixel art, art ANSI et ASCII : tout l'art de dessiner avec très peu de couleurs.</span><span lang="en">Pixel art, ANSI and ASCII art: the craft of drawing with very few colours.</span></p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- CTA Final -->
-    <section id="cta" class="py-5 bg-info text-black text-center overflow-hidden">
-        <div class="container py-5" data-aos="zoom-in">
-            <h2 class="display-4 fw-bold mb-4">READY TO OPTIMIZE?</h2>
-            <p class="lead mb-5 fw-bold">Enter your mail to receive the monthly 'Source & Sound' digest.</p>
-            <div class="row justify-content-center">
-                <div class="col-md-6">
-                    <a href="mailto:admin@demoscene.org" class="btn btn-black bg-black text-info btn-lg px-5 py-3 rounded-0 fw-bold shadow-lg">SUBSCRIBE VIA EMAIL</a>
-                </div>
+    <section class="py-5 bg-section" aria-labelledby="more-title">
+        <div class="container py-3">
+            <h2 id="more-title" class="fw-bold mb-4 text-accent text-center"><span lang="fr">ALLER PLUS LOIN</span><span lang="en">DIG DEEPER</span></h2>
+            <div class="row g-4">
+                <div class="col-md-4"><a class="card h-100 p-4 text-decoration-none border-accent" href="journal.html">
+                    <i class="fas fa-calendar-days text-accent fs-2 mb-2" aria-hidden="true"></i>
+                    <span class="h5 fw-bold"><span lang="fr">Journal des parties</span><span lang="en">Party log</span></span>
+                    <span class="small text-body-secondary"><span lang="fr">Les 15 prochains jours et le calendrier recensé par demoparty.net, mis à jour chaque jour.</span><span lang="en">The next 15 days and the calendar listed on demoparty.net, updated daily.</span></span></a></div>
+                <div class="col-md-4"><a class="card h-100 p-4 text-decoration-none border-accent" href="actualites.html">
+                    <i class="fas fa-newspaper text-accent fs-2 mb-2" aria-hidden="true"></i>
+                    <span class="h5 fw-bold"><span lang="fr">Actualités</span><span lang="en">News</span></span>
+                    <span class="small text-body-secondary"><span lang="fr">Annonces de la scène et dernières productions sorties.</span><span lang="en">Scene announcements and the latest releases.</span></span></a></div>
+                <div class="col-md-4"><a class="card h-100 p-4 text-decoration-none border-accent" href="annuaire.html">
+                    <i class="fas fa-book text-accent fs-2 mb-2" aria-hidden="true"></i>
+                    <span class="h5 fw-bold"><span lang="fr">Annuaire des sites</span><span lang="en">Site directory</span></span>
+                    <span class="small text-body-secondary"><span lang="fr">Archives, outils, musique, radios, parties, articles et sources.</span><span lang="en">Archives, tools, music, radio, parties, articles and sources.</span></span></a></div>
             </div>
         </div>
     </section>
+</main>
 
-    <!-- 6. Bouton Flottant Discord -->
-    <a href="https://discord.com" class="floating-contact shadow-lg" target="_blank">
-        <i class="fab fa-discord"></i>
-    </a>
+<footer class="py-5 text-center border-top">
+    <div class="container small">
+        <p class="font-monospace text-neon mb-2">© 2026 <a class="text-neon" href="https://www.callistoarts.com" rel="noopener">Callisto Arts</a> // NEXT_EFFECT</p>
+        <p class="text-body-secondary mb-2"><span lang="fr">Site d'exercice réalisé dans le cadre de The Hacking Project, sans lien avec scene.org, pouet.net, demoparty.net ni les organisateurs des parties citées.</span><span lang="en">Training project made at The Hacking Project, not affiliated with scene.org, pouet.net, demoparty.net or the organisers of the parties mentioned.</span></p>
+        <p class="text-body-secondary mb-2"><span lang="fr">Site non commercial, fait pour le partage : rien à vendre, aucune publicité, aucune donnée collectée.</span><span lang="en">A non-commercial site, made for sharing: nothing for sale, no ads, no data collected.</span></p>
+        <p class="text-body-secondary mb-2"><span lang="fr">Hébergement : GitHub Pages (GitHub, Inc.)</span><span lang="en">Hosted by GitHub Pages (GitHub, Inc.)</span></p>
+        <p class="mb-0"><a href="annuaire.html?cat=sources">Sources</a> · <a href="https://github.com/GamePartsOnline/THP_demoscene_expert" rel="noopener">GitHub</a></p>
+    </div>
+</footer>
 
-    <!-- Footer -->
-    <footer class="py-5 bg-black text-white text-center border-top border-secondary">
-        <div class="container">
-            <p class="mb-0 text-info small font-monospace">© 2026 DEMOSCENE_ARCHIVE // MADE_BY_THP_MOUSSAILLON</p>
-            <p class="small text-muted mt-2">No hardware was harmed during the making of this site.</p>
-        </div>
-    </footer>
-
-    <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        AOS.init({ duration: 1000, once: true, easing: 'ease-in-out' });
-    </script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+<script src="js/site.js?v=2026121213" defer></script>
+<script src="js/fx.js?v=2026121213" defer></script>
 </body>
 </html>

@@ -1,0 +1,522 @@
+{
+ "checked": "2026-12-12",
+ "categories": [
+  {
+   "id": "archives",
+   "fr": "Archives et bases de données",
+   "en": "Archives and databases",
+   "links": [
+    {
+     "name": "Pouët",
+     "url": "https://www.pouet.net",
+     "fr": "Base des productions, votes et commentaires de la communauté.",
+     "en": "Database of productions, with community votes and comments."
+    },
+    {
+     "name": "Demozoo",
+     "url": "https://demozoo.org",
+     "fr": "Démos, groupes, sceners et parties, avec leurs palmarès.",
+     "en": "Demos, groups, sceners and parties, with full results."
+    },
+    {
+     "name": "scene.org",
+     "url": "https://www.scene.org",
+     "fr": "L'archive historique des fichiers de la scène.",
+     "en": "The historical file archive of the scene."
+    },
+    {
+     "name": "scene.org files",
+     "url": "https://files.scene.org",
+     "fr": "Téléchargement des productions, classées par partie.",
+     "en": "Production downloads, sorted by party."
+    },
+    {
+     "name": "CSDb",
+     "url": "https://csdb.dk",
+     "fr": "La base de référence de la scène Commodore 64.",
+     "en": "The reference database of the Commodore 64 scene."
+    },
+    {
+     "name": "A.D.A.",
+     "url": "https://ada.untergrund.net",
+     "fr": "Archive de la démoscène Amiga.",
+     "en": "Amiga Demoscene Archive."
+    },
+    {
+     "name": "Janeway",
+     "url": "https://janeway.exotica.org.uk",
+     "fr": "Base de données de la scène Amiga.",
+     "en": "Amiga scene database."
+    },
+    {
+     "name": "Fujiology",
+     "url": "https://fujiology.org",
+     "fr": "Archive de fichiers de la scène Atari (listing brut, pour public averti).",
+     "en": "Atari scene file archive (raw listing, for experienced users)."
+    },
+    {
+     "name": "Dead Hackers Society (DHS)",
+     "url": "https://dhs.nu",
+     "fr": "Actualités et archives de la scène Atari.",
+     "en": "Atari scene news and archives."
+    },
+    {
+     "name": "CPCrulez",
+     "url": "https://cpcrulez.fr",
+     "fr": "Archive francophone de l'Amstrad CPC.",
+     "en": "French-language Amstrad CPC archive."
+    },
+    {
+     "name": "Slengpung",
+     "url": "https://slengpung.com",
+     "fr": "Des milliers de photos de demoparties.",
+     "en": "Thousands of demoparty photos."
+    },
+    {
+     "name": "Hugi",
+     "url": "https://hugi.scene.org",
+     "fr": "Diskmag historique : le magazine sur disquette de la scène.",
+     "en": "A landmark diskmag, the scene's magazine on disk."
+    },
+    {
+     "name": "Got Papers?",
+     "url": "https://gotpapers.scene.org",
+     "fr": "Archive des magazines papier de la scène.",
+     "en": "Archive of the scene's paper magazines."
+    },
+    {
+     "name": "Livecode Demozoo",
+     "url": "https://livecode.demozoo.org",
+     "fr": "Archive des compétitions de code en direct.",
+     "en": "Archive of live coding competitions."
+    }
+   ]
+  },
+  {
+   "id": "learn",
+   "fr": "Apprendre et créer",
+   "en": "Learn and create",
+   "links": [
+    {
+     "name": "SizeCoding",
+     "url": "http://www.sizecoding.org",
+     "fr": "Le wiki des intros de 256 octets et moins.",
+     "en": "The wiki of 256-byte (and smaller) intros."
+    },
+    {
+     "name": "64k Scene",
+     "url": "https://64k-scene.github.io",
+     "fr": "Galerie et ressources sur les intros de 64 Ko, par Ctrl-Alt-Test.",
+     "en": "Gallery and resources on 64k intros, by Ctrl-Alt-Test."
+    },
+    {
+     "name": "Shadertoy",
+     "url": "https://www.shadertoy.com",
+     "fr": "Créer et partager des shaders dans le navigateur.",
+     "en": "Write and share shaders in the browser."
+    },
+    {
+     "name": "Inigo Quilez",
+     "url": "https://iquilezles.org",
+     "fr": "Articles de référence sur les shaders, les fractales et le rendu.",
+     "en": "Reference articles on shaders, fractals and rendering."
+    },
+    {
+     "name": "TIC-80",
+     "url": "https://tic80.com",
+     "fr": "Ordinateur imaginaire très utilisé pour les petites productions.",
+     "en": "Fantasy computer widely used for tiny productions."
+    },
+    {
+     "name": "Bonzomatic",
+     "url": "https://github.com/Gargaj/Bonzomatic",
+     "fr": "L'outil des Shader Showdown, le code de shaders en direct.",
+     "en": "The tool behind Shader Showdown live shader coding."
+    },
+    {
+     "name": "Posh Brolly",
+     "url": "https://www.poshbrolly.net",
+     "fr": "Éditeur de shaders en ligne pensé pour les démos.",
+     "en": "Online shader editor built for demos."
+    },
+    {
+     "name": "Awesome Demoscene",
+     "url": "https://github.com/psykon/awesome-demoscene",
+     "fr": "Grande liste communautaire d'outils, de code et de ressources.",
+     "en": "Large community list of tools, code and resources."
+    }
+   ]
+  },
+  {
+   "id": "music",
+   "fr": "Musique et radios",
+   "en": "Music and radio",
+   "links": [
+    {
+     "name": "The Mod Archive",
+     "url": "https://modarchive.org",
+     "fr": "Des milliers de modules, la musique des trackers.",
+     "en": "Thousands of modules, the music of trackers."
+    },
+    {
+     "name": "AMP",
+     "url": "https://amp.dascene.net",
+     "fr": "Archive de la musique Amiga et de ses compositeurs.",
+     "en": "Amiga music and composer archive."
+    },
+    {
+     "name": "HVSC",
+     "url": "https://www.hvsc.c64.org",
+     "fr": "La collection de référence de la musique Commodore 64.",
+     "en": "The reference collection of Commodore 64 music."
+    },
+    {
+     "name": "DeepSID",
+     "url": "https://deepsid.chordian.net",
+     "fr": "Écouter la musique C64 directement en ligne.",
+     "en": "Listen to C64 music right in the browser."
+    },
+    {
+     "name": "SNDH",
+     "url": "https://sndh.atari.org",
+     "fr": "Collection de la musique Atari ST.",
+     "en": "Atari ST music collection."
+    },
+    {
+     "name": "SceneSat",
+     "url": "https://scenesat.com",
+     "fr": "Radio de la démoscène, émissions en direct des parties.",
+     "en": "Demoscene radio, live shows from parties."
+    },
+    {
+     "name": "Nectarine",
+     "url": "https://scenestream.net",
+     "fr": "Radio de la démoscène alimentée par ses auditeurs.",
+     "en": "Listener-driven demoscene radio."
+    },
+    {
+     "name": "Kohina",
+     "url": "https://www.kohina.com",
+     "fr": "Musique de jeux et de démos des machines 8 et 16 bits.",
+     "en": "Game and demo music from 8 and 16-bit machines."
+    },
+    {
+     "name": "SLAY Radio",
+     "url": "https://www.slayradio.org",
+     "fr": "Remixes de musique C64, en continu depuis 1999.",
+     "en": "C64 remixes, streaming non-stop since 1999."
+    },
+    {
+     "name": "CVGM",
+     "url": "https://www.cvgm.net",
+     "fr": "Radio de musique de jeux vidéo et de démos.",
+     "en": "Video game and demo music radio."
+    }
+   ]
+  },
+  {
+   "id": "parties",
+   "fr": "Demoparties",
+   "en": "Demoparties",
+   "links": [
+    {
+     "name": "demoparty.net",
+     "url": "https://www.demoparty.net",
+     "fr": "Le calendrier mondial des parties (source de notre journal).",
+     "en": "The worldwide party calendar (source of our log)."
+    },
+    {
+     "name": "Revision",
+     "url": "https://revision-party.net",
+     "fr": "Sarrebruck, Allemagne, à Pâques : la plus grande demoparty consacrée uniquement à la démoscène.",
+     "en": "Saarbrücken, Germany, at Easter: the largest pure demoparty."
+    },
+    {
+     "name": "Assembly",
+     "url": "https://assembly.org",
+     "fr": "Helsinki, Finlande.",
+     "en": "Helsinki, Finland."
+    },
+    {
+     "name": "Evoke",
+     "url": "https://www.evoke.eu",
+     "fr": "Cologne, Allemagne.",
+     "en": "Cologne, Germany."
+    },
+    {
+     "name": "Outline",
+     "url": "https://outlinedemoparty.nl",
+     "fr": "La Haye, Pays-Bas.",
+     "en": "The Hague, the Netherlands."
+    },
+    {
+     "name": "Deadline",
+     "url": "https://deadline.untergrund.net",
+     "fr": "Berlin, Allemagne.",
+     "en": "Berlin, Germany."
+    },
+    {
+     "name": "Xenium",
+     "url": "https://xenium.rocks",
+     "fr": "Łódź, Pologne.",
+     "en": "Łódź, Poland."
+    },
+    {
+     "name": "Silly Venture",
+     "url": "https://www.sillyventure.eu",
+     "fr": "Pologne, la grande partie de la scène Atari.",
+     "en": "Poland, the big party of the Atari scene."
+    },
+    {
+     "name": "Inércia",
+     "url": "https://inercia.pt",
+     "fr": "Portugal.",
+     "en": "Portugal."
+    },
+    {
+     "name": "NOVA",
+     "url": "https://www.novaparty.org",
+     "fr": "Royaume-Uni.",
+     "en": "United Kingdom."
+    },
+    {
+     "name": "Demosplash",
+     "url": "https://www.demosplash.org",
+     "fr": "Pittsburgh, États-Unis.",
+     "en": "Pittsburgh, USA."
+    },
+    {
+     "name": "Flashparty",
+     "url": "https://www.flashparty.rebelion.digital",
+     "fr": "Argentine.",
+     "en": "Argentina."
+    },
+    {
+     "name": "Forever",
+     "url": "https://forever.zeroteam.sk",
+     "fr": "Slovaquie, scène 8 bits.",
+     "en": "Slovakia, 8-bit scene."
+    },
+    {
+     "name": "Lovebyte",
+     "url": "https://lovebyte.party",
+     "fr": "En ligne, consacrée aux toutes petites intros.",
+     "en": "Online, dedicated to tiny intros."
+    }
+   ]
+  },
+  {
+   "id": "france",
+   "fr": "Scène française",
+   "en": "French scene",
+   "links": [
+    {
+     "name": "Shadow Party",
+     "url": "https://shadow-party.org",
+     "fr": "Demoparty française.",
+     "en": "French demoparty."
+    },
+    {
+     "name": "Cookie Collective",
+     "url": "https://cookie.paris",
+     "fr": "Collectif et demoparty à Paris.",
+     "en": "Collective and demoparty in Paris."
+    },
+    {
+     "name": "Ctrl-Alt-Test",
+     "url": "https://www.ctrl-alt-test.fr",
+     "fr": "Groupe français, spécialiste des intros de 64 Ko depuis 2009.",
+     "en": "French group, 64k intro specialists since 2009."
+    },
+    {
+     "name": "Flopine",
+     "url": "https://flopine.github.io",
+     "fr": "Démoscèneuse française, spécialiste du live coding de shaders (Cookie Collective).",
+     "en": "French scener, live shader coding specialist (Cookie Collective)."
+    },
+    {
+     "name": "Leonard / Oxygene",
+     "url": "http://leonard.oxg.free.fr",
+     "fr": "Codeur français de la scène Atari.",
+     "en": "French coder from the Atari scene."
+    },
+    {
+     "name": "Targhan",
+     "url": "https://www.julien-nevo.com",
+     "fr": "Musicien français de la scène Amstrad CPC.",
+     "en": "French musician from the Amstrad CPC scene."
+    },
+    {
+     "name": "3DVF, dossier démoscène",
+     "url": "https://3dvf.com/thematique/demoscene/",
+     "fr": "Articles en français sur la scène et ses artistes.",
+     "en": "French articles on the scene and its artists."
+    }
+   ]
+  },
+  {
+   "id": "groups",
+   "fr": "Sites de groupes",
+   "en": "Group websites",
+   "links": [
+    {
+     "name": "Conspiracy",
+     "url": "https://conspiracy.hu",
+     "fr": "Hongrie, PC.",
+     "en": "Hungary, PC."
+    },
+    {
+     "name": "Razor 1911",
+     "url": "https://www.razor1911.com",
+     "fr": "Norvège, l'un des plus anciens groupes encore actifs.",
+     "en": "Norway, one of the oldest groups still active."
+    },
+    {
+     "name": "Fairlight",
+     "url": "https://www.fairlight.nu",
+     "fr": "Suède (renvoie vers sa fiche CSDb).",
+     "en": "Sweden (redirects to its CSDb entry)."
+    },
+    {
+     "name": "Scoopex",
+     "url": "https://scoopex1988.org",
+     "fr": "Amiga.",
+     "en": "Amiga."
+    },
+    {
+     "name": "Haujobb",
+     "url": "http://www.haujobb.org",
+     "fr": "Allemagne.",
+     "en": "Germany."
+    },
+    {
+     "name": "CNCD",
+     "url": "https://cncd.fi",
+     "fr": "Finlande.",
+     "en": "Finland."
+    },
+    {
+     "name": "Loonies",
+     "url": "https://loonies.dk",
+     "fr": "Danemark, intros de petite taille.",
+     "en": "Denmark, small intros."
+    },
+    {
+     "name": "Logicoma",
+     "url": "https://logicoma.io",
+     "fr": "Intros de 64 Ko.",
+     "en": "64k intros."
+    },
+    {
+     "name": "Mercury",
+     "url": "https://mercury.sexy",
+     "fr": "Allemagne, PC.",
+     "en": "Germany, PC."
+    },
+    {
+     "name": "Triad",
+     "url": "https://www.triad.se",
+     "fr": "Suède, Commodore 64.",
+     "en": "Sweden, Commodore 64."
+    },
+    {
+     "name": "Oxyron",
+     "url": "https://demogroup.oxyron.de",
+     "fr": "Allemagne, Commodore 64.",
+     "en": "Germany, Commodore 64."
+    },
+    {
+     "name": "Plastic",
+     "url": "http://plastic-demo.org",
+     "fr": "Pologne.",
+     "en": "Poland."
+    }
+   ]
+  },
+  {
+   "id": "sources",
+   "fr": "Articles et sources",
+   "en": "Articles and sources",
+   "links": [
+    {
+     "name": "Ministère de la Culture : fiche d'inventaire",
+     "url": "https://www.culture.gouv.fr/Media/Thematiques/Patrimoine-culturel-immateriel/Files/Fiches-inventaire-du-PCI/la-demoscene-en-france-un-mouvement-de-creation-numerique-populaire-spontane",
+     "fr": "La démoscène en France, inscrite à l'inventaire du patrimoine immatériel (2025). En français.",
+     "en": "The demoscene in France, listed as intangible heritage (2025). In French."
+    },
+    {
+     "name": "Ministère de la Culture : reportage",
+     "url": "https://www.culture.gouv.fr/thematiques/patrimoine-culturel-immateriel/vivre-le-patrimoine-culturel-immateriel/reportages/la-demoscene-une-culture-libre-a-la-croisee-des-arts-et-de-la-technique",
+     "fr": "« La démoscène, une culture libre à la croisée des arts et de la technique ». En français.",
+     "en": "\"The demoscene, a free culture where art meets technology\". In French."
+    },
+    {
+     "name": "Next : la France reconnaît la démoscène",
+     "url": "https://next.ink/180367/la-france-reconnait-desormais-la-demoscene-comme-patrimoine-culturel/",
+     "fr": "Article sur l'inscription française au patrimoine. En français.",
+     "en": "Article on the French heritage listing. In French."
+    },
+    {
+     "name": "Clubic : l'histoire de la démoscène",
+     "url": "https://www.clubic.com/article-13695-1-lhistoire-de-la-demoscene.html",
+     "fr": "Dossier historique en plusieurs pages. En français.",
+     "en": "Multi-page history feature. In French."
+    },
+    {
+     "name": "80.lv : patrimoine finlandais",
+     "url": "https://80.lv/articles/demoscene-recognized-as-finland-s-cultural-heritage",
+     "fr": "La Finlande inscrit la démoscène à son patrimoine (2020). En anglais.",
+     "en": "Finland lists the demoscene as cultural heritage (2020)."
+    },
+    {
+     "name": "Art of Coding",
+     "url": "https://demoscene-the-art-of-coding.net",
+     "fr": "L'initiative qui porte la reconnaissance patrimoniale dans plusieurs pays. En anglais.",
+     "en": "The initiative behind heritage recognition in several countries."
+    },
+    {
+     "name": "Wikipedia : Demoscene",
+     "url": "https://en.wikipedia.org/wiki/Demoscene",
+     "fr": "Article encyclopédique de référence. En anglais.",
+     "en": "Reference encyclopedia article."
+    },
+    {
+     "name": "Moleman 2 (documentaire, 2012)",
+     "url": "https://old.rhizome.org/editorial/2012/apr/10/new-full-length-documentary-demoscene",
+     "fr": "Présentation du documentaire « Demoscene: The Art of the Algorithms » par Rhizome. En anglais.",
+     "en": "Rhizome's presentation of the documentary \"Demoscene: The Art of the Algorithms\"."
+    },
+    {
+     "name": "Vice : The Art of the Algorithms",
+     "url": "https://www.vice.com/en/article/idemoscene-the-art-of-the-algorithmsi-looks-at-the-history-of-a-digital-subculture",
+     "fr": "Article sur ce même documentaire. En anglais.",
+     "en": "Article on the same documentary."
+    },
+    {
+     "name": "Freax, le livre d'histoire de la scène",
+     "url": "https://hugi.scene.org/online/hugi24/demoscene%20advertisements%20tomcat%20freax%20-%20the%20demoscene%20history%20book.htm",
+     "fr": "Annonce du livre de Tamás Polgár (Tomcat) dans Hugi. En anglais.",
+     "en": "Announcement of Tamás Polgár's (Tomcat) book in Hugi."
+    },
+    {
+     "name": "Demographics: Behind the Scene",
+     "url": "https://archive.org/details/Demographics_BehindtheScene",
+     "fr": "Documentaire consultable sur Internet Archive. En anglais.",
+     "en": "Documentary available on the Internet Archive."
+    },
+    {
+     "name": "news.scene.org",
+     "url": "https://news.scene.org",
+     "fr": "Le service d'actualités de la scène (source de nos actualités).",
+     "en": "The scene's news service (source of our news page)."
+    },
+    {
+     "name": "Wikipédia : Scène démo",
+     "url": "https://fr.wikipedia.org/wiki/Sc%C3%A8ne_d%C3%A9mo",
+     "fr": "L'article de l'encyclopédie en français.",
+     "en": "The French-language encyclopedia article."
+    }
+   ]
+  }
+ ]
+}

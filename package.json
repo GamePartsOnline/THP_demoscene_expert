@@ -1,0 +1,12 @@
+{
+  "name": "next-effect",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Next Effect : la démoscène, effet après effet (site statique THP, GitHub Pages)",
+  "scripts": {
+    "dev": "python -m http.server 4321",
+    "build": "python tools/build_pages.py",
+    "veille": "python tools/veille_parties.py && python tools/veille_news.py",
+    "og": "python tools/make_og_image.py"
+  }
+}

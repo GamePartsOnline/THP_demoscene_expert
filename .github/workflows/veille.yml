@@ -1,0 +1,41 @@
+# Veille quotidienne : met à jour le journal des parties et les actualités,
+# puis enregistre data/*.json. GitHub Pages republie ensuite le site.
+name: Veille quotidienne
+
+on:
+  schedule:
+    - cron: "23 5 * * *"   # tous les jours à 05:23 UTC
+  workflow_dispatch:       # bouton « Run workflow » pour lancer à la main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Journal des parties (demoparty.net)
+        run: python tools/veille_parties.py
+        continue-on-error: true   # une panne de demoparty.net n'empêche pas les actualités
+      - name: Actualités (news.scene.org, pouet.net)
+        run: python tools/veille_news.py
+      - name: Enregistrer si quelque chose a changé
+        run: |
+          git config user.name "veille-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/parties.json data/news.json img/flags
+          if git diff --cached --quiet; then
+            echo "Aucun changement."
+          else
+            git commit -m "Veille du $(date -u +%Y-%m-%d)"
+            git push
+          fi

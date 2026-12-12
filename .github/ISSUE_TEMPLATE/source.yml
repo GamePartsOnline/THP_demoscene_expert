@@ -1,0 +1,39 @@
+name: Proposer une source / Suggest a source
+description: Un article, une thèse, un reportage, un podcast ou le site d'un groupe à ajouter à Next Effect.
+title: "[Source] "
+labels: ["source"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci ! Chaque proposition est ouverte et vérifiée avant d'être ajoutée.
+        Thank you! Every suggestion is opened and checked before being added.
+  - type: input
+    id: url
+    attributes:
+      label: Adresse (URL) / Link
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - Article de presse / Press article
+        - Radio, podcast ou vidéo / Radio, podcast or video
+        - Thèse, mémoire ou article de recherche / Thesis or research paper
+        - Livre / Book
+        - Rapport officiel / Official report
+        - Site d'un groupe ou d'un scener / Group or scener website
+        - Autre / Other
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Titre, auteur, média, date / Title, author, outlet, date
+  - type: textarea
+    id: why
+    attributes:
+      label: Pourquoi c'est intéressant (une phrase) / Why it is interesting (one sentence)

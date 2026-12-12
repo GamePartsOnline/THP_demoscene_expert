@@ -1,0 +1,36 @@
+<header class="hero-section small">
+    <div class="hero-content container d-flex align-items-center justify-content-center text-center">
+        <div class="py-5">
+            <h1 class="display-5 fw-bold glitch-text"><span lang="fr">ACTUALITÉS</span><span lang="en">NEWS</span></h1>
+            <p class="lead font-monospace mb-0"><span lang="fr">Annonces de la scène et dernières productions</span><span lang="en">Scene announcements and latest releases</span></p>
+        </div>
+    </div>
+</header>
+
+<main id="main" class="container py-5">
+    <p class="justify col-lg-9"><span lang="fr">Ces actualités sont relevées chaque jour sur deux sources communautaires : <a href="https://news.scene.org" rel="noopener">news.scene.org</a> pour les annonces (parties, concours, outils) et <a href="https://www.pouet.net" rel="noopener">pouet.net</a> pour les productions qui viennent de sortir. Les textes restent dans leur langue d'origine, le plus souvent l'anglais. Chaque titre renvoie à l'article complet.</span><span lang="en">This news is collected every day from two community sources: <a href="https://news.scene.org" rel="noopener">news.scene.org</a> for announcements (parties, contests, tools) and <a href="https://www.pouet.net" rel="noopener">pouet.net</a> for freshly released productions. Texts stay in their original language, mostly English. Each title links to the full article.</span></p>
+    <p class="small text-body-secondary"><span lang="fr">Dernière vérification :</span><span lang="en">Last checked:</span> <span id="checked">...</span></p>
+
+    <section class="mt-5" aria-labelledby="news-title">
+        <h2 id="news-title" class="h4 font-monospace text-neon mb-1"><span lang="fr">À la une</span><span lang="en">Top stories</span></h2>
+        <p class="small text-body-secondary mb-4"><span lang="fr">Annonces de parties, concours et outils, par news.scene.org.</span><span lang="en">Party, contest and tool announcements, from news.scene.org.</span> <span id="countNews" aria-live="polite"></span></p>
+        <ol id="news" class="list-unstyled row g-4"><li class="col-12 text-body-secondary"><span lang="fr">Chargement des actualités...</span><span lang="en">Loading news...</span></li></ol>
+        <nav class="pager mt-4" id="pagerNews" aria-label="Pages des annonces" data-label-fr="Pages des annonces" data-label-en="Announcement pages"></nav>
+    </section>
+
+    <section class="mt-5 pt-3" aria-labelledby="videos-title">
+        <h2 id="videos-title" class="h4 font-monospace text-neon mb-1"><span lang="fr">Vidéos des parties</span><span lang="en">Party videos</span></h2>
+        <p class="small text-body-secondary mb-4"><span lang="fr">Compétitions, séminaires et reportages publiés par les chaînes officielles de Revision, Assembly et Evoke.</span><span lang="en">Competitions, seminars and reports from the official Revision, Assembly and Evoke channels.</span> <span id="countVideos" aria-live="polite"></span></p>
+        <ol id="videos" class="list-unstyled row g-4"></ol>
+        <nav class="pager mt-4" id="pagerVideos" aria-label="Pages des vidéos" data-label-fr="Pages des vidéos" data-label-en="Video pages"></nav>
+        <p class="small text-body-secondary mt-3 mb-0"><span lang="fr">Les miniatures sont chargées depuis YouTube. La vidéo elle-même ne se lance qu'après votre clic, en mode « sans cookies » (youtube-nocookie.com) ; YouTube reçoit alors les données habituelles de lecture.</span><span lang="en">Thumbnails are loaded from YouTube. The video itself only starts after your click, in "no-cookie" mode (youtube-nocookie.com); YouTube then receives the usual playback data.</span></p>
+    </section>
+
+    <section class="mt-5 pt-3" aria-labelledby="prods-title">
+        <h2 id="prods-title" class="h4 font-monospace text-neon mb-1"><span lang="fr">Dernières sorties</span><span lang="en">Latest releases</span></h2>
+        <p class="small text-body-secondary mb-4"><span lang="fr">Démos, intros et cracktros publiées ces derniers jours, par pouet.net.</span><span lang="en">Demos, intros and cracktros released in recent days, from pouet.net.</span> <span id="countProds" aria-live="polite"></span></p>
+        <div id="prods"></div>
+        <nav class="pager mt-4" id="pagerProds" aria-label="Pages des sorties" data-label-fr="Pages des sorties" data-label-en="Release pages"></nav>
+        <p class="small text-body-secondary mt-4 mb-0"><span lang="fr">Les images restent la propriété de leurs auteurs. Elles sont affichées depuis pouet.net, sans copie, pour illustrer chaque sortie et renvoyer vers sa fiche ; pouet.net reçoit alors l'adresse IP du visiteur, comme pour tout site tiers. Un auteur souhaite retirer une image ? Écrivez-nous via les <a href="https://github.com/GamePartsOnline/THP_demoscene_expert/issues" rel="noopener">issues GitHub</a>.</span><span lang="en">Images remain the property of their authors. They are shown from pouet.net, without copying, to illustrate each release and link to its page; pouet.net then receives the visitor's IP address, as with any third-party site. An author wants an image removed? Contact us through <a href="https://github.com/GamePartsOnline/THP_demoscene_expert/issues" rel="noopener">GitHub issues</a>.</span></p>
+    </section>
+</main>
