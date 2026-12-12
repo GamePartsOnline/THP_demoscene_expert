@@ -83,8 +83,8 @@ HEAD = """<!DOCTYPE html>
     <link rel="alternate" type="application/atom+xml" title="Next Effect" href="feed.xml">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha384-PPIZEGYM1v8zp5Py7UjFb79S58UeqCL9pYVnVPURKEqvioPROaVAJKKLzvH2rDnI" crossorigin="anonymous">
-    <link rel="stylesheet" href="css/style.css?v=2026121215">
-    <script src="js/init.js?v=2026121215"></script>
+    <link rel="stylesheet" href="css/style.css?v=2026121217">
+    <script src="js/init.js?v=2026121217"></script>
     <script type="application/ld+json">
     {jsonld}
     </script>
@@ -167,9 +167,9 @@ def main():
             body = body.replace("{{LINKS}}", links).replace("{{CHECKED_FR}}", fr_date).replace("{{CHECKED_EN}}", en_date)
         scripts = foot
         for extra in p.get("extra_scripts", []):
-            scripts += f'<script src="{extra}?v=2026121216" defer></script>\n'
+            scripts += f'<script src="{extra}?v=2026121217" defer></script>\n'
         if p["script"]:
-            scripts += f'<script src="{p["script"]}?v=2026121216" defer></script>\n'
+            scripts += f'<script src="{p["script"]}?v=2026121217" defer></script>\n'
         html = (HEAD.format(url=url, og_img=OG_IMG, jsonld=jsonld, **{k: p[k] for k in ("title_fr", "title_en", "desc")})
                 + page_nav + body + scripts + "</body>\n</html>\n")
         (ROOT / p["file"]).write_text(html, encoding="utf-8")

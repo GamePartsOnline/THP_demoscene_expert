@@ -8,7 +8,7 @@ Site en ligne : https://gamepartsonline.github.io/next-effect/
 
 ## Le projet
 
-Next Effect explique ce qu'est la démoscène : une communauté internationale d'artistes numériques, née au milieu des années 1980, qui crée des démos, des programmes produisant en temps réel images, animations et musique. Le site est un exercice réalisé dans le cadre de The Hacking Project. Il n'a aucun lien avec scene.org, pouet.net, demoparty.net ni avec les organisateurs des parties citées.
+Next Effect explique ce qu'est la démoscène : une communauté internationale d'artistes numériques, née au milieu des années 1980, qui crée des démos, des programmes produisant en temps réel images, animations et musique. Le site est un exercice réalisé sur la démoscène. Il n'a aucun lien avec scene.org, pouet.net, demoparty.net ni avec les organisateurs des parties citées.
 
 Le site n'a aucun but commercial : il est fait pour le partage, sans publicité ni collecte de données.
 
@@ -67,7 +67,7 @@ Live site: https://gamepartsonline.github.io/next-effect/
 
 ## The project
 
-Next Effect explains the demoscene: an international community of digital artists that emerged in the mid-1980s and creates demos, programs that generate images, animation and music in real time. The site is a training project made at The Hacking Project. It is not affiliated with scene.org, pouet.net, demoparty.net or the organisers of the parties mentioned.
+Next Effect explains the demoscene: an international community of digital artists that emerged in the mid-1980s and creates demos, programs that generate images, animation and music in real time. The site is a training project made about the demoscene. It is not affiliated with scene.org, pouet.net, demoparty.net or the organisers of the parties mentioned.
 
 The site has no commercial purpose: it is made for sharing, with no ads and no data collection.
 
