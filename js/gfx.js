@@ -4,7 +4,7 @@
     'use strict';
     var PER_PAGE = 12, data = null, page = 1;
     var $ = function (id) { return document.getElementById(id); };
-    var SAFE_URL = /^https:\/\/(www\.pouet\.net|16colo\.rs)\//;
+    var SAFE_URL = /^https:\/\/(www\.pouet\.net|16colo\.rs|zxart\.ee|csdb\.dk)\//;
     var SAFE_SHOT = /^https:\/\/content\.pouet\.net\/files\/screenshots\/\d+\/\d+\.(gif|png|jpe?g)$/;
 
     function el(tag, cls, text) {

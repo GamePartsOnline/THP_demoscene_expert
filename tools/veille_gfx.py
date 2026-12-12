@@ -98,15 +98,49 @@ def pouet_gfx():
 
 
 def sixteen_colors():
+    for feed_url in ("https://16colo.rs/rss/releases", "https://16colo.rs/rss/uploads"):
+        try:
+            root = ET.fromstring(fetch(feed_url))
+        except Exception:
+            continue
+        for it in root.findall(".//item")[:20]:
+            title = clean_str(it.findtext("title"))
+            link = (it.findtext("link") or "").strip()
+            pub = (it.findtext("pubDate") or "").strip()
+            if not (title and link.startswith("https://16colo.rs/")):
+                continue
+            date = ""
+            try:
+                date = email.utils.parsedate_to_datetime(pub).astimezone(dt.timezone.utc).strftime("%Y-%m-%d")
+            except Exception:
+                pass
+            yield {
+                "url": link,
+                "name": title,
+                "group": "",
+                "party": "",
+                "year": date[:4],
+                "type": "ASCII / ANSI",
+                "date": date,
+                "screenshot": "",
+                "source": "16colo.rs",
+                "credit": "Source : 16colo.rs",
+            }
+
+
+def zxart_gfx():
     try:
-        root = ET.fromstring(fetch("https://16colo.rs/rss/releases"))
+        root = ET.fromstring(fetch("https://zxart.ee/rss/eng/"))
     except Exception:
         return
-    for it in root.findall(".//item")[:20]:
+    for it in root.findall(".//item"):
         title = clean_str(it.findtext("title"))
         link = (it.findtext("link") or "").strip()
         pub = (it.findtext("pubDate") or "").strip()
-        if not (title and link.startswith("https://16colo.rs/")):
+        if not (title and link.startswith("https://zxart.ee/")):
+            continue
+        # Exclut les adaptations de jeux pour garder les graphismes et oeuvres d'auteurs
+        if title.startswith("Release:") or "/soft/" in link:
             continue
         date = ""
         try:
@@ -119,11 +153,43 @@ def sixteen_colors():
             "group": "",
             "party": "",
             "year": date[:4],
-            "type": "ASCII / ANSI",
+            "type": "ZX Spectrum GFX",
             "date": date,
             "screenshot": "",
-            "source": "16colo.rs",
-            "credit": "Source : 16colo.rs",
+            "source": "zxart.ee",
+            "credit": "Source : zxart.ee",
+        }
+
+
+def csdb_gfx():
+    try:
+        root = ET.fromstring(fetch("https://csdb.dk/rss/latestadditions.php?type=release"))
+    except Exception:
+        return
+    for it in root.findall(".//item"):
+        title = clean_str(it.findtext("title"))
+        link = (it.findtext("link") or "").strip()
+        desc = clean_str(it.findtext("description"))
+        if not (title and link.startswith("https://csdb.dk/")):
+            continue
+        if not any(k in (title + " " + desc).lower() for k in ("gfx", "graphics", "petscii", "hires", "multicolor", "koala", "fli")):
+            continue
+        date = ""
+        try:
+            date = email.utils.parsedate_to_datetime((it.findtext("pubDate") or "").strip()).astimezone(dt.timezone.utc).strftime("%Y-%m-%d")
+        except Exception:
+            pass
+        yield {
+            "url": link,
+            "name": title,
+            "group": "",
+            "party": "",
+            "year": date[:4],
+            "type": "C64 GFX",
+            "date": date,
+            "screenshot": "",
+            "source": "csdb.dk",
+            "credit": "Source : csdb.dk",
         }
 
 
@@ -131,7 +197,7 @@ def main():
     old = {}
     if OUT.exists():
         old = {i["url"]: i for i in json.loads(OUT.read_text(encoding="utf-8")).get("items", [])}
-    for src in (pouet_gfx, sixteen_colors):
+    for src in (pouet_gfx, sixteen_colors, zxart_gfx, csdb_gfx):
         for item in src():
             old[item["url"]] = item
     items = sorted(old.values(), key=lambda i: (i.get("date", ""), i.get("name", "")), reverse=True)[:MAX_ITEMS]
