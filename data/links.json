@@ -101,6 +101,12 @@
      "url": "https://16colo.rs",
      "fr": "Archive d'art ANSI et ASCII de la scène.",
      "en": "Scene ANSI and ASCII art archive."
+    },
+    {
+     "name": "The Meteoriks",
+     "url": "https://meteoriks.org",
+     "fr": "Récompenses annuelles des meilleures productions de la démoscène (remises à Revision).",
+     "en": "Annual awards celebrating the best demoscene productions (presented at Revision)."
     }
    ]
   },

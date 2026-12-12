@@ -132,6 +132,7 @@ YT_CHANNELS = {  # chaînes officielles (flux Atom publics de YouTube)
     "Solskogen": "UC-yrEdiXTuzK0LienrEgCwQ",
     "TheDemoTube": "UCyoCwKwPiCJGOB2Ya2yiBkA",
     "Inigo Quilez": "UCdmAhiG8HQDlz8uyekw4ENw",
+    "Echtzeit / Buenzli": "UCmsfSA9KMknfscMO7qKykhg",
 }
 ATOM = "{http://www.w3.org/2005/Atom}"
 YT = "{http://www.youtube.com/xml/schemas/2015}"
