@@ -112,7 +112,7 @@ details.cat > div { padding: .5rem 1rem 1rem; }
 /* Dernières sorties : liste compacte, une ligne par production */
 .release-day { text-transform: capitalize; border-bottom: 1px solid var(--bs-border-color); padding-bottom: .4rem; }
 .release { min-height: 44px; padding: .45rem .25rem; border-bottom: 1px dashed var(--bs-border-color); }
-.release > a { display: inline-flex; align-items: center; min-height: 44px; overflow-wrap: anywhere; }
+.release > a, .release-info > a { display: inline-flex; align-items: center; min-height: 44px; overflow-wrap: anywhere; }
 .release-type { background: var(--neon); color: #000; padding: .1rem .45rem; border-radius: .2rem; }
 [data-bs-theme="light"] .release-type { color: #fff; }
 .release-platform { color: var(--bs-secondary-color); }

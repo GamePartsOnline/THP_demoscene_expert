@@ -114,8 +114,31 @@
         pager($('pagerNews'), pages, pageNews, function (n) { pageNews = n; renderNews(); }, 'news-title');
     }
 
+    function fillProdFilters() {
+        var ft = $('fProdType'), fp = $('fPlatform');
+        if (!ft || !fp) return;
+        var types = {}, plats = {}, kt = ft.value, kp = fp.value;
+        data.items.filter(function (i) { return i.kind === 'prod'; }).forEach(function (i) {
+            if (i.type) types[i.type] = 1;
+            if (i.platform) plats[i.platform] = 1;
+        });
+        ft.textContent = ''; ft.appendChild(new Option(SITE.t('Tous les types', 'All types'), ''));
+        Object.keys(types).sort().forEach(function (t) { ft.appendChild(new Option(t, t)); });
+        ft.value = kt;
+        fp.textContent = ''; fp.appendChild(new Option(SITE.t('Toutes les plateformes', 'All platforms'), ''));
+        Object.keys(plats).sort().forEach(function (p) { fp.appendChild(new Option(p, p)); });
+        fp.value = kp;
+    }
+
     function renderProds() {
-        var items = data.items.filter(function (i) { return i.kind === 'prod'; });
+        var ft = $('fProdType') ? $('fProdType').value : '';
+        var fp = $('fPlatform') ? $('fPlatform').value : '';
+        var items = data.items.filter(function (i) {
+            if (i.kind !== 'prod') return false;
+            if (ft && i.type !== ft) return false;
+            if (fp && i.platform !== fp) return false;
+            return true;
+        });
         var pages = Math.max(1, Math.ceil(items.length / PRODS_PER_PAGE));
         if (pageProds > pages) pageProds = pages;
         var box = $('prods');
@@ -253,12 +276,9 @@
         pager($('pagerVideos'), pages, pageVideos, function (n) { pageVideos = n; renderVideos(); }, 'videos-title');
     }
 
-    function checked() {
-        $('checked').textContent = new Intl.DateTimeFormat(locale(),
-            { dateStyle: 'long', timeStyle: 'short', timeZone: 'UTC' })
-            .format(toDate(data.checked)) + ' UTC';
-    }
-    function renderAll() { checked(); renderNews(); renderVideos(); renderProds(); }
+    function checked() { $('checked').textContent = new Intl.DateTimeFormat(locale(), { dateStyle: 'long', timeStyle: 'short', timeZone: 'UTC' }).format(toDate(data.checked)) + ' UTC'; }
+    function renderAll() { checked(); fillProdFilters(); renderNews(); renderVideos(); renderProds(); }
+    ['fProdType', 'fPlatform'].forEach(function (id) { if ($(id)) $(id).addEventListener('change', function () { pageProds = 1; renderProds(); }); });
 
     SITE.onLang(function () { if (data) renderAll(); });
 

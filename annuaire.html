@@ -24,6 +24,7 @@
     <meta name="twitter:description" content="Annuaire de plus de 80 sites de la démoscène vérifiés, classés de A à Z : archives, outils pour apprendre, musique, radios, demoparties, scène française, groupes, articles et sources.">
     <meta name="twitter:image" content="https://gamepartsonline.github.io/next-effect/img/og-demoscene.png">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="alternate" type="application/atom+xml" title="Next Effect" href="feed.xml">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha384-PPIZEGYM1v8zp5Py7UjFb79S58UeqCL9pYVnVPURKEqvioPROaVAJKKLzvH2rDnI" crossorigin="anonymous">
     <link rel="stylesheet" href="css/style.css?v=2026121215">
@@ -65,6 +66,17 @@
 </header>
 
 <main id="main" class="container py-5">
+    <section id="recherche-globale" class="add-source p-4 mb-5" aria-labelledby="gsearch-title">
+        <h2 id="gsearch-title" class="h5 font-monospace text-neon mb-2"><span lang="fr">Recherche globale sur le site</span><span lang="en">Global site search</span></h2>
+        <p class="small text-body-secondary mb-3"><span lang="fr">Cherchez simultanément dans les parties, les actualités, la bibliothèque et l'annuaire.</span><span lang="en">Search across parties, news, library and directory at once.</span></p>
+        <div class="filters" role="search">
+            <label class="visually-hidden" for="gSearch"><span lang="fr">Recherche globale</span><span lang="en">Global search</span></label>
+            <input id="gSearch" type="search" class="form-control w-auto" placeholder="Revision, Amiga, France, 64k..." autocomplete="off">
+            <span id="gCount" class="small text-body-secondary" aria-live="polite"></span>
+        </div>
+        <ol id="gResults" class="list-unstyled row g-3 mt-2 mb-0"></ol>
+    </section>
+
     <h2 id="dir-title" class="visually-hidden"><span lang="fr">Liste des sites</span><span lang="en">List of websites</span></h2>
     <p class="justify col-lg-9"><span lang="fr">Chaque adresse a été testée une par une le 12 décembre 2026. Les sites sont classés par ordre alphabétique ; filtrez par rubrique, par lettre ou par mot-clé. Les liens morts ou repris par d'autres activités ont été écartés.</span><span lang="en">Every address was tested one by one on 12 December 2026. Sites are sorted alphabetically; filter by section, letter or keyword. Dead links and domains taken over by unrelated businesses were removed.</span></p>
 
@@ -79,6 +91,12 @@
     </div>
 
     <ol id="dir" class="list-unstyled row g-4">
+        <li class="col-md-6 col-lg-4 dir-item" data-cat="archives" data-letter="#" data-cat-fr="Archives et bases de données" data-cat-en="Archives and databases">
+            <article class="card h-100 dir-card cat-archives">
+                <div class="news-band d-flex align-items-center gap-2 px-3"><i class="fas fa-box-archive" aria-hidden="true"></i><span class="small fw-bold"><span lang="fr">Archives et bases de données</span><span lang="en">Archives and databases</span></span></div>
+                <div class="card-body"><h3 class="h6 fw-bold mb-1"><a class="stretched-link text-reset" href="https://16colo.rs" rel="noopener">16colo.rs</a></h3><p class="small font-monospace text-accent mb-2">16colo.rs</p><p class="small text-body-secondary mb-0"><span lang="fr">Archive d&#x27;art ANSI et ASCII de la scène.</span><span lang="en">Scene ANSI and ASCII art archive.</span></p></div>
+            </article>
+        </li>
         <li class="col-md-6 col-lg-4 dir-item" data-cat="france" data-letter="#" data-cat-fr="Scène française" data-cat-en="French scene">
             <article class="card h-100 dir-card cat-france">
                 <div class="news-band d-flex align-items-center gap-2 px-3"><i class="fas fa-location-dot" aria-hidden="true"></i><span class="small fw-bold"><span lang="fr">Scène française</span><span lang="en">French scene</span></span></div>
@@ -109,6 +127,12 @@
                 <div class="card-body"><h3 class="h6 fw-bold mb-1"><a class="stretched-link text-reset" href="https://amp.dascene.net" rel="noopener">AMP</a></h3><p class="small font-monospace text-accent mb-2">amp.dascene.net</p><p class="small text-body-secondary mb-0"><span lang="fr">Archive de la musique Amiga et de ses compositeurs.</span><span lang="en">Amiga music and composer archive.</span></p></div>
             </article>
         </li>
+        <li class="col-md-6 col-lg-4 dir-item" data-cat="groups" data-letter="A" data-cat-fr="Sites de groupes" data-cat-en="Group websites">
+            <article class="card h-100 dir-card cat-groups">
+                <div class="news-band d-flex align-items-center gap-2 px-3"><i class="fas fa-people-group" aria-hidden="true"></i><span class="small fw-bold"><span lang="fr">Sites de groupes</span><span lang="en">Group websites</span></span></div>
+                <div class="card-body"><h3 class="h6 fw-bold mb-1"><a class="stretched-link text-reset" href="https://asd.gr" rel="noopener">Andromeda Software Development (ASD)</a></h3><p class="small font-monospace text-accent mb-2">asd.gr</p><p class="small text-body-secondary mb-0"><span lang="fr">Grèce, PC.</span><span lang="en">Greece, PC.</span></p></div>
+            </article>
+        </li>
         <li class="col-md-6 col-lg-4 dir-item" data-cat="sources" data-letter="A" data-cat-fr="Articles et sources" data-cat-en="Articles and sources">
             <article class="card h-100 dir-card cat-sources">
                 <div class="news-band d-flex align-items-center gap-2 px-3"><i class="fas fa-book-open" aria-hidden="true"></i><span class="small fw-bold"><span lang="fr">Articles et sources</span><span lang="en">Articles and sources</span></span></div>
@@ -119,6 +143,18 @@
             <article class="card h-100 dir-card cat-parties">
                 <div class="news-band d-flex align-items-center gap-2 px-3"><i class="fas fa-users" aria-hidden="true"></i><span class="small fw-bold"><span lang="fr">Demoparties</span><span lang="en">Demoparties</span></span></div>
                 <div class="card-body"><h3 class="h6 fw-bold mb-1"><a class="stretched-link text-reset" href="https://assembly.org" rel="noopener">Assembly</a></h3><p class="small font-monospace text-accent mb-2">assembly.org</p><p class="small text-body-secondary mb-0"><span lang="fr">Helsinki, Finlande.</span><span lang="en">Helsinki, Finland.</span></p></div>
+            </article>
+        </li>
+        <li class="col-md-6 col-lg-4 dir-item" data-cat="france" data-letter="A" data-cat-fr="Scène française" data-cat-en="French scene">
+            <article class="card h-100 dir-card cat-france">
+                <div class="news-band d-flex align-items-center gap-2 px-3"><i class="fas fa-location-dot" aria-hidden="true"></i><span class="small fw-bold"><span lang="fr">Scène française</span><span lang="en">French scene</span></span></div>
+                <div class="card-body"><h3 class="h6 fw-bold mb-1"><a class="stretched-link text-reset" href="https://mo5.com" rel="noopener"><span lang="fr">Association MO5.com</span><span lang="en">MO5.com Association</span></a></h3><p class="small font-monospace text-accent mb-2">mo5.com</p><p class="small text-body-secondary mb-0"><span lang="fr">Association française de préservation du patrimoine numérique et de la démoscène.</span><span lang="en">French association preserving digital heritage and the demoscene.</span></p></div>
+            </article>
+        </li>
+        <li class="col-md-6 col-lg-4 dir-item" data-cat="france" data-letter="A" data-cat-fr="Scène française" data-cat-en="French scene">
+            <article class="card h-100 dir-card cat-france">
+                <div class="news-band d-flex align-items-center gap-2 px-3"><i class="fas fa-location-dot" aria-hidden="true"></i><span class="small fw-bold"><span lang="fr">Scène française</span><span lang="en">French scene</span></span></div>
+                <div class="card-body"><h3 class="h6 fw-bold mb-1"><a class="stretched-link text-reset" href="https://sites.google.com/view/atari-days-nancy/" rel="noopener">Atari Days Nancy</a></h3><p class="small font-monospace text-accent mb-2">sites.google.com</p><p class="small text-body-secondary mb-0"><span lang="fr">Rencontre et coding party Atari à Nancy.</span><span lang="en">Atari gathering and coding party in Nancy, France.</span></p></div>
             </article>
         </li>
         <li class="col-md-6 col-lg-4 dir-item" data-cat="learn" data-letter="A" data-cat-fr="Apprendre et créer" data-cat-en="Learn and create">
@@ -269,6 +305,12 @@
             <article class="card h-100 dir-card cat-archives">
                 <div class="news-band d-flex align-items-center gap-2 px-3"><i class="fas fa-box-archive" aria-hidden="true"></i><span class="small fw-bold"><span lang="fr">Archives et bases de données</span><span lang="en">Archives and databases</span></span></div>
                 <div class="card-body"><h3 class="h6 fw-bold mb-1"><a class="stretched-link text-reset" href="https://fujiology.org" rel="noopener">Fujiology</a></h3><p class="small font-monospace text-accent mb-2">fujiology.org</p><p class="small text-body-secondary mb-0"><span lang="fr">Archive de fichiers de la scène Atari (listing brut, pour public averti).</span><span lang="en">Atari scene file archive (raw listing, for experienced users).</span></p></div>
+            </article>
+        </li>
+        <li class="col-md-6 col-lg-4 dir-item" data-cat="france" data-letter="G" data-cat-fr="Scène française" data-cat-en="French scene">
+            <article class="card h-100 dir-card cat-france">
+                <div class="news-band d-flex align-items-center gap-2 px-3"><i class="fas fa-location-dot" aria-hidden="true"></i><span class="small fw-bold"><span lang="fr">Scène française</span><span lang="en">French scene</span></span></div>
+                <div class="card-body"><h3 class="h6 fw-bold mb-1"><a class="stretched-link text-reset" href="https://gemtos.jimdofree.com" rel="noopener">GemTos</a></h3><p class="small font-monospace text-accent mb-2">gemtos.jimdofree.com</p><p class="small text-body-secondary mb-0"><span lang="fr">Convention et demoparty Atari en France.</span><span lang="en">French Atari convention and demoparty.</span></p></div>
             </article>
         </li>
         <li class="col-md-6 col-lg-4 dir-item" data-cat="archives" data-letter="G" data-cat-fr="Archives et bases de données" data-cat-en="Archives and databases">
@@ -451,6 +493,12 @@
                 <div class="card-body"><h3 class="h6 fw-bold mb-1"><a class="stretched-link text-reset" href="https://revision-party.net" rel="noopener">Revision</a></h3><p class="small font-monospace text-accent mb-2">revision-party.net</p><p class="small text-body-secondary mb-0"><span lang="fr">Sarrebruck, Allemagne, à Pâques : la plus grande demoparty consacrée uniquement à la démoscène.</span><span lang="en">Saarbrücken, Germany, at Easter: the largest pure demoparty.</span></p></div>
             </article>
         </li>
+        <li class="col-md-6 col-lg-4 dir-item" data-cat="groups" data-letter="R" data-cat-fr="Sites de groupes" data-cat-en="Group websites">
+            <article class="card h-100 dir-card cat-groups">
+                <div class="news-band d-flex align-items-center gap-2 px-3"><i class="fas fa-people-group" aria-hidden="true"></i><span class="small fw-bold"><span lang="fr">Sites de groupes</span><span lang="en">Group websites</span></span></div>
+                <div class="card-body"><h3 class="h6 fw-bold mb-1"><a class="stretched-link text-reset" href="https://www.rgba.org" rel="noopener">RGBA</a></h3><p class="small font-monospace text-accent mb-2">rgba.org</p><p class="small text-body-secondary mb-0"><span lang="fr">Espagne, intros de 4 Ko et 64 Ko.</span><span lang="en">Spain, 4k and 64k intros.</span></p></div>
+            </article>
+        </li>
         <li class="col-md-6 col-lg-4 dir-item" data-cat="archives" data-letter="S" data-cat-fr="Archives et bases de données" data-cat-en="Archives and databases">
             <article class="card h-100 dir-card cat-archives">
                 <div class="news-band d-flex align-items-center gap-2 px-3"><i class="fas fa-box-archive" aria-hidden="true"></i><span class="small fw-bold"><span lang="fr">Archives et bases de données</span><span lang="en">Archives and databases</span></span></div>
@@ -523,6 +571,24 @@
                 <div class="card-body"><h3 class="h6 fw-bold mb-1"><a class="stretched-link text-reset" href="https://www.julien-nevo.com" rel="noopener">Targhan</a></h3><p class="small font-monospace text-accent mb-2">julien-nevo.com</p><p class="small text-body-secondary mb-0"><span lang="fr">Musicien français de la scène Amstrad CPC.</span><span lang="en">French musician from the Amstrad CPC scene.</span></p></div>
             </article>
         </li>
+        <li class="col-md-6 col-lg-4 dir-item" data-cat="learn" data-letter="T" data-cat-fr="Apprendre et créer" data-cat-en="Learn and create">
+            <article class="card h-100 dir-card cat-learn">
+                <div class="news-band d-flex align-items-center gap-2 px-3"><i class="fas fa-graduation-cap" aria-hidden="true"></i><span class="small fw-bold"><span lang="fr">Apprendre et créer</span><span lang="en">Learn and create</span></span></div>
+                <div class="card-body"><h3 class="h6 fw-bold mb-1"><a class="stretched-link text-reset" href="https://github.com/psenough/teach_yourself_demoscene_in_14_days" rel="noopener">Teach Yourself Demoscene in 14 Days</a></h3><p class="small font-monospace text-accent mb-2">github.com</p><p class="small text-body-secondary mb-0"><span lang="fr">Guide pratique pour découvrir et débuter la démoscène (par psenough).</span><span lang="en">Practical guide to discover and start in the demoscene (by psenough).</span></p></div>
+            </article>
+        </li>
+        <li class="col-md-6 col-lg-4 dir-item" data-cat="groups" data-letter="T" data-cat-fr="Sites de groupes" data-cat-en="Group websites">
+            <article class="card h-100 dir-card cat-groups">
+                <div class="news-band d-flex align-items-center gap-2 px-3"><i class="fas fa-people-group" aria-hidden="true"></i><span class="small fw-bold"><span lang="fr">Sites de groupes</span><span lang="en">Group websites</span></span></div>
+                <div class="card-body"><h3 class="h6 fw-bold mb-1"><a class="stretched-link text-reset" href="https://www.tbl.org" rel="noopener">The Black Lotus (TBL)</a></h3><p class="small font-monospace text-accent mb-2">tbl.org</p><p class="small text-body-secondary mb-0"><span lang="fr">Suède, Amiga et PC.</span><span lang="en">Sweden, Amiga and PC.</span></p></div>
+            </article>
+        </li>
+        <li class="col-md-6 col-lg-4 dir-item" data-cat="learn" data-letter="T" data-cat-fr="Apprendre et créer" data-cat-en="Learn and create">
+            <article class="card h-100 dir-card cat-learn">
+                <div class="news-band d-flex align-items-center gap-2 px-3"><i class="fas fa-graduation-cap" aria-hidden="true"></i><span class="small fw-bold"><span lang="fr">Apprendre et créer</span><span lang="en">Learn and create</span></span></div>
+                <div class="card-body"><h3 class="h6 fw-bold mb-1"><a class="stretched-link text-reset" href="https://thebookofshaders.com" rel="noopener">The Book of Shaders</a></h3><p class="small font-monospace text-accent mb-2">thebookofshaders.com</p><p class="small text-body-secondary mb-0"><span lang="fr">Manuel interactif pas à pas sur les fragment shaders GLSL.</span><span lang="en">Step-by-step interactive guide to GLSL fragment shaders.</span></p></div>
+            </article>
+        </li>
         <li class="col-md-6 col-lg-4 dir-item" data-cat="music" data-letter="T" data-cat-fr="Musique et radios" data-cat-en="Music and radio">
             <article class="card h-100 dir-card cat-music">
                 <div class="news-band d-flex align-items-center gap-2 px-3"><i class="fas fa-music" aria-hidden="true"></i><span class="small fw-bold"><span lang="fr">Musique et radios</span><span lang="en">Music and radio</span></span></div>
@@ -571,6 +637,12 @@
                 <div class="card-body"><h3 class="h6 fw-bold mb-1"><a class="stretched-link text-reset" href="https://zerkman.sector1.fr" rel="noopener">Zerkman / Sector One</a></h3><p class="small font-monospace text-accent mb-2">zerkman.sector1.fr</p><p class="small text-body-secondary mb-0"><span lang="fr">Codeur français de la scène Atari ST/STE (Sector One).</span><span lang="en">French coder from the Atari ST/STE scene (Sector One).</span></p></div>
             </article>
         </li>
+        <li class="col-md-6 col-lg-4 dir-item" data-cat="archives" data-letter="Z" data-cat-fr="Archives et bases de données" data-cat-en="Archives and databases">
+            <article class="card h-100 dir-card cat-archives">
+                <div class="news-band d-flex align-items-center gap-2 px-3"><i class="fas fa-box-archive" aria-hidden="true"></i><span class="small fw-bold"><span lang="fr">Archives et bases de données</span><span lang="en">Archives and databases</span></span></div>
+                <div class="card-body"><h3 class="h6 fw-bold mb-1"><a class="stretched-link text-reset" href="https://zxart.ee" rel="noopener">ZX-Art</a></h3><p class="small font-monospace text-accent mb-2">zxart.ee</p><p class="small text-body-secondary mb-0"><span lang="fr">Base de données et archive de la scène ZX Spectrum.</span><span lang="en">ZX Spectrum scene database and archive.</span></p></div>
+            </article>
+        </li>
     </ol>
     <nav class="pager mt-4" id="pager" aria-label="Pagination"></nav>
 </main>
@@ -587,6 +659,7 @@
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
 <script src="js/site.js?v=2026121215" defer></script>
+<script src="js/recherche.js?v=2026121216" defer></script>
 <script src="js/annuaire.js?v=2026121216" defer></script>
 </body>
 </html>

@@ -89,6 +89,18 @@
      "url": "https://livecode.demozoo.org",
      "fr": "Archive des compétitions de code en direct.",
      "en": "Archive of live coding competitions."
+    },
+    {
+     "name": "ZX-Art",
+     "url": "https://zxart.ee",
+     "fr": "Base de données et archive de la scène ZX Spectrum.",
+     "en": "ZX Spectrum scene database and archive."
+    },
+    {
+     "name": "16colo.rs",
+     "url": "https://16colo.rs",
+     "fr": "Archive d'art ANSI et ASCII de la scène.",
+     "en": "Scene ANSI and ASCII art archive."
     }
    ]
   },
@@ -144,6 +156,18 @@
      "url": "https://github.com/psykon/awesome-demoscene",
      "fr": "Grande liste communautaire d'outils, de code et de ressources.",
      "en": "Large community list of tools, code and resources."
+    },
+    {
+     "name": "Teach Yourself Demoscene in 14 Days",
+     "url": "https://github.com/psenough/teach_yourself_demoscene_in_14_days",
+     "fr": "Guide pratique pour découvrir et débuter la démoscène (par psenough).",
+     "en": "Practical guide to discover and start in the demoscene (by psenough)."
+    },
+    {
+     "name": "The Book of Shaders",
+     "url": "https://thebookofshaders.com",
+     "fr": "Manuel interactif pas à pas sur les fragment shaders GLSL.",
+     "en": "Step-by-step interactive guide to GLSL fragment shaders."
     }
    ]
   },
@@ -358,6 +382,25 @@
      "url": "https://zerkman.sector1.fr",
      "fr": "Codeur français de la scène Atari ST/STE (Sector One).",
      "en": "French coder from the Atari ST/STE scene (Sector One)."
+    },
+    {
+     "name": "Association MO5.com",
+     "url": "https://mo5.com",
+     "fr": "Association française de préservation du patrimoine numérique et de la démoscène.",
+     "en": "French association preserving digital heritage and the demoscene.",
+     "name_en": "MO5.com Association"
+    },
+    {
+     "name": "GemTos",
+     "url": "https://gemtos.jimdofree.com",
+     "fr": "Convention et demoparty Atari en France.",
+     "en": "French Atari convention and demoparty."
+    },
+    {
+     "name": "Atari Days Nancy",
+     "url": "https://sites.google.com/view/atari-days-nancy/",
+     "fr": "Rencontre et coding party Atari à Nancy.",
+     "en": "Atari gathering and coding party in Nancy, France."
     }
    ]
   },
@@ -455,6 +498,24 @@
      "url": "https://psenough.github.io",
      "fr": "Portugal, scener et auteur de guides sur la démoscène (TPOLM, Demoscene Report).",
      "en": "Portugal, scener and author of demoscene guides (TPOLM, Demoscene Report)."
+    },
+    {
+     "name": "Andromeda Software Development (ASD)",
+     "url": "https://asd.gr",
+     "fr": "Grèce, PC.",
+     "en": "Greece, PC."
+    },
+    {
+     "name": "RGBA",
+     "url": "https://www.rgba.org",
+     "fr": "Espagne, intros de 4 Ko et 64 Ko.",
+     "en": "Spain, 4k and 64k intros."
+    },
+    {
+     "name": "The Black Lotus (TBL)",
+     "url": "https://www.tbl.org",
+     "fr": "Suède, Amiga et PC.",
+     "en": "Sweden, Amiga and PC."
     }
    ]
   },

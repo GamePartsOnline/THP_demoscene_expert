@@ -128,6 +128,10 @@ YT_CHANNELS = {  # chaînes officielles (flux Atom publics de YouTube)
     "Conspiracy": "UCFR3RmV3yrG9FabxVSa5OxQ",
     "Cookie Collective": "UC20eaOqnUX156pkXtlWg9Kw",
     "psenough": "UCmyZTaqmKKYD1CS_ApJL9rg",
+    "Nordlicht": "UCowS50F_ZC6swaJFtYBUjcQ",
+    "Solskogen": "UC-yrEdiXTuzK0LienrEgCwQ",
+    "TheDemoTube": "UCyoCwKwPiCJGOB2Ya2yiBkA",
+    "Inigo Quilez": "UCdmAhiG8HQDlz8uyekw4ENw",
 }
 ATOM = "{http://www.w3.org/2005/Atom}"
 YT = "{http://www.youtube.com/xml/schemas/2015}"
@@ -184,12 +188,44 @@ def main():
     items.sort(key=lambda i: i["date"], reverse=True)
     add_screenshots(items)
     OUT.parent.mkdir(exist_ok=True)
+    now_iso = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     OUT.write_text(json.dumps({
-        "checked": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+        "checked": now_iso,
         "errors": errors,
         "items": items,
     }, ensure_ascii=False, indent=1), encoding="utf-8")
+    write_atom_feed(items, now_iso)
     print(f"{len(items)} actualités enregistrées dans {OUT}" + (f" ; erreurs : {errors}" if errors else ""))
+
+
+def write_atom_feed(items, updated):
+    """Flux Atom public (titres, sources et liens seulement) dans feed.xml."""
+    base = "https://gamepartsonline.github.io/next-effect/"
+    esc = html.escape
+    entries = []
+    for it in items[:30]:
+        u = esc(it["url"])
+        d = it["date"][:-1] + ":00Z" if len(it["date"]) == 17 and it["date"].endswith("Z") else it["date"]
+        entries.append(
+            f'  <entry>\n'
+            f'    <title>{esc(it["title"])} ({esc(it["source"])})</title>\n'
+            f'    <link href="{u}"/>\n'
+            f'    <id>{u}</id>\n'
+            f'    <updated>{esc(d)}</updated>\n'
+            f'  </entry>'
+        )
+    upd = updated[:-1] + ":00Z" if len(updated) == 17 and updated.endswith("Z") else updated
+    atom = (
+        '<?xml version="1.0" encoding="utf-8"?>\n'
+        '<feed xmlns="http://www.w3.org/2005/Atom">\n'
+        '  <title>Next Effect - Actualites demoscene</title>\n'
+        f'  <link href="{base}"/>\n'
+        f'  <link rel="self" href="{base}feed.xml"/>\n'
+        f'  <id>{base}</id>\n'
+        f'  <updated>{esc(upd)}</updated>\n'
+        + "\n".join(entries) + "\n</feed>\n"
+    )
+    (OUT.parent.parent / "feed.xml").write_text(atom, encoding="utf-8")
 
 
 if __name__ == "__main__":

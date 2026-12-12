@@ -19,8 +19,8 @@
     </section>
 
     <section class="mt-5 pt-3" aria-labelledby="videos-title">
-        <h2 id="videos-title" class="h4 font-monospace text-neon mb-1"><span lang="fr">Vidéos des parties</span><span lang="en">Party videos</span></h2>
-        <p class="small text-body-secondary mb-4"><span lang="fr">Compétitions, séminaires et reportages publiés par les chaînes officielles de Revision, Assembly et Evoke.</span><span lang="en">Competitions, seminars and reports from the official Revision, Assembly and Evoke channels.</span> <span id="countVideos" aria-live="polite"></span></p>
+        <h2 id="videos-title" class="h4 font-monospace text-neon mb-1"><span lang="fr">Vidéos des parties et de la scène</span><span lang="en">Party and scene videos</span></h2>
+        <p class="small text-body-secondary mb-4"><span lang="fr">Compétitions, séminaires et reportages publiés par les chaînes officielles (Revision, Assembly, Evoke, Deadline, Inércia, Lovebyte, Nordlicht, Solskogen, Conspiracy, Cookie Collective, psenough, Inigo Quilez, TheDemoTube).</span><span lang="en">Competitions, seminars and reports from official channels (Revision, Assembly, Evoke, Deadline, Inércia, Lovebyte, Nordlicht, Solskogen, Conspiracy, Cookie Collective, psenough, Inigo Quilez, TheDemoTube).</span> <span id="countVideos" aria-live="polite"></span></p>
         <ol id="videos" class="list-unstyled row g-4"></ol>
         <nav class="pager mt-4" id="pagerVideos" aria-label="Pages des vidéos" data-label-fr="Pages des vidéos" data-label-en="Video pages"></nav>
         <p class="small text-body-secondary mt-3 mb-0"><span lang="fr">Les miniatures sont chargées depuis YouTube. La vidéo elle-même ne se lance qu'après votre clic, en mode « sans cookies » (youtube-nocookie.com) ; YouTube reçoit alors les données habituelles de lecture.</span><span lang="en">Thumbnails are loaded from YouTube. The video itself only starts after your click, in "no-cookie" mode (youtube-nocookie.com); YouTube then receives the usual playback data.</span></p>
@@ -28,9 +28,15 @@
 
     <section class="mt-5 pt-3" aria-labelledby="prods-title">
         <h2 id="prods-title" class="h4 font-monospace text-neon mb-1"><span lang="fr">Dernières sorties</span><span lang="en">Latest releases</span></h2>
-        <p class="small text-body-secondary mb-4"><span lang="fr">Démos, intros et cracktros publiées ces derniers jours, par pouet.net.</span><span lang="en">Demos, intros and cracktros released in recent days, from pouet.net.</span> <span id="countProds" aria-live="polite"></span></p>
+        <p class="small text-body-secondary mb-3"><span lang="fr">Démos, intros et cracktros publiées ces derniers jours, par pouet.net.</span><span lang="en">Demos, intros and cracktros released in recent days, from pouet.net.</span> <span id="countProds" aria-live="polite"></span></p>
+        <div class="filters my-3" role="search">
+            <label class="visually-hidden" for="fProdType"><span lang="fr">Type</span><span lang="en">Type</span></label>
+            <select id="fProdType" class="form-select w-auto"></select>
+            <label class="visually-hidden" for="fPlatform"><span lang="fr">Plateforme</span><span lang="en">Platform</span></label>
+            <select id="fPlatform" class="form-select w-auto"></select>
+        </div>
         <div id="prods"></div>
         <nav class="pager mt-4" id="pagerProds" aria-label="Pages des sorties" data-label-fr="Pages des sorties" data-label-en="Release pages"></nav>
-        <p class="small text-body-secondary mt-4 mb-0"><span lang="fr">Les images restent la propriété de leurs auteurs. Elles sont affichées depuis pouet.net, sans copie, pour illustrer chaque sortie et renvoyer vers sa fiche ; pouet.net reçoit alors l'adresse IP du visiteur, comme pour tout site tiers. Un auteur souhaite retirer une image ? Écrivez-nous via les <a href="https://github.com/GamePartsOnline/THP_demoscene_expert/issues" rel="noopener">issues GitHub</a>.</span><span lang="en">Images remain the property of their authors. They are shown from pouet.net, without copying, to illustrate each release and link to its page; pouet.net then receives the visitor's IP address, as with any third-party site. An author wants an image removed? Contact us through <a href="https://github.com/GamePartsOnline/THP_demoscene_expert/issues" rel="noopener">GitHub issues</a>.</span></p>
+        <p class="small text-body-secondary mt-4 mb-0"><span lang="fr">Les images restent la propriété de leurs auteurs. Elles sont affichées depuis pouet.net, sans copie, pour illustrer chaque sortie et renvoyer vers sa fiche ; pouet.net reçoit alors l'adresse IP du visiteur, comme pour tout site tiers. Un auteur souhaite retirer une image ? Écrivez-nous via les <a href="https://github.com/GamePartsOnline/next-effect/issues" rel="noopener">issues GitHub</a>.</span><span lang="en">Images remain the property of their authors. They are shown from pouet.net, without copying, to illustrate each release and link to its page; pouet.net then receives the visitor's IP address, as with any third-party site. An author wants an image removed? Contact us through <a href="https://github.com/GamePartsOnline/next-effect/issues" rel="noopener">GitHub issues</a>.</span></p>
     </section>
 </main>

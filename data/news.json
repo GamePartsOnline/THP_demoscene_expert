@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T00:59Z",
+ "checked": "2026-12-12T01:05Z",
  "errors": [],
  "items": [
   {
@@ -511,6 +511,16 @@
    "channel": "Evoke"
   },
   {
+   "url": "https://www.youtube.com/watch?v=qzIFpSIrVck",
+   "title": "Distorting space with sine functions #maths #math #mathematics",
+   "date": "2026-09-04T20:42Z",
+   "summary": "",
+   "source": "YouTube, Inigo Quilez",
+   "kind": "video",
+   "video": "qzIFpSIrVck",
+   "channel": "Inigo Quilez"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=zNW3Kxxcs3E",
    "title": "Evoke 2026 Aftermovie",
    "date": "2026-08-28T12:46Z",
@@ -551,6 +561,16 @@
    "channel": "AssemblyTV"
   },
   {
+   "url": "https://www.youtube.com/watch?v=qZNajpgL3GI",
+   "title": "The slope average (bisector of two lines through the origin) #maths #education #math #mathematics",
+   "date": "2026-07-30T18:18Z",
+   "summary": "",
+   "source": "YouTube, Inigo Quilez",
+   "kind": "video",
+   "video": "qZNajpgL3GI",
+   "channel": "Inigo Quilez"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=BN2nOPabcho",
    "title": "Camaradas - Impulsos",
    "date": "2026-07-18T15:20Z",
@@ -569,6 +589,26 @@
    "kind": "video",
    "video": "coHVXkANXKk",
    "channel": "Inércia"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=6Qb6QtC6QMs",
+   "title": "Smooth-Maximum, the most useful function",
+   "date": "2026-06-27T16:46Z",
+   "summary": "",
+   "source": "YouTube, Inigo Quilez",
+   "kind": "video",
+   "video": "6Qb6QtC6QMs",
+   "channel": "Inigo Quilez"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=DAMiS2PGTEE",
+   "title": "Coding a procedural brick tower",
+   "date": "2026-06-19T19:01Z",
+   "summary": "",
+   "source": "YouTube, Inigo Quilez",
+   "kind": "video",
+   "video": "DAMiS2PGTEE",
+   "channel": "Inigo Quilez"
   },
   {
    "url": "https://www.youtube.com/watch?v=FjjUqhdrgcI",
@@ -651,6 +691,86 @@
    "channel": "Revision Demoparty"
   },
   {
+   "url": "https://www.youtube.com/watch?v=mbX2XFCFyhE",
+   "title": "Nordlicht 2024 - DJ Set: SunSpire",
+   "date": "2025-07-29T20:58Z",
+   "summary": "",
+   "source": "YouTube, Nordlicht",
+   "kind": "video",
+   "video": "mbX2XFCFyhE",
+   "channel": "Nordlicht"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=vfuIqpzhSYc",
+   "title": "Nordlicht 2024 - DJ Set: Willow",
+   "date": "2025-07-29T19:18Z",
+   "summary": "",
+   "source": "YouTube, Nordlicht",
+   "kind": "video",
+   "video": "vfuIqpzhSYc",
+   "channel": "Nordlicht"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=fyEZLDNEYC0",
+   "title": "Nordlicht 2024 - Executable Music Compo",
+   "date": "2025-07-29T00:27Z",
+   "summary": "",
+   "source": "YouTube, Nordlicht",
+   "kind": "video",
+   "video": "fyEZLDNEYC0",
+   "channel": "Nordlicht"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=X3G8NNufFmk",
+   "title": "Nordlicht 2024 - Prizegiving",
+   "date": "2025-07-29T00:23Z",
+   "summary": "",
+   "source": "YouTube, Nordlicht",
+   "kind": "video",
+   "video": "X3G8NNufFmk",
+   "channel": "Nordlicht"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=o4Fa58xCfmc",
+   "title": "Nordlicht 2024 - Wild Compo",
+   "date": "2025-07-29T00:22Z",
+   "summary": "",
+   "source": "YouTube, Nordlicht",
+   "kind": "video",
+   "video": "o4Fa58xCfmc",
+   "channel": "Nordlicht"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bgYnJcyYUoA",
+   "title": "Nordlicht 2024 - Newschool Demo Compo",
+   "date": "2025-07-29T00:21Z",
+   "summary": "",
+   "source": "YouTube, Nordlicht",
+   "kind": "video",
+   "video": "bgYnJcyYUoA",
+   "channel": "Nordlicht"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n9Qqla4R_io",
+   "title": "Nordlicht 2024 - Oldschool Demo Compo",
+   "date": "2025-07-29T00:20Z",
+   "summary": "",
+   "source": "YouTube, Nordlicht",
+   "kind": "video",
+   "video": "n9Qqla4R_io",
+   "channel": "Nordlicht"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=pxe946DVNuE",
+   "title": "Nordlicht 2024 - Streaming Music Compo",
+   "date": "2025-07-29T00:19Z",
+   "summary": "",
+   "source": "YouTube, Nordlicht",
+   "kind": "video",
+   "video": "pxe946DVNuE",
+   "channel": "Nordlicht"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=pSyrA4HyW8c",
    "title": "Lovebyte 2025 - Highend 512 Byte Intro Competition",
    "date": "2025-02-19T15:23Z",
@@ -709,126 +829,6 @@
    "kind": "video",
    "video": "2uz8Pr0upSk",
    "channel": "Lovebyte"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=WKLNvz5Qkmo",
-   "title": "Lovebyte 2025 - Highend 64 Byte Intro Competition",
-   "date": "2025-02-18T16:34Z",
-   "summary": "",
-   "source": "YouTube, Lovebyte",
-   "kind": "video",
-   "video": "WKLNvz5Qkmo",
-   "channel": "Lovebyte"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=w798y6jDY9A",
-   "title": "Lovebyte 2025 - Oldschool 128 Byte Intro Competition",
-   "date": "2025-02-18T16:34Z",
-   "summary": "",
-   "source": "YouTube, Lovebyte",
-   "kind": "video",
-   "video": "w798y6jDY9A",
-   "channel": "Lovebyte"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=raOaPyJbdMM",
-   "title": "Pixelate bad dream",
-   "date": "2024-10-04T18:00Z",
-   "summary": "",
-   "source": "YouTube, Cookie Collective",
-   "kind": "video",
-   "video": "raOaPyJbdMM",
-   "channel": "Cookie Collective"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=x3yJHhad7cA",
-   "title": "La Rue",
-   "date": "2024-10-04T18:00Z",
-   "summary": "",
-   "source": "YouTube, Cookie Collective",
-   "kind": "video",
-   "video": "x3yJHhad7cA",
-   "channel": "Cookie Collective"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=twEmNV6sXxc",
-   "title": "La course pour les 1 euros",
-   "date": "2024-10-04T18:00Z",
-   "summary": "",
-   "source": "YouTube, Cookie Collective",
-   "kind": "video",
-   "video": "twEmNV6sXxc",
-   "channel": "Cookie Collective"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=sbVz9t3K7qI",
-   "title": "FireFlowForest",
-   "date": "2024-10-04T18:00Z",
-   "summary": "",
-   "source": "YouTube, Cookie Collective",
-   "kind": "video",
-   "video": "sbVz9t3K7qI",
-   "channel": "Cookie Collective"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=kAQ7fqZomMY",
-   "title": "It’s a fish ! It’s a plane ! It’s a tribute !",
-   "date": "2024-10-04T18:00Z",
-   "summary": "",
-   "source": "YouTube, Cookie Collective",
-   "kind": "video",
-   "video": "kAQ7fqZomMY",
-   "channel": "Cookie Collective"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=iROcNck8NZ8",
-   "title": "Estatica4k",
-   "date": "2024-10-04T18:00Z",
-   "summary": "",
-   "source": "YouTube, Cookie Collective",
-   "kind": "video",
-   "video": "iROcNck8NZ8",
-   "channel": "Cookie Collective"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=_fiMDQzjaPk",
-   "title": "Transistor Sun",
-   "date": "2024-10-04T18:00Z",
-   "summary": "",
-   "source": "YouTube, Cookie Collective",
-   "kind": "video",
-   "video": "_fiMDQzjaPk",
-   "channel": "Cookie Collective"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=_AD6JP7pVbc",
-   "title": "Light tissues",
-   "date": "2024-10-04T18:00Z",
-   "summary": "",
-   "source": "YouTube, Cookie Collective",
-   "kind": "video",
-   "video": "_AD6JP7pVbc",
-   "channel": "Cookie Collective"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=R-4wHUw_OdE",
-   "title": "Empires",
-   "date": "2024-03-31T21:53Z",
-   "summary": "",
-   "source": "YouTube, Conspiracy",
-   "kind": "video",
-   "video": "R-4wHUw_OdE",
-   "channel": "Conspiracy"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=V8_zqGhjVKw",
-   "title": "Regenesis",
-   "date": "2023-09-26T18:53Z",
-   "summary": "",
-   "source": "YouTube, Conspiracy",
-   "kind": "video",
-   "video": "V8_zqGhjVKw",
-   "channel": "Conspiracy"
   }
  ]
 }

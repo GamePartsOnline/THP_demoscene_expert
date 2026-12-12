@@ -42,6 +42,7 @@ PAGES = [
         "desc": "Annuaire de plus de 80 sites de la démoscène vérifiés, classés de A à Z : archives, outils pour apprendre, musique, radios, demoparties, scène française, groupes, articles et sources.",
         "schema": "CollectionPage",
         "script": "js/annuaire.js",
+        "extra_scripts": ["js/recherche.js"],
     },
     {
         "file": "bibliotheque.html",
@@ -79,6 +80,7 @@ HEAD = """<!DOCTYPE html>
     <meta name="twitter:description" content="{desc}">
     <meta name="twitter:image" content="{og_img}">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="alternate" type="application/atom+xml" title="Next Effect" href="feed.xml">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha384-PPIZEGYM1v8zp5Py7UjFb79S58UeqCL9pYVnVPURKEqvioPROaVAJKKLzvH2rDnI" crossorigin="anonymous">
     <link rel="stylesheet" href="css/style.css?v=2026121215">
