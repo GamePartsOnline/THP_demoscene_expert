@@ -326,6 +326,12 @@
      "url": "https://lovebyte.party",
      "fr": "En ligne, consacrée aux toutes petites intros.",
      "en": "Online, dedicated to tiny intros."
+    },
+    {
+     "name": "MountainBytes",
+     "url": "https://mountainbytes.ch",
+     "fr": "Suisse.",
+     "en": "Switzerland."
     }
    ]
   },
@@ -401,6 +407,12 @@
      "url": "https://sites.google.com/view/atari-days-nancy/",
      "fr": "Rencontre et coding party Atari à Nancy.",
      "en": "Atari gathering and coding party in Nancy, France."
+    },
+    {
+     "name": "Demoscenes.fr",
+     "url": "https://demoscenes.fr",
+     "fr": "Portail francophone consacré à la démoscène.",
+     "en": "French-language portal dedicated to the demoscene."
     }
    ]
   },
@@ -450,6 +462,12 @@
      "url": "https://tokyodemofest.jp",
      "fr": "Japon : demoparty et vitrine de la scène japonaise.",
      "en": "Japan: demoparty and showcase for the Japanese scene."
+    },
+    {
+     "name": "Echtzeit – Digitale Kultur",
+     "url": "https://www.echtzeitkultur.org",
+     "fr": "Suisse : association officielle de la démoscène en Suisse.",
+     "en": "Switzerland: official Swiss demoscene association."
     }
    ]
   },
